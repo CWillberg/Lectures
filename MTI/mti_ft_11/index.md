@@ -242,7 +242,10 @@ Bestimmte Kennwerte oder Aussagen über ein Material oder ein Bauteil können nu
   - jeweils **in einer Richtung**
 - der wichtigste Versuch überhaupt: liefert die Kennwerte im Datenblatt
 
-![bg right 60%](https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Tensile_testing_on_a_coir_composite.jpg/800px-Tensile_testing_on_a_coir_composite.jpg)
+![bg right fit](https://upload.wikimedia.org/wikipedia/commons/0/0c/Inspekt_desk_50kN_IMGP8563.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+
+![bg right fit](https://upload.wikimedia.org/wikipedia/commons/6/6f/Al_tensile_test.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+
 
 Annahme: konstante Spannung im Querschnitt
 
@@ -272,6 +275,9 @@ $S_0$: Anfangsquerschnitt, $L_0$: Anfangsmesslänge. Beide werden **vor** dem Ve
 [Video 1](https://eng.libretexts.org/Bookshelves/Materials_Science/TLP_Library_II/5%3A_Mechanical_Testing_of_Metals/5.5%3A_Tensile_Testing_-_Practical_Basics)
 
 ![bg right fit ](https://upload.wikimedia.org/wikipedia/commons/0/09/Cruciform.png)
+
+![bg right fit ](https://upload.wikimedia.org/wikipedia/commons/3/30/Pruefstaebchen.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+
 
 ---
 
@@ -396,7 +402,7 @@ Bestimmen Sie $S_0$, $L_0$, $E$, $R_{p0,2}$, $R_m$, $A$ und $Z$.
 
 </div>
 
-*Zeit: 8 Minuten, Taschenrechner*
+
 
 ---
 
