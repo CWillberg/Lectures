@@ -89,7 +89,6 @@ Solutions intentionally not on the slides.
 ---
 
 # Exercise 7.1
-## Loads at the free corner (exam type)
 
 <style scoped>section{font-size:25px;}</style>
 
@@ -108,7 +107,6 @@ c) the zero-force members
 ---
 
 # Exercise 7.2
-## Two loads, smaller truss
 
 <style scoped>section{font-size:25px;}</style>
 
@@ -127,7 +125,6 @@ b) all member forces $S_1 \dots S_5$ (tension or compression?)
 ---
 
 # Exercise 7.3
-## Inclined load at the inner joint
 
 <style scoped>section{font-size:25px;}</style>
 
@@ -147,7 +144,6 @@ d) Which members are zero-force members here - and why is the answer different f
 ---
 
 # Exercise 7.4
-## Supports swapped
 
 <style scoped>section{font-size:25px;}</style>
 
@@ -167,7 +163,6 @@ c) Which member now carries the vertical load into the support - compare with Ex
 ---
 
 # Exercise 7.5
-## Rectangular truss, inclined load
 
 <style scoped>section{font-size:25px;}</style>
 

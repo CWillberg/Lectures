@@ -10,6 +10,7 @@
 \tikzset{
   force/.style={-{Stealth[length=3mm]}, line width=1.2pt, color=mainblue},
   dim/.style={-{Stealth[length=2mm]}, line width=0.7pt, color=accent},
+  dimline/.style={dim, {Stealth[length=2mm]}-{Stealth[length=2mm]}},
   member/.style={line width=1.4pt, color=mainblue},
   cut/.style={accent, dashed, line width=1.1pt},
   every node/.append style={font=\sffamily}
@@ -68,11 +69,11 @@
 \node[accent, above] at (5,2.95) {\small cut};
 \draw[force] (4,1.3) -- (4,0.05);
 \node[above] at (4,1.35) {\small $P=2000\,\text{N}$};
-\draw[dim] (0,-1.9) -- (4,-1.9);
+\draw[dimline] (0,-1.9) -- (4,-1.9);
 \node[below] at (2,-1.95) {\small $4\,\text{m}$};
-\draw[dim] (4,-1.9) -- (8,-1.9);
+\draw[dimline] (4,-1.9) -- (8,-1.9);
 \node[below] at (6,-1.95) {\small $4\,\text{m}$};
-\draw[dim] (-1.1,0) -- (-1.1,2);
+\draw[dimline] (-1.1,0) -- (-1.1,2);
 \node[left] at (-1.15,1) {\small $2\,\text{m}$};
 \draw[accent, line width=0.7pt] ($(0,0)+(0:0.7)$) arc (0:45:0.7);
 \node[accent] at ($(0,0)+(22.5:1.15)$) {\small $45^\circ$};
@@ -107,9 +108,9 @@
 \node[accent, above] at (3,2.95) {\small cut};
 \draw[force] (2,3.3) -- (2,2.05);
 \node[above] at (2,3.35) {\small $P=1600\,\text{N}$};
-\draw[dim] (0,-1.9) -- (4,-1.9);
+\draw[dimline] (0,-1.9) -- (4,-1.9);
 \node[below] at (2,-1.95) {\small $4\,\text{m}$};
-\draw[dim] (4,-1.9) -- (8,-1.9);
+\draw[dimline] (4,-1.9) -- (8,-1.9);
 \node[below] at (6,-1.95) {\small $4\,\text{m}$};
 \draw[accent, line width=0.7pt] ($(0,0)+(0:0.7)$) arc (0:45:0.7);
 \node[accent] at ($(0,0)+(22.5:1.15)$) {\small $45^\circ$};
@@ -189,11 +190,11 @@
 \node[below] at (2,-1.35) {\small $Q=10\,\text{kN}$};
 \draw[force] (4,-0.08) -- (4,-1.3);
 \node[below] at (4,-1.35) {\small $P=20\,\text{kN}$};
-\draw[dim] (0,3.0) -- (2,3.0);
+\draw[dimline] (0,3.0) -- (2,3.0);
 \node[above] at (1,3.05) {\small $2\,\text{m}$};
-\draw[dim] (2,3.0) -- (4,3.0);
+\draw[dimline] (2,3.0) -- (4,3.0);
 \node[above] at (3,3.05) {\small $2\,\text{m}$};
-\draw[dim] (4.9,0) -- (4.9,2);
+\draw[dimline] (4.9,0) -- (4.9,2);
 \node[right] at (4.95,1) {\small $2\,\text{m}$};
 \draw[accent, line width=0.7pt] ($(4,0)+(135:0.7)$) arc (135:180:0.7);
 \node[accent] at ($(4,0)+(157.5:1.15)$) {\small $45^\circ$};
@@ -252,8 +253,8 @@
 \node[below] at (6,-1.55) {\small $20\,\text{kN}$};
 \draw[force] (9,-0.08) -- (9,-1.5);
 \node[below] at (9,-1.55) {\small $10\,\text{kN}$};
-\foreach \x in {0,3,6,9} {\draw[dim] (\x,-2.6) -- (\x+3,-2.6); \node[below] at (\x+1.5,-2.65) {\small $3\,\text{m}$};}
-\draw[dim] (-1.3,0) -- (-1.3,4);
+\foreach \x in {0,3,6,9} {\draw[dimline] (\x,-2.6) -- (\x+3,-2.6); \node[below] at (\x+1.5,-2.65) {\small $3\,\text{m}$};}
+\draw[dimline] (-1.3,0) -- (-1.3,4);
 \node[left] at (-1.35,2) {\small $4\,\text{m}$};
 \draw[accent, line width=0.7pt] ($(0,0)+(0:0.9)$) arc (0:53.13:0.9);
 \node[accent] at ($(0,0)+(26.565:1.9)$) {\small $\alpha = 53{,}1^\circ$};

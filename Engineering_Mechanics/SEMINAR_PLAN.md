@@ -33,7 +33,7 @@ Exercise counts for e_08–e_13 were not explicitly given by the professor — d
 
 ## Layout pitfall (learned in e_01 — avoid in e_02–e_12)
 
-On a `bg right fit` slide (narrow ~570px text column), a single H1 line that wraps to 2+ lines overlaps the body text below it (the H1 appears to be positioned without reserving space for wrapped lines). Fix: split into `# Exercise N.N` (short, always 1 line) + `## Subtitle` (separate line, wraps safely) rather than one long `# Exercise N.N - Long Description` heading. Keep any table on such a slide to short, single-line cell contents — a wrapping 5-row table can overflow the slide bottom.
+On a `bg right fit` slide (narrow ~570px text column), a single H1 line that wraps to 2+ lines overlaps the body text below it (the H1 appears to be positioned without reserving space for wrapped lines). Fix: use only the short `# Exercise N.N` heading (always 1 line) - **no `## Subtitle` under it** (2026-11-30: professor: costs too much space); the problem text already describes the setup. Keep any table on such a slide to short, single-line cell contents — a wrapping 5-row table can overflow the slide bottom.
 
 ## Support-symbol convention (established in e_03, reuse wherever a support/Lager appears)
 
@@ -46,6 +46,9 @@ Any figure introducing a support type shows **two stacked parts**: the physical 
 - Present the **angle/trigonometric method** and the **vector method** side by side (cols-2) as two equally valid solution routes wherever both apply
 
 ## Content conventions (per seminar file)
+
+- (2026-11-30) **Equations are never shrunk**: no `<style scoped>section{font-size:..}</style>` on slides with display math, and no equation wider than the text column (Marp auto-scales it down). Break long equations into 2 lines with `\begin{aligned}` (break before `\Rightarrow` / between `\qquad`-separated results); if the slide then overflows, split it into two slides with the same `bg right` figure.
+- (2026-11-30) **Dimension lines use double arrows** (`dimline` style = `dim` + `Stealth`-`Stealth`); single-headed `dim` is only for angle arcs and leaders. Distributed loads (`\qarrows`) must end on the beam line.
 
 - Each exercise: problem statement **with a figure**, immediately followed by a full step-by-step worked solution (not just an answer).
 - Figures: TikZ, compiled via the local TinyTeX pipeline (`lualatex` → PDF → PyMuPDF → PNG), same visual style/colors as `assets/Figures/werkstoffeigenschaften.png` (mainblue `#001158`, accent `#8592bc`, lightaccent `#e7e9f2`).

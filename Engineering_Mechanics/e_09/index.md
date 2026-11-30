@@ -38,7 +38,6 @@ Hochschule Magdeburg-Stendal
 ---
 
 # Exercise 9.1
-## Hinge next to a link support
 
 Segment 1: **fixed** $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **link support** $B$ at $\varphi=45^\circ$ ($4\ \text{m}$), to free end $C$ ($2\ \text{m}$ further), $P=800\ \text{N}$ at $C$.
 
@@ -66,12 +65,14 @@ Segment 1 receives the reversed hinge force: $1200\ \text{N}$ rightward, $400\ \
 ![bg right fit](./assets/em_s08_ex1_fbd.png)
 
 $$\boxed{A_x=-1200\ \text{N}} \qquad \boxed{A_y=-400\ \text{N}}$$
-$$\sum M_A = M_A+400\cdot3=0 \ \Rightarrow\ \boxed{M_A=-1200\ \text{N}\!\cdot\!\text{m}}$$
+$$\begin{aligned}
+& \sum M_A = M_A+400\cdot3=0 \\
+&\quad \Rightarrow\ \boxed{M_A=-1200\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 ---
 
 # Exercise 9.2
-## Two hinges, three segments
 
 $A$ (fixed) - $G_1$ ($2\ \text{m}$) - $D$ (roller, $3\ \text{m}$) - $G_2$ ($2\ \text{m}$) - $B$ (roller, $3\ \text{m}$) - $C$ (free end, $2\ \text{m}$), $P=900\ \text{N}$ at $C$.
 
@@ -94,7 +95,6 @@ $A$ (fixed) - $G_1$ ($2\ \text{m}$) - $D$ (roller, $3\ \text{m}$) - $G_2$ ($2\ \
 ---
 
 # Exercise 9.3
-## Applied couple instead of a point load
 
 Segment 1: **fixed** $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **roller** $B$ ($4\ \text{m}$), to free end $C$ ($2\ \text{m}$ further) - but now an **applied couple** $M_0=600\ \text{N}\!\cdot\!\text{m}$ acts at $C$, no force.
 
@@ -108,7 +108,11 @@ Segment 1: **fixed** $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **roll
 
 A pure couple still needs $\sum M=0$ - but contributes **no** term to $\sum F_x$ or $\sum F_y$ directly, and (having no lever arm of its own) enters the moment equation unchanged:
 
-$$\sum M_G = B_y\cdot4+M_0=0 \ \Rightarrow\ \boxed{B_y=-150\ \text{N}}, \qquad G_y=0-(-150)=\boxed{150\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_G = B_y\cdot4+M_0=0 \\
+&\quad \Rightarrow\ \boxed{B_y=-150\ \text{N}} \\
+& G_y=0-(-150)=\boxed{150\ \text{N}}
+\end{aligned}$$
 
 Segment 1 receives $150\ \text{N}$ **downward**: $\boxed{A_y=150\ \text{N}}$, $\sum M_A=M_A-150\cdot3=0\Rightarrow\boxed{M_A=450\ \text{N}\!\cdot\!\text{m}}$
 

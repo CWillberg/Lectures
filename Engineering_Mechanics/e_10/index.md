@@ -67,7 +67,6 @@ This seminar only needs $V(x)$ and $M(x)$ - no axial load acts in any example, s
 ---
 
 # Exercise 10.1
-## Simply supported beam, one point load
 
 Beam $AB$ ($L=6\ \text{m}$): pin at $A$, roller at $B$. $P=1200\ \text{N}$ at $2\ \text{m}$ from $A$.
 
@@ -81,8 +80,12 @@ Beam $AB$ ($L=6\ \text{m}$): pin at $A$, roller at $B$. $P=1200\ \text{N}$ at $2
 
 Reactions: $A_y=P\cdot\frac{4}{6}=800\ \text{N}$, $B_y=P\cdot\frac{2}{6}=400\ \text{N}$.
 
-$$0\le x<2:\quad V=A_y=800\ \text{N} \ \text{(const.)}, \qquad M(x)=A_y\,x$$
-$$2<x\le6:\quad V=A_y-P=-400\ \text{N} \ \text{(const.)}, \qquad M(x)=A_y\,x-P(x-2)$$
+$$\begin{aligned}
+0\le x<2: &\quad V=A_y=800\ \text{N} \\
+&\quad M(x)=A_y\,x \\[4pt]
+2<x\le6: &\quad V=A_y-P=-400\ \text{N} \\
+&\quad M(x)=A_y\,x-P(x-2)
+\end{aligned}$$
 
 $M$ is **linear** on each side, peaking at the load: $M(2)=1600\ \text{N}\!\cdot\!\text{m}$. $V$ **jumps** by $-P$ exactly where the point load acts - a general rule.
 
@@ -91,7 +94,6 @@ $M$ is **linear** on each side, peaking at the load: $M(2)=1600\ \text{N}\!\cdot
 ---
 
 # Exercise 10.2
-## Cantilever, tip load
 
 Cantilever $AB$ ($L=3\ \text{m}$): fixed at $A$, free at $B$, $P=900\ \text{N}$ at the tip.
 
@@ -105,8 +107,17 @@ Cantilever $AB$ ($L=3\ \text{m}$): fixed at $A$, free at $B$, $P=900\ \text{N}$ 
 
 For a cantilever, cut from the **free end** - that side never needs the (unknown) reactions. Measuring $\xi$ from the tip ($\xi=0$ at $B$, $\xi=L$ at $A$):
 
-$$V(\xi)=-P=-900\ \text{N} \ \text{(constant over the whole length)}$$
-$$M(\xi)=-P\,\xi \ \Rightarrow\ M(0)=0,\quad M(L)=-900\cdot3=-2700\ \text{N}\!\cdot\!\text{m}$$
+$$\begin{aligned}
+V(\xi) &= -P=-900\ \text{N} \\
+M(\xi) &= -P\,\xi, \quad M(0)=0 \\
+M(L) &= -900\cdot3=-2700\ \text{N}\!\cdot\!\text{m}
+\end{aligned}$$
+
+![bg right fit](./assets/em_s09_ex2_solution.png)
+
+---
+
+## Solution 10.2 - interpretation
 
 $M$ is **negative throughout** - hogging (top fibre in tension), the opposite of Exercise 10.1's sagging. $V$ is constant, $M$ is linear - just like a point-load region, but with no second region to switch to.
 
@@ -115,7 +126,6 @@ $M$ is **negative throughout** - hogging (top fibre in tension), the opposite of
 ---
 
 # Exercise 10.3
-## Simply supported beam, full uniform load
 
 Beam $AB$ ($L=4\ \text{m}$): pin at $A$, roller at $B$, $q=500\ \text{N/m}$ over the whole span.
 
@@ -129,8 +139,11 @@ Beam $AB$ ($L=4\ \text{m}$): pin at $A$, roller at $B$, $q=500\ \text{N/m}$ over
 
 By symmetry, $A_y=B_y=q L/2=1000\ \text{N}$.
 
-$$V(x)=A_y-q\,x=1000-500x \quad \text{(linear, crosses zero at midspan)}$$
-$$M(x)=A_y\,x-\frac{q\,x^2}{2}=1000x-250x^2 \quad \text{(parabolic)}$$
+$$\begin{aligned}
+V(x) &= A_y-q\,x=1000-500x \\
+M(x) &= A_y\,x-\frac{q\,x^2}{2} \\
+&= 1000x-250x^2
+\end{aligned}$$
 
 Unlike the point-load case, $q$ is distributed: $V$ is now **linear**, not constant, and $M$ is **parabolic**, not piecewise-straight. $M$ is maximal at $x=2\ \text{m}$ (where $V=0$): $M(2)=1000\ \text{N}\!\cdot\!\text{m}$.
 

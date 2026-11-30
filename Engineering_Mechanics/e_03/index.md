@@ -141,7 +141,6 @@ Every problem in this seminar is set up this way - solvable with $\sum F_x=0$, $
 ---
 
 # Exercise 3.1
-## Two struts (concurrent system)
 
 A joint $C$ carries a weight $W=800\ \text{N}$ and is held by two pendulum struts: strut $AC$ at $35^\circ$ and strut $BC$ at $60^\circ$ to the horizontal.
 
@@ -166,7 +165,6 @@ Both come out **positive** - both struts are in tension (pulling on $C$), consis
 ---
 
 # Exercise 3.2
-## Simple beam, point load
 
 Beam $AB$ ($6\ \text{m}$): **pin support** at $A$, **roller support** at $B$. A downward force $F=900\ \text{N}$ acts $4\ \text{m}$ from $A$.
 
@@ -191,7 +189,6 @@ $$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x = 0}$$
 ---
 
 # Exercise 3.3
-## Cantilever, point load
 
 A cantilever beam is fixed (**fixed support**) at $A$ and free at $B$, length $L=3\ \text{m}$. A downward force $F=600\ \text{N}$ acts at the free end $B$.
 
@@ -214,7 +211,6 @@ The fixed support must supply a reaction **moment** as well as a force - that is
 ---
 
 # Exercise 3.4
-## Cantilever, inclined load
 
 Same cantilever, fixed support at $A$, length $L=2.5\ \text{m}$ - but now the load $F=500\ \text{N}$ at $B$ acts at $40^\circ$ below the horizontal (down and to the right).
 
@@ -237,7 +233,6 @@ Only the load's **vertical** component contributes to the moment about $A$ (the 
 ---
 
 # Exercise 3.5
-## Pin support and link support
 
 Beam $AB$ ($4\ \text{m}$): **pin support** at $A$, **link support** at $B$ mounted at $\varphi=50^\circ$ to the horizontal. A downward force $F=700\ \text{N}$ acts $2.5\ \text{m}$ from $A$.
 

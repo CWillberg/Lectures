@@ -63,7 +63,6 @@ If two of the three cut forces **intersect** at a point, taking $\sum M$ about *
 ---
 
 # Exercise 6.1
-## Warren truss, load at the bottom-chord joint
 
 Truss $A$-$B$-$C$-$D$-$E$ (5 joints, span $8\ \text{m}$, height $2\ \text{m}$, all diagonals at $45^\circ$): **pin** at $A$, **roller** at $E$. A load $P=2000\ \text{N}$ acts at $C$.
 
@@ -127,14 +126,16 @@ With $S_{DE}$ known, joint $D$ has 2 unknowns left ($S_{BD}$, $S_{CD}$).
 $$\sum F_y = -S_{CD}\sin45^\circ - S_{DE}\sin45^\circ = 0$$
 $$\Rightarrow\ \boxed{S_{CD}=-S_{DE}=1414.2\ \text{N (T)}}$$
 
-$$\sum F_x = -S_{BD} - S_{CD}\cos45^\circ + S_{DE}\cos45^\circ = 0$$
+$$\begin{aligned}
+\sum F_x &= -S_{BD} - S_{CD}\cos45^\circ \\
+&\quad + S_{DE}\cos45^\circ = 0
+\end{aligned}$$
 $$\Rightarrow\ S_{BD} = -1000 - 1000 = \boxed{-2000\ \text{N (C)}}$$
 
 ---
 
 ## Method of sections vs. method of joints - same result
 
-<style scoped>section{font-size:24px;}</style>
 
 | Member | Method of sections (one cut, right part) | Method of joints (joints $E$, $D$) |
 |---|---|---|
@@ -149,7 +150,6 @@ Same mechanics, different bookkeeping: the method of joints also delivers $S_{DE
 ---
 
 # Exercise 6.2
-## Same truss, asymmetric load at a top-chord joint
 
 Same truss, but now $P=1600\ \text{N}$ acts at $B$ only (not at $C$).
 
@@ -161,7 +161,11 @@ Same truss, but now $P=1600\ \text{N}$ acts at $B$ only (not at $C$).
 
 ## Solution 6.2 - reactions and the cut
 
-$$\sum M_A = E_y\cdot8-P\cdot2=0 \ \Rightarrow\ E_y=400\ \text{N}, \qquad \boxed{A_y=1200\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_A = E_y\cdot8-P\cdot2=0 \\
+&\quad \Rightarrow\ E_y=400\ \text{N} \\
+& \boxed{A_y=1200\ \text{N}}
+\end{aligned}$$
 
 Cut at $x=3\ \text{m}$ crosses $AC$ (bottom), $BC$ (diagonal), $BD$ (top) - all reachable from joints $A$, $B$.
 
@@ -182,7 +186,6 @@ $$\sum M_C = -A_y\cdot4 + P\cdot2 - S_{BD}\cdot2 = 0 \ \Rightarrow\ \boxed{S_{BD
 ---
 
 # Exercise 6.3
-## Same cut as 6.1 - finding only $S_{CD}$
 
 Same truss as Exercise 6.1, same cut at $x=5\ \text{m}$, but now $P=3000\ \text{N}$ at $C$ (symmetric, scaled up). This time we only need the diagonal force $S_{CD}$.
 
@@ -203,9 +206,7 @@ $$\sum F_y = E_y - S_{CD}\sin45^\circ = 0 \ \Rightarrow\ S_{CD}=\frac{1500}{\sin
 ---
 
 # Exercise 6.4
-## Wall-mounted cantilever truss (exam type)
 
-<style scoped>section{font-size:24px;}</style>
 
 Truss $A$-$B$-$C$-$D$-$E$ fixed to a wall by **two pins** ($r = 4$) at $A(0,0)$ and $B(0,2)$; panels $2\ \text{m}$, height $2\ \text{m}$ (diagonals at $45^\circ$). Loads $Q=10\ \text{kN}$ at $D$, $P=20\ \text{kN}$ at the tip $E$.
 
@@ -220,7 +221,6 @@ c) the support reactions at $A$ and $B$
 
 ## Solution 6.4 a) - joints E and D
 
-<style scoped>section{font-size:24px;}</style>
 
 **Tip:** with two pins at the wall the reactions (4 unknowns) cannot be found first - start at the **free end** instead.
 
@@ -236,7 +236,6 @@ $$\sum F_x = -S_{AD} + S_{DE} = 0 \ \Rightarrow\ \boxed{S_{AD}=-20\ \text{kN (C)
 
 ## Solution 6.4 a) - joint C
 
-<style scoped>section{font-size:24px;}</style>
 
 **Joint C** (unknowns $S_{BC}$, $S_{AC}$; $S_{AC}$ points from $C$ towards $A$, i.e. down-left):
 
@@ -252,7 +251,6 @@ Upper chord in **tension**, lower chord in **compression** - like a cantilever b
 
 ## Solution 6.4 b) - check with one section cut
 
-<style scoped>section{font-size:24px;}</style>
 
 Cut between wall and $C$/$D$, keep the **right** part ($C$, $D$, $E$) - no reactions needed.
 
@@ -286,9 +284,7 @@ $$A_y = -S_{AC}\sin45^\circ = 30\ \text{kN}$$
 ---
 
 # Exercise 6.5
-## Bridge truss with three loads (exam type)
 
-<style scoped>section{font-size:24px;}</style>
 
 Pratt truss, 4 panels of $3\ \text{m}$, height $4\ \text{m}$ (diagonals at $\alpha = 53.1^\circ$ to the horizontal: $\sin\alpha=0.8$, $\cos\alpha=0.6$). **Pin** at $A$, **roller** at $E$. Loads $30\ \text{kN}$ at $B$, $20\ \text{kN}$ at $C$, $10\ \text{kN}$ at $D$.
 
@@ -316,7 +312,6 @@ Careful: $BF$ and $DH$ look similar, but joints $B$ and $D$ **are loaded** - the
 
 ## Solution 6.5 c) - section cut in panel B-C
 
-<style scoped>section{font-size:24px;}</style>
 
 Cut through $FG$, $FC$, $BC$; keep the **left** part ($A$, $B$, $F$).
 
@@ -326,9 +321,18 @@ $\sum M_F$ ($S_{FG}$, $S_{FC}$ pass through $F$):
 $$-A_y\cdot3 + S_{BC}\cdot4 = 0 \Rightarrow \boxed{S_{BC}=26.25\ \text{kN (T)}}$$
 
 $\sum M_C$ ($S_{BC}$, $S_{FC}$ pass through $C$):
-$$-A_y\cdot6 + 30\cdot3 - S_{FG}\cdot4 = 0 \Rightarrow \boxed{S_{FG}=-30\ \text{kN (C)}}$$
+$$\begin{aligned}
+& -A_y\cdot6 + 30\cdot3 - S_{FG}\cdot4 = 0 \\
+&\quad \Rightarrow\ \boxed{S_{FG}=-30\ \text{kN (C)}}
+\end{aligned}$$
 
-$\sum F_y$:
+---
+
+## Solution 6.5 c) - section cut (cont.)
+
+![bg right:40% fit](./assets/em_s06_ex5_fbd.png)
+
+$\sum F_y$ ($S_{FC}$ is the only member with a vertical component):
 $$A_y - 30 - 0.8\,S_{FC} = 0 \Rightarrow \boxed{S_{FC}=6.25\ \text{kN (T)}}$$
 
 Check $\sum F_x$: $26.25 - 30 + 0.6\cdot6.25 = 0$ ✓

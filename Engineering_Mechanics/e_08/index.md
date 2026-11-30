@@ -65,7 +65,6 @@ A segment resting on the hinge alone (no support of its own) is **not** stable -
 ---
 
 # Exercise 8.1
-## Fixed support, hinge, roller, overhang load
 
 Segment 1: **fixed** at $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **roller** $B$ ($4\ \text{m}$) to free end $C$ ($2\ \text{m}$ further), with $P=1000\ \text{N}$ at $C$.
 
@@ -79,8 +78,14 @@ Segment 1: **fixed** at $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **r
 
 Segment 2 (hinge $G$ + roller $B$) is determinate on its own - solve it first:
 
-$$\sum M_G = B_y\cdot4 - P\cdot6=0 \ \Rightarrow\ \boxed{B_y=1500\ \text{N}}$$
-$$\sum F_y = G_y+B_y-P=0 \ \Rightarrow\ G_y=1000-1500=\boxed{-500\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_G = B_y\cdot4 - P\cdot6=0 \\
+&\quad \Rightarrow\ \boxed{B_y=1500\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = G_y+B_y-P=0 \\
+&\quad \Rightarrow\ G_y=1000-1500=\boxed{-500\ \text{N}}
+\end{aligned}$$
 
 $G_y$ negative: segment 1 actually pulls **down** on segment 2 at $G$ (the overhang moment at $C$ overpowers the roller alone).
 
@@ -101,7 +106,6 @@ Check (whole system): $A_y+B_y-P=-500+1500-1000=0$ ✓
 ---
 
 # Exercise 8.2
-## Pin, roller, hinge, roller - load between hinge and far support
 
 Segment 1: **pin** $A$, **roller** $D$ ($3\ \text{m}$ apart), to hinge $G$ ($2\ \text{m}$ further). Segment 2: $G$ to **roller** $B$ ($3\ \text{m}$), $P=900\ \text{N}$ at midspan.
 
@@ -111,21 +115,34 @@ Segment 1: **pin** $A$, **roller** $D$ ($3\ \text{m}$ apart), to hinge $G$ ($2\ 
 
 ---
 
-## Solution 8.2 - segment 2 first, then segment 1
+## Solution 8.2 - segment 2 first
 
 Segment 2 (hinge + roller, determinate alone):
-$$\sum M_G = B_y\cdot3 - P\cdot1.5=0 \ \Rightarrow\ \boxed{B_y=450\ \text{N}}, \qquad G_y=900-450=\boxed{450\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_G = B_y\cdot3 - P\cdot1.5=0 \\
+&\quad \Rightarrow\ \boxed{B_y=450\ \text{N}} \\
+& G_y=900-450=\boxed{450\ \text{N}}
+\end{aligned}$$
+
+![bg right fit](./assets/em_s07_ex2_fbd.png)
+
+---
+
+## Solution 8.2 - segment 1
 
 Segment 1 receives $450\ \text{N}$ **downward** at $G$ (opposite of $G_y$ above):
 
-$$\sum M_A = D_y\cdot3 - 450\cdot5=0 \ \Rightarrow\ \boxed{D_y=750\ \text{N}}, \qquad \sum F_y: \boxed{A_y=450-750=-300\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_A = D_y\cdot3 - 450\cdot5=0 \\
+&\quad \Rightarrow\ \boxed{D_y=750\ \text{N}} \\
+& \sum F_y: \boxed{A_y=450-750=-300\ \text{N}}
+\end{aligned}$$
 
 ![bg right fit](./assets/em_s07_ex2_fbd.png)
 
 ---
 
 # Exercise 8.3
-## Fixed support, hinge, then a distributed load over the whole second segment
 
 Segment 1: **fixed** at $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **roller** $B$ ($4\ \text{m}$) to free end $C$ ($2\ \text{m}$ further) - but now $q=500\ \text{N/m}$ acts over the **entire** $6\ \text{m}$ of segment 2.
 
@@ -139,11 +156,18 @@ Segment 1: **fixed** at $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **r
 
 Resultant $R=q\cdot6=3000\ \text{N}$ at the centroid, $3\ \text{m}$ from $G$ (Seminar 4 technique). Segment 2:
 
-$$\sum M_G = B_y\cdot4-R\cdot3=0 \ \Rightarrow\ \boxed{B_y=2250\ \text{N}}, \qquad G_y=3000-2250=\boxed{750\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_G = B_y\cdot4-R\cdot3=0 \\
+&\quad \Rightarrow\ \boxed{B_y=2250\ \text{N}} \\
+& G_y=3000-2250=\boxed{750\ \text{N}}
+\end{aligned}$$
 
 Segment 1 receives $750\ \text{N}$ **downward** at $G$:
 
-$$\boxed{A_x=0}, \qquad \boxed{A_y=750\ \text{N}}, \qquad \boxed{M_A=2250\ \text{N}\!\cdot\!\text{m}}$$
+$$\begin{aligned}
+& \boxed{A_x=0}, \quad \boxed{A_y=750\ \text{N}} \\
+& \boxed{M_A=2250\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 ![bg right fit](./assets/em_s07_ex3_fbd.png)
 

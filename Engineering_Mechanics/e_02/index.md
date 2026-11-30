@@ -103,16 +103,26 @@ Two couples act about the origin: $F_A=100\ \text{N}$ at $a=0.5\ \text{m}$ above
 
 ![bg right fit](./assets/em_s02_two_couples.png)
 
+---
+
+## Adding two couples - result
+
+![bg right fit](./assets/em_s02_two_couples.png)
+
 Each couple's moment is **independent of the reference point** - only its magnitude, distance, and sense of rotation matter:
 
-$$M_A = -F_A\cdot(2a) = -100\cdot1.0 = -100\ \text{N}\!\cdot\!\text{m} \ \text{(CW, negative)}$$
-$$M_B = +F_B\cdot(2b) = 150\cdot0.8 = +120\ \text{N}\!\cdot\!\text{m} \ \text{(CCW, positive)}$$
-$$\sum M = M_A + M_B = \boxed{+20\ \text{N}\!\cdot\!\text{m}} \ \text{(net CCW)}$$
+$$\begin{aligned}
+M_A &= -F_A\cdot(2a) = -100\cdot1.0 \\
+&= -100\ \text{N}\!\cdot\!\text{m} \quad \text{(CW, negative)} \\[6pt]
+M_B &= +F_B\cdot(2b) = 150\cdot0.8 \\
+&= +120\ \text{N}\!\cdot\!\text{m} \quad \text{(CCW, positive)} \\[6pt]
+\sum M &= M_A + M_B \\
+&= \boxed{+20\ \text{N}\!\cdot\!\text{m}} \quad \text{(net CCW)}
+\end{aligned}$$
 
 ---
 
 # Exercise 2.1
-## Resultant of two parallel forces
 
 A horizontal beam $AB$ carries two downward forces: $F_1=400\ \text{N}$ at $1\ \text{m}$ from $A$, and $F_2=600\ \text{N}$ at $3.5\ \text{m}$ from $A$.
 
@@ -137,7 +147,6 @@ $$\boxed{\bar{x} = 2.5\ \text{m from } A}$$
 ---
 
 # Exercise 2.2
-## Force-couple equivalent
 
 A force $F=500\ \text{N}$ acts at point $B=(3,2)\ \text{m}$, directed $30^\circ$ above the horizontal.
 
@@ -162,7 +171,6 @@ The equivalent system at $O$: the same force $F=500\ \text{N}$ at $30^\circ$, **
 ---
 
 # Exercise 2.3
-## Bar with a pin, a force, and a couple
 
 A rigid bar $AB$ (length $4\ \text{m}$) is pinned at $A$. A downward force $F=300\ \text{N}$ acts $3\ \text{m}$ from $A$, and an applied couple $M=200\ \text{N}\!\cdot\!\text{m}$ (counterclockwise) acts on the bar.
 
@@ -189,7 +197,6 @@ $$\sum F_y = A_y + P - F = 0 \quad\Rightarrow\quad A_y = 300 - 175 = \boxed{125\
 ---
 
 # Exercise 2.4
-## Reducing a force and a couple to a single force
 
 A force $F=200\ \text{N}$ acts downward at $x=1\ \text{m}$ from $O$. A couple $M=150\ \text{N}\!\cdot\!\text{m}$ (counterclockwise) also acts on the body.
 
@@ -215,7 +222,6 @@ The single equivalent force is **closer to $O$** than the original force - the c
 ---
 
 # Exercise 2.5
-## Shifting a force - the Versatzmoment
 
 A force $F$ acts along a line of action a perpendicular distance $d$ from a point $O$. We want to redraw $F$ so that it acts **through $O$** instead.
 

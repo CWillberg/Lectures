@@ -49,7 +49,10 @@ Hochschule Magdeburg-Stendal
 
 The simplest and most common case: $q(x)=q_0=\text{const.}$
 
-$$R = q_0\cdot\ell \quad\text{acting at the \textbf{midpoint}}\ \ell/2$$
+$$\begin{aligned}
+& R = q_0\cdot\ell \\
+&\quad \text{acting at the \textbf{midpoint}}\ \ell/2
+\end{aligned}$$
 
 Because the load is constant, its resultant is simply "intensity times length," acting through the centroid of a rectangle - the midpoint.
 
@@ -61,7 +64,10 @@ Because the load is constant, its resultant is simply "intensity times length," 
 
 A **linearly varying** load, zero at one end and $q_0$ at the other. Its resultant equals the **area of the triangle**:
 
-$$R = \tfrac{1}{2}q_0\cdot\ell \quad\text{acting at}\ \tfrac{2}{3}\ell\ \text{from the zero end}$$
+$$\begin{aligned}
+& R = \tfrac{1}{2}q_0\cdot\ell \\
+&\quad \text{acting at}\ \tfrac{2}{3}\ell\ \text{from the zero end}
+\end{aligned}$$
 
 The resultant sits closer to the **tall** end, since more of the load is concentrated there.
 
@@ -80,7 +86,6 @@ The resultant sits closer to the **tall** end, since more of the load is concent
 ---
 
 # Exercise 4.1
-## Beam with two point loads
 
 Beam $AB$ ($8\ \text{m}$): **pin support** at $A$, **roller support** at $B$. Two downward point loads: $F_1=1000\ \text{N}$ at $3\ \text{m}$ from $A$, $F_2=1500\ \text{N}$ at $6\ \text{m}$ from $A$.
 
@@ -96,14 +101,19 @@ Free-body diagram: $A_x$, $A_y$ at $A$; $B_y$ at $B$; $F_1$, $F_2$ downward at $
 
 ![bg right fit](./assets/em_s04_ex1_fbd.png)
 
-$$\sum M_A = B_y\cdot8 - F_1\cdot3 - F_2\cdot6 = 0 \ \Rightarrow\ B_y = \frac{3000+9000}{8} = \boxed{1500\ \text{N}}$$
-$$\sum F_y = A_y+B_y-F_1-F_2=0 \ \Rightarrow\ \boxed{A_y = 1000\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_A = B_y\cdot8 - F_1\cdot3 - F_2\cdot6 = 0 \\
+&\quad \Rightarrow\ B_y = \frac{3000+9000}{8} = \boxed{1500\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y+B_y-F_1-F_2=0 \\
+&\quad \Rightarrow\ \boxed{A_y = 1000\ \text{N}}
+\end{aligned}$$
 $$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x=0}$$
 
 ---
 
 # Exercise 4.2
-## Beam with full uniform load and point load
 
 Beam $AB$ ($L=6\ \text{m}$): **pin** at $A$, **roller** at $B$. A uniform load $q=400\ \text{N/m}$ acts over the full span, plus a point load $F=600\ \text{N}$ at $4\ \text{m}$ from $A$.
 
@@ -119,13 +129,19 @@ Replace $q$ by its resultant $R=q\cdot L = 400\cdot6=2400\ \text{N}$, acting at 
 
 ![bg right fit](./assets/em_s04_ex3_fbd.png)
 
-$$\sum M_A = B_y\cdot6 - R\cdot3 - F\cdot4=0 \ \Rightarrow\ B_y=\frac{7200+2400}{6}=\boxed{1600\ \text{N}}$$
-$$\sum F_y = A_y+B_y-R-F=0 \ \Rightarrow\ \boxed{A_y=1400\ \text{N}} \qquad \boxed{A_x=0}$$
+$$\begin{aligned}
+& \sum M_A = B_y\cdot6 - R\cdot3 - F\cdot4=0 \\
+&\quad \Rightarrow\ B_y=\frac{7200+2400}{6}=\boxed{1600\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y+B_y-R-F=0 \\
+&\quad \Rightarrow\ \boxed{A_y=1400\ \text{N}} \\
+& \boxed{A_x=0}
+\end{aligned}$$
 
 ---
 
 # Exercise 4.3
-## Cantilever with force and applied couple
 
 Cantilever $AB$ ($L=2\ \text{m}$), **fixed support** at $A$. At the free end $B$: a downward force $F=800\ \text{N}$ **and** an applied couple $M_0=400\ \text{N}\!\cdot\!\text{m}$ (counterclockwise).
 
@@ -142,13 +158,19 @@ An **applied couple** enters the moment equation directly - with no lever arm, s
 ![bg right fit](./assets/em_s04_ex2_fbd.png)
 
 $$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x=0}$$
-$$\sum F_y = A_y - F = 0 \ \Rightarrow\ \boxed{A_y = 800\ \text{N}}$$
-$$\sum M_A = M_A + M_0 - F\cdot L = 0 \ \Rightarrow\ M_A = 800\cdot2-400=\boxed{1200\ \text{N}\!\cdot\!\text{m}}$$
+$$\begin{aligned}
+& \sum F_y = A_y - F = 0 \\
+&\quad \Rightarrow\ \boxed{A_y = 800\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum M_A = M_A + M_0 - F\cdot L = 0 \\
+&\quad \Rightarrow\ M_A = 800\cdot2-400 \\
+&\quad \phantom{\Rightarrow\ M_A} = \boxed{1200\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 ---
 
 # Exercise 4.4
-## Beam with partial uniform load and link support
 
 Beam $AB$ ($L=5\ \text{m}$): **pin** at $A$, **link support** at $B$, mounted at $\varphi=40^\circ$. A uniform load $q=300\ \text{N/m}$ acts only over the middle $3\ \text{m}$ (from $1\ \text{m}$ to $4\ \text{m}$ from $A$).
 
@@ -164,14 +186,31 @@ The resultant of the **loaded segment only** is $R=q\cdot b = 300\cdot3=900\ \te
 
 ![bg right fit](./assets/em_s04_ex4_fbd.png)
 
-$$\sum M_A : S\cos40^\circ\cdot5 - R\cdot2.5=0 \ \Rightarrow\ S=\frac{900\cdot2.5}{5\cos40^\circ}\approx\boxed{587.4\ \text{N}}$$
-$$\sum F_y : A_y+S\cos40^\circ-R=0 \ \Rightarrow\ \boxed{A_y = 900-450=450\ \text{N}}$$
-$$\sum F_x : A_x+S\sin40^\circ=0 \ \Rightarrow\ \boxed{A_x\approx-377.5\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_A : S\cos40^\circ\cdot5 - R\cdot2.5=0 \\
+&\quad \Rightarrow\ S=\frac{900\cdot2.5}{5\cos40^\circ}\approx\boxed{587.4\ \text{N}}
+\end{aligned}$$
+
+---
+
+## Solution 4.4 - Free Body Diagram (cont.)
+
+![bg right fit](./assets/em_s04_ex4_fbd.png)
+
+With $S\approx587.4\ \text{N}$ the two force equilibria give the pin reactions:
+
+$$\begin{aligned}
+& \sum F_y : A_y+S\cos40^\circ-R=0 \\
+&\quad \Rightarrow\ \boxed{A_y = 900-450=450\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x : A_x+S\sin40^\circ=0 \\
+&\quad \Rightarrow\ \boxed{A_x\approx-377.5\ \text{N}}
+\end{aligned}$$
 
 ---
 
 # Exercise 4.5
-## Beam with triangular load
 
 Beam $AB$ ($L=6\ \text{m}$): **pin** at $A$, **roller** at $B$. A triangular load acts over the full span: zero at $A$, rising to $q_0=600\ \text{N/m}$ at $B$.
 
@@ -187,8 +226,15 @@ Replace the triangular load by its resultant $R=\tfrac12 q_0 L = \tfrac12\cdot60
 
 ![bg right fit](./assets/em_s04_ex5_triangular_fbd.png)
 
-$$\sum M_A = B_y\cdot6 - R\cdot4=0 \ \Rightarrow\ B_y=\frac{1800\cdot4}{6}=\boxed{1200\ \text{N}}$$
-$$\sum F_y = A_y+B_y-R=0 \ \Rightarrow\ \boxed{A_y=600\ \text{N}} \qquad \boxed{A_x=0}$$
+$$\begin{aligned}
+& \sum M_A = B_y\cdot6 - R\cdot4=0 \\
+&\quad \Rightarrow\ B_y=\frac{1800\cdot4}{6}=\boxed{1200\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y+B_y-R=0 \\
+&\quad \Rightarrow\ \boxed{A_y=600\ \text{N}} \\
+& \boxed{A_x=0}
+\end{aligned}$$
 
 ---
 

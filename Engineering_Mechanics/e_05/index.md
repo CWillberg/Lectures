@@ -61,7 +61,6 @@ Large spans from slender steel members - each member carries only tension or com
 
 ## Overview
 
-<style scoped>section{font-size:24px;}</style>
 
 - **Member, bar**: a straight, slender bar connected to the rest of the structure by a pin at each end, loaded only at these ends (strut - bar under compression, tie - bar under tension)
 - **Truss**: a structure built only from such members, joined at pin joints
@@ -79,7 +78,6 @@ Large spans from slender steel members - each member carries only tension or com
 
 ## What is a truss?
 
-<style scoped>section{font-size:24px;}</style>
 
 ![bg right fit](./assets/em_s05_concept.png)
 
@@ -126,7 +124,6 @@ Spotting these *before* solving saves work - but when in doubt, the joint equati
 ---
 
 # Exercise 5.1
-## Simple triangular truss
 
 Truss $ABC$: **pin** at $A$, **roller** at $B$, apex $C$ above the midpoint. Base $4\ \text{m}$, height $3\ \text{m}$; both inclined members make $\theta = 56.3^\circ$ with the horizontal. A vertical load $P=1000\ \text{N}$ acts at $C$.
 
@@ -153,8 +150,16 @@ Joint $B$ has only 2 unknowns ($S_{AB}$, $S_{BC}$) - start here.
 
 ![bg right fit](./assets/em_s05_ex1_jointB.png)
 
-$$\sum F_y = B_y + S_{BC}\sin\theta = 0 \ \Rightarrow\ S_{BC}=\frac{-500}{0.8321}\approx\boxed{-601.0\ \text{N} \;(\text{C})}$$
-$$\sum F_x = -S_{AB} - S_{BC}\cos\theta = 0 \ \Rightarrow\ S_{AB}=-S_{BC}\cos\theta\approx\boxed{333.3\ \text{N} \;(\text{T})}$$
+$$\begin{aligned}
+& \sum F_y = B_y + S_{BC}\sin\theta = 0 \\
+&\quad \Rightarrow\ S_{BC}=\frac{-500}{0.8321} \\
+&\quad \phantom{\Rightarrow\ S_{BC}} \approx\boxed{-601.0\ \text{N} \;(\text{C})}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = -S_{AB} - S_{BC}\cos\theta = 0 \\
+&\quad \Rightarrow\ S_{AB}=-S_{BC}\cos\theta \\
+&\quad \phantom{\Rightarrow\ S_{AB}} \approx\boxed{333.3\ \text{N} \;(\text{T})}
+\end{aligned}$$
 
 ---
 
@@ -164,14 +169,16 @@ With $S_{AB}$ now known, joint $A$ has only 1 new unknown, $S_{AC}$.
 
 ![bg right fit](./assets/em_s05_ex1_jointA.png)
 
-$$\sum F_y = A_y + S_{AC}\sin\theta = 0 \ \Rightarrow\ S_{AC}\approx\boxed{-601.0\ \text{N} \;(\text{C})}$$
+$$\begin{aligned}
+& \sum F_y = A_y + S_{AC}\sin\theta = 0 \\
+&\quad \Rightarrow\ S_{AC}\approx\boxed{-601.0\ \text{N} \;(\text{C})}
+\end{aligned}$$
 
 Matches $S_{BC}$ by symmetry - the bottom chord $AB$ is in **tension**, both inclined legs are in **compression**, as expected for an A-frame carrying a downward apex load.
 
 ---
 
 # Exercise 5.2
-## Two-triangle truss, off-centre load
 
 Truss $A$–$B$–$C$–$D$: **pin** at $A$, **roller** at $C$, bottom chord $AB=BC=2\ \text{m}$, apex $D$ at height $2\ \text{m}$, $1\ \text{m}$ to the right of $A$ (not above the centre). Angles with the horizontal: $AD$: $63.4^\circ$, $BD$: $116.6^\circ$ (measured from $BC$), $CD$: $33.7^\circ$. A vertical load $P=1200\ \text{N}$ acts at $D$.
 
@@ -196,7 +203,10 @@ $$\sum F_x = S_{AB} + S_{AD}\cos63.4^\circ = 0 \ \Rightarrow\ S_{AB}\approx\boxe
 
 At joint $C$ ($CD$ at $33.7^\circ$: $\sin=0.5547,\ \cos=0.8321$), same procedure:
 
-$$S_{CD}\approx-540.8\ \text{N}\;(\text{C}), \qquad S_{CB}\approx450.0\ \text{N}\;(\text{T})$$
+$$\begin{aligned}
+& S_{CD}\approx-540.8\ \text{N}\;(\text{C}) \\
+& S_{CB}\approx450.0\ \text{N}\;(\text{T})
+\end{aligned}$$
 
 Joint $D$ now has only **one** unknown left, $S_{BD}$. Substituting the known $S_{AD}$, $S_{CD}$ into $\sum F_x=0$ at $D$ gives $S_{BD}\approx0$ - confirmed, not merely assumed: $BD$ is a **zero-force member**.
 
@@ -205,7 +215,6 @@ Joint $D$ now has only **one** unknown left, $S_{BD}$. Substituting the known $S
 ---
 
 # Exercise 5.3
-## Triangular truss with a horizontal joint load
 
 Truss $ABC$: **pin** at $A$, **roller** at $B$, $AB=4\ \text{m}$ (horizontal), $AC=3\ \text{m}$ (vertical, directly above $A$), $BC$ at $36.9^\circ$ to the horizontal. A **horizontal** load $P=500\ \text{N}$ acts at $C$.
 
@@ -215,10 +224,24 @@ Truss $ABC$: **pin** at $A$, **roller** at $B$, $AB=4\ \text{m}$ (horizontal), $
 
 ---
 
-## Solution 5.3
+## Solution 5.3 - support reactions
 
-$$\sum M_A = B_y\cdot4 - P\cdot3=0 \ \Rightarrow\ \boxed{B_y=375\ \text{N}}$$
-$$\sum F_y = A_y+B_y=0 \ \Rightarrow\ \boxed{A_y=-375\ \text{N}} \qquad \sum F_x = A_x+P=0 \ \Rightarrow\ \boxed{A_x=-500\ \text{N}}$$
+![bg right fit](./assets/em_s05_ex3_solved.png)
+
+$$\begin{aligned}
+& \sum M_A = B_y\cdot4 - P\cdot3=0 \\
+&\quad \Rightarrow\ \boxed{B_y=375\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y+B_y=0 \\
+&\quad \Rightarrow\ \boxed{A_y=-375\ \text{N}} \\
+& \sum F_x = A_x+P=0 \\
+&\quad \Rightarrow\ \boxed{A_x=-500\ \text{N}}
+\end{aligned}$$
+
+---
+
+## Solution 5.3 - member forces
 
 Joint $B$ ($BC$ at $36.9^\circ$: $\sin=0.6,\ \cos=0.8$): $\sum F_y: B_y+S_{BC}\cdot0.6=0 \Rightarrow S_{BC}\approx\boxed{-625.0\ \text{N (C)}}$; then $S_{AB}\approx\boxed{500.0\ \text{N (T)}}$. Joint $A$ confirms $S_{AC}\approx\boxed{375.0\ \text{N (T)}}$.
 
