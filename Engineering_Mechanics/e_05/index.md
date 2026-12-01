@@ -135,10 +135,19 @@ Truss $ABC$: **pin** at $A$, **roller** at $B$, apex $C$ above the midpoint. Bas
 
 ## Solution 5.1 - reactions
 
-By symmetry, or formally:
+![bg right fit](./assets/em_s05_ex1_fbd.png)
 
-$$\sum M_A = B_y\cdot4 - P\cdot2=0 \ \Rightarrow\ \boxed{B_y=500\ \text{N}}$$
-$$\sum F_y = A_y+B_y-P=0 \ \Rightarrow\ \boxed{A_y=500\ \text{N}} \qquad \boxed{A_x=0}$$
+Whole truss cut free, supports replaced by $A_x$, $A_y$, $B_y$:
+
+$$\begin{aligned}
+& \sum M_A = B_y\cdot4 - P\cdot2=0 \\
+&\quad \Rightarrow\ \boxed{B_y=500\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y+B_y-P=0 \\
+&\quad \Rightarrow\ \boxed{A_y=500\ \text{N}} \\
+& \boxed{A_x=0}
+\end{aligned}$$
 
 Both inclined members make $\theta = 56.3^\circ$ with the horizontal (given): $\sin\theta=0.8321,\ \cos\theta=0.5547$.
 
@@ -188,29 +197,75 @@ Truss $A$–$B$–$C$–$D$: **pin** at $A$, **roller** at $C$, bottom chord $AB
 
 ---
 
-## Solution 5.2 - reactions and joint A
+## Solution 5.2 - reactions
 
-$$\sum M_A = C_y\cdot4 - P\cdot1=0 \ \Rightarrow\ \boxed{C_y=300\ \text{N}}, \qquad \boxed{A_y=900\ \text{N}}, \qquad \boxed{A_x=0}$$
+![bg right fit](./assets/em_s05_ex2_fbd.png)
 
-At joint $A$ ($AD$ at $63.4^\circ$: $\sin=0.8944,\ \cos=0.4472$):
+Whole truss cut free:
 
-$$\sum F_y = A_y + S_{AD}\sin63.4^\circ = 0 \ \Rightarrow\ S_{AD}\approx\boxed{-1006.2\ \text{N}\;(\text{C})}$$
-$$\sum F_x = S_{AB} + S_{AD}\cos63.4^\circ = 0 \ \Rightarrow\ S_{AB}\approx\boxed{450.0\ \text{N}\;(\text{T})}$$
+$$\begin{aligned}
+& \sum M_A = C_y\cdot4 - P\cdot1=0 \\
+&\quad \Rightarrow\ \boxed{C_y=300\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y + C_y - P = 0 \\
+&\quad \Rightarrow\ \boxed{A_y=900\ \text{N}}, \quad \boxed{A_x=0}
+\end{aligned}$$
 
 ---
 
-## Solution 5.2 - joint C and joint D
+## Solution 5.2 - joint A
 
-At joint $C$ ($CD$ at $33.7^\circ$: $\sin=0.5547,\ \cos=0.8321$), same procedure:
+![bg right fit](./assets/em_s05_ex2_jointA.png)
+
+$AD$ at $63.4^\circ$: $\sin=0.8944,\ \cos=0.4472$
 
 $$\begin{aligned}
-& S_{CD}\approx-540.8\ \text{N}\;(\text{C}) \\
-& S_{CB}\approx450.0\ \text{N}\;(\text{T})
+& \sum F_y = A_y + S_{AD}\sin63.4^\circ = 0 \\
+&\quad \Rightarrow\ S_{AD}\approx\boxed{-1006.2\ \text{N}\;(\text{C})}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = A_x + S_{AB} \\
+&\quad + S_{AD}\cos63.4^\circ = 0 \\
+&\quad \Rightarrow\ S_{AB}\approx\boxed{450.0\ \text{N}\;(\text{T})}
 \end{aligned}$$
 
-Joint $D$ now has only **one** unknown left, $S_{BD}$. Substituting the known $S_{AD}$, $S_{CD}$ into $\sum F_x=0$ at $D$ gives $S_{BD}\approx0$ - confirmed, not merely assumed: $BD$ is a **zero-force member**.
+---
 
-![bg right fit](./assets/em_s05_ex2_solved.png)
+## Solution 5.2 - joint C
+
+![bg right fit](./assets/em_s05_ex2_jointC.png)
+
+$CD$ at $33.7^\circ$: $\sin=0.5547,\ \cos=0.8321$
+
+$$\begin{aligned}
+& \sum F_y = C_y + S_{CD}\sin33.7^\circ = 0 \\
+&\quad \Rightarrow\ S_{CD}\approx\boxed{-540.8\ \text{N}\;(\text{C})}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = -S_{CB} - S_{CD}\cos33.7^\circ = 0 \\
+&\quad \Rightarrow\ S_{CB}\approx\boxed{450.0\ \text{N}\;(\text{T})}
+\end{aligned}$$
+
+---
+
+## Solution 5.2 - joint D
+
+![bg right fit](./assets/em_s05_ex2_jointD.png)
+
+Only **one** unknown left, $S_{BD}$ ($AD$ and $BD$ both at $63.4^\circ$, $CD$ at $33.7^\circ$):
+
+$$\begin{aligned}
+\sum F_x &= -S_{AD}\cos63.4^\circ \\
+&\quad + S_{BD}\cos63.4^\circ \\
+&\quad + S_{CD}\cos33.7^\circ = 0
+\end{aligned}$$
+$$\begin{aligned}
+& \Rightarrow\ 450.0 + 0.4472\,S_{BD} - 450.0 = 0 \\
+&\quad \Rightarrow\ \boxed{S_{BD}=0}
+\end{aligned}$$
+
+Confirmed, not merely assumed: $BD$ is a **zero-force member**.
 
 ---
 
@@ -226,7 +281,7 @@ Truss $ABC$: **pin** at $A$, **roller** at $B$, $AB=4\ \text{m}$ (horizontal), $
 
 ## Solution 5.3 - support reactions
 
-![bg right fit](./assets/em_s05_ex3_solved.png)
+![bg right fit](./assets/em_s05_ex3_fbd.png)
 
 $$\begin{aligned}
 & \sum M_A = B_y\cdot4 - P\cdot3=0 \\
@@ -241,11 +296,33 @@ $$\begin{aligned}
 
 ---
 
-## Solution 5.3 - member forces
+## Solution 5.3 - joint B
 
-Joint $B$ ($BC$ at $36.9^\circ$: $\sin=0.6,\ \cos=0.8$): $\sum F_y: B_y+S_{BC}\cdot0.6=0 \Rightarrow S_{BC}\approx\boxed{-625.0\ \text{N (C)}}$; then $S_{AB}\approx\boxed{500.0\ \text{N (T)}}$. Joint $A$ confirms $S_{AC}\approx\boxed{375.0\ \text{N (T)}}$.
+![bg right fit](./assets/em_s05_ex3_jointB.png)
 
-![bg right fit](./assets/em_s05_ex3_solved.png)
+$BC$ at $36.9^\circ$: $\sin=0.6,\ \cos=0.8$
+
+$$\begin{aligned}
+& \sum F_y = B_y + S_{BC}\cdot0.6 = 0 \\
+&\quad \Rightarrow\ S_{BC}\approx\boxed{-625.0\ \text{N (C)}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = -S_{AB} - S_{BC}\cdot0.8 = 0 \\
+&\quad \Rightarrow\ S_{AB}\approx\boxed{500.0\ \text{N (T)}}
+\end{aligned}$$
+
+---
+
+## Solution 5.3 - joint A
+
+![bg right fit](./assets/em_s05_ex3_jointA.png)
+
+$$\begin{aligned}
+& \sum F_y = A_y + S_{AC} = 0 \\
+&\quad \Rightarrow\ S_{AC}=\boxed{375.0\ \text{N (T)}}
+\end{aligned}$$
+
+Check: $\sum F_x = A_x + S_{AB} = -500 + 500 = 0$ ✓
 
 ---
 

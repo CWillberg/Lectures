@@ -38,6 +38,7 @@
 \begin{document}
 
 % ================= Concept sketch: truss idealization =================
+%% PNG: em_s05_concept
 \begin{tikzpicture}
 \coordinate (A) at (0,0); \coordinate (B) at (3,0); \coordinate (C) at (1.5,2.2);
 \draw[member] (A) -- (B) -- (C) -- (A);
@@ -59,6 +60,7 @@
 \end{tikzpicture}
 
 % ================= Zero-force member rules =================
+%% PNG: em_s05_zero_force_rules
 \begin{tikzpicture}
 % rule (a): 2 non-collinear members, no load
 \begin{scope}
@@ -83,6 +85,7 @@
 \end{tikzpicture}
 
 % ================= Ex 5.1 problem: simple triangular truss =================
+%% PNG: em_s05_ex1_truss
 \begin{tikzpicture}
 \coordinate (A) at (0,0); \coordinate (B) at (4,0); \coordinate (C) at (2,3);
 \festlager{(A)}
@@ -106,33 +109,8 @@
 \node[accent] at ($(B)+(151.845:1.25)$) {\small $56{,}3^\circ$};
 \end{tikzpicture}
 
-% ================= Ex 5.1 joint B free body =================
-\begin{tikzpicture}
-\node[align=center] at (0,2.2) {\small \textbf{Joint $B$}};
-\joint{(0,0)}
-\draw[force] (0,0.05) -- (0,1.3);
-\node[above] at (0,1.35) {\small $B_y=500\,\text{N}$};
-\draw[force] (0,0) -- ++(180:1.6);
-\node[above] at (-1.65,0.05) {\small $S_{AB}$};
-\draw[force] (0,0) -- ++(123.7:1.6);
-\node[above left] at (123.7:1.7) {\small $S_{BC}$};
-\node at (0,-1.1) {\small $\sin\theta=0.8321,\ \cos\theta=0.5547$};
-\end{tikzpicture}
-
-% ================= Ex 5.1 joint A free body =================
-\begin{tikzpicture}
-\node[align=center] at (0,2.2) {\small \textbf{Joint $A$}};
-\joint{(0,0)}
-\draw[force] (0,0.05) -- (0,1.3);
-\node[above] at (0,1.35) {\small $A_y=500\,\text{N}$};
-\draw[force] (0,0) -- ++(0:1.6);
-\node[above] at (1.65,0.05) {\small $S_{AB}=333.3\,\text{N (T)}$};
-\draw[force] (0,0) -- ++(56.3:1.6);
-\node[above right] at (56.3:1.7) {\small $S_{AC}$};
-\node at (0,-0.9) {\small $A_x=0$};
-\end{tikzpicture}
-
 % ================= Ex 5.2 problem: two-triangle truss, off-centre apex load =================
+%% PNG: em_s05_ex2_truss
 \begin{tikzpicture}
 \coordinate (A) at (0,0); \coordinate (B) at (2,0); \coordinate (C) at (4,0); \coordinate (D) at (1,2);
 \festlager{(A)}
@@ -163,30 +141,8 @@
 \node[accent] at ($(C)+(163.155:1.6)$) {\small $33{,}7^\circ$};
 \end{tikzpicture}
 
-% ================= Ex 5.2 solved: forces annotated on members =================
-\begin{tikzpicture}
-\coordinate (A) at (0,0); \coordinate (B) at (2,0); \coordinate (C) at (4,0); \coordinate (D) at (1,2);
-\festlager{(A)}
-\loslager{(C)}
-\draw[memberT] (A) -- (B);
-\draw[memberT] (B) -- (C);
-\draw[accent, dashed, line width=1pt] (B) -- (D);
-\draw[memberC] (A) -- (D);
-\draw[memberC] (D) -- (C);
-\joint{(A)} \joint{(B)} \joint{(C)} \joint{(D)}
-\node[below left] at (A) {$A$};
-\node[below] at (B) {$B$};
-\node[below right] at (C) {$C$};
-\node[above] at (D) {$D$};
-\node[above] at (0.9,0.08) {\small $450.0\,\text{N (T)}$};
-\node[above] at (3.1,0.08) {\small $450.0\,\text{N (T)}$};
-\node[left] at (0.4,1.1) {\small $1006.2\,\text{N (C)}$};
-\node[right] at (2.6,1.1) {\small $540.8\,\text{N (C)}$};
-\node[right] at (1.55,1.0) {\small $0$ (BD)};
-\node at (2,-1.0) {\small blue = tension, grey = compression};
-\end{tikzpicture}
-
 % ================= Ex 5.3 problem: triangular truss, horizontal joint load =================
+%% PNG: em_s05_ex3_truss
 \begin{tikzpicture}
 \coordinate (A) at (0,0); \coordinate (B) at (4,0); \coordinate (C) at (0,3);
 \festlager{(A)}
@@ -204,24 +160,6 @@
 \node[left] at (-1.15,1.5) {\small $3\,\text{m}$};
 \draw[dim,-] ($(B)+(143.13:1.0)$) arc (143.13:180:1.0);
 \node[accent] at ($(B)+(161.565:1.45)$) {\small $36{,}9^\circ$};
-\end{tikzpicture}
-
-% ================= Ex 5.3 solved: forces annotated on members =================
-\begin{tikzpicture}
-\coordinate (A) at (0,0); \coordinate (B) at (4,0); \coordinate (C) at (0,3);
-\festlager{(A)}
-\loslager{(B)}
-\draw[memberT] (A) -- (B);
-\draw[memberT] (A) -- (C);
-\draw[memberC] (B) -- (C);
-\joint{(A)} \joint{(B)} \joint{(C)}
-\node[below left] at (A) {$A$};
-\node[below right] at (B) {$B$};
-\node[above left] at (C) {$C$};
-\node[below] at (2,-0.05) {\small $500.0\,\text{N (T)}$};
-\node[left] at (-0.05,1.5) {\small $375.0\,\text{N (T)}$};
-\node[above right] at (2.1,1.6) {\small $625.0\,\text{N (C)}$};
-\node at (2,-1.0) {\small blue = tension, grey = compression};
 \end{tikzpicture}
 
 \end{document}

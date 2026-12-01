@@ -76,9 +76,20 @@ Beam $AB$ ($L=6\ \text{m}$): pin at $A$, roller at $B$. $P=1200\ \text{N}$ at $2
 
 ---
 
-## Solution 10.1
+## Solution 10.1 - reactions and cuts
 
-Reactions: $A_y=P\cdot\frac{4}{6}=800\ \text{N}$, $B_y=P\cdot\frac{2}{6}=400\ \text{N}$.
+![bg right fit](./assets/em_s09_ex1_fbd.png)
+
+$$\begin{aligned}
+& \sum M_B = -A_y\cdot6+P\cdot4=0 \\
+&\quad \Rightarrow\ A_y=800\ \text{N}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y+B_y-P=0 \\
+&\quad \Rightarrow\ B_y=400\ \text{N}
+\end{aligned}$$
+
+Left part at each cut:
 
 $$\begin{aligned}
 0\le x<2: &\quad V=A_y=800\ \text{N} \\
@@ -87,9 +98,15 @@ $$\begin{aligned}
 &\quad M(x)=A_y\,x-P(x-2)
 \end{aligned}$$
 
-$M$ is **linear** on each side, peaking at the load: $M(2)=1600\ \text{N}\!\cdot\!\text{m}$. $V$ **jumps** by $-P$ exactly where the point load acts - a general rule.
+---
+
+## Solution 10.1 - diagrams
 
 ![bg right fit](./assets/em_s09_ex1_solution.png)
+
+$M$ is **linear** on each side, peaking at the load: $M(2)=1600\ \text{N}\!\cdot\!\text{m}$.
+
+$V$ **jumps** by $-P$ exactly where the point load acts - a general rule.
 
 ---
 
@@ -105,19 +122,23 @@ Cantilever $AB$ ($L=3\ \text{m}$): fixed at $A$, free at $B$, $P=900\ \text{N}$ 
 
 ## Solution 10.2
 
-For a cantilever, cut from the **free end** - that side never needs the (unknown) reactions. Measuring $\xi$ from the tip ($\xi=0$ at $B$, $\xi=L$ at $A$):
+![bg right fit](./assets/em_s09_ex2_fbd.png)
+
+For a cantilever, cut from the **free end** - that side never needs the (unknown) reactions. Measuring $\xi$ from the tip, positive $V$ and $M$ on the **left** face of the right part:
 
 $$\begin{aligned}
-V(\xi) &= -P=-900\ \text{N} \\
-M(\xi) &= -P\,\xi, \quad M(0)=0 \\
-M(L) &= -900\cdot3=-2700\ \text{N}\!\cdot\!\text{m}
+& \sum F_y = V-P=0 \\
+&\quad \Rightarrow\ V=P=900\ \text{N}
 \end{aligned}$$
-
-![bg right fit](./assets/em_s09_ex2_solution.png)
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -M-P\,\xi=0 \\
+&\quad \Rightarrow\ M(\xi)=-P\,\xi \\
+&\quad M(L)=-2700\ \text{N}\!\cdot\!\text{m}
+\end{aligned}$$
 
 ---
 
-## Solution 10.2 - interpretation
+## Solution 10.2 - diagrams
 
 $M$ is **negative throughout** - hogging (top fibre in tension), the opposite of Exercise 10.1's sagging. $V$ is constant, $M$ is linear - just like a point-load region, but with no second region to switch to.
 
@@ -135,19 +156,26 @@ Beam $AB$ ($L=4\ \text{m}$): pin at $A$, roller at $B$, $q=500\ \text{N/m}$ over
 
 ---
 
-## Solution 10.3
+## Solution 10.3 - cut at $x$
 
-By symmetry, $A_y=B_y=q L/2=1000\ \text{N}$.
+![bg right fit](./assets/em_s09_ex3_fbd.png)
 
-$$\begin{aligned}
-V(x) &= A_y-q\,x=1000-500x \\
-M(x) &= A_y\,x-\frac{q\,x^2}{2} \\
-&= 1000x-250x^2
-\end{aligned}$$
+By symmetry, $A_y=B_y=q L/2=1000\ \text{N}$. Left part of length $x$, load $q\,x$ at $x/2$:
 
-Unlike the point-load case, $q$ is distributed: $V$ is now **linear**, not constant, and $M$ is **parabolic**, not piecewise-straight. $M$ is maximal at $x=2\ \text{m}$ (where $V=0$): $M(2)=1000\ \text{N}\!\cdot\!\text{m}$.
+$$\sum F_y = A_y-q\,x-V=0$$
+$$\Rightarrow\ V(x)=1000-500x$$
+$$\sum M_{\text{cut}} = -A_y\,x+q\,x\cdot\tfrac{x}{2}+M=0$$
+$$\Rightarrow\ M(x)=1000x-250x^2$$
+
+---
+
+## Solution 10.3 - diagrams
 
 ![bg right fit](./assets/em_s09_ex3_solution.png)
+
+Unlike the point-load case, $q$ is distributed: $V$ is now **linear**, not constant, and $M$ is **parabolic**, not piecewise-straight.
+
+$M$ is maximal at $x=2\ \text{m}$ (where $V=0$): $M(2)=1000\ \text{N}\!\cdot\!\text{m}$.
 
 ---
 

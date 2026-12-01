@@ -47,6 +47,8 @@ Any figure introducing a support type shows **two stacked parts**: the physical 
 
 ## Content conventions (per seminar file)
 
+- (2026-12-01) **Solution slides show exactly the free-body diagram the equations use** - not the problem sketch or a "solved" picture. FBD rules: body only (no support symbols), every reaction drawn in its assumed positive direction and named exactly as in the equations ($A_x$, $A_y$, $M_A$, $G_x$, $S$ ...), transferred hinge/joint forces drawn with their actual direction and value, every lever arm of a moment equation dimensioned, moment reference point marked (accent circle). One slide = one free body (whole structure, one segment, one joint or one cut part); a slide that needs a second free body is split. Sources: `e_XX/assets/em_sXX_fbd.tex`, each picture preceded by `%% PNG: <name>`.
+
 - (2026-11-30) **Equations are never shrunk**: no `<style scoped>section{font-size:..}</style>` on slides with display math, and no equation wider than the text column (Marp auto-scales it down). Break long equations into 2 lines with `\begin{aligned}` (break before `\Rightarrow` / between `\qquad`-separated results); if the slide then overflows, split it into two slides with the same `bg right` figure.
 - (2026-11-30) **Dimension lines use double arrows** (`dimline` style = `dim` + `Stealth`-`Stealth`); single-headed `dim` is only for angle arcs and leaders. Distributed loads (`\qarrows`) must end on the beam line.
 

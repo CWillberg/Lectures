@@ -54,6 +54,7 @@
 \begin{document}
 
 % ================= Concept: hinge transmits force, not moment =================
+%% PNG: em_s07_concept_joint
 \begin{tikzpicture}
 \node[align=center] at (-1.3,1.6) {\small \textbf{rigid joint}};
 \draw[mainblue, line width=1.5pt] (-3,0) -- (0.4,0);
@@ -67,6 +68,7 @@
 \end{tikzpicture}
 
 % ================= Concept: cutting at the hinge =================
+%% PNG: em_s07_concept_cut
 \begin{tikzpicture}
 \draw[mainblue, line width=1.5pt] (0,0) -- (3,0);
 \gelenk{(3,0)}
@@ -83,6 +85,7 @@
 \end{tikzpicture}
 
 % ================= Ex 7.1 problem: fixed + hinge + roller + overhang load =================
+%% PNG: em_s07_ex1_problem
 \begin{tikzpicture}
 \einspannung{(0,0)}
 \draw[mainblue, line width=1.5pt] (0,0) -- (3,0);
@@ -103,30 +106,8 @@
 \node[below] at (8,-1.95) {\small $2\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 7.1 split free bodies =================
-\begin{tikzpicture}
-\node[align=center] at (1.5,1.6) {\small \textbf{Segment 1 ($A$-$G$)}};
-\einspannung{(0,0)}
-\draw[mainblue, line width=1.5pt] (0,0) -- (3,0);
-\node[below] at (0,-0.75) {$A$};
-\node[below] at (3,-0.25) {$G$};
-\draw[force] (3,-1.3) -- (3,-0.05);
-\node[below] at (3,-1.35) {\small $500\,\text{N}$ (from seg. 2)};
-%
-\node[align=center] at (9.5,1.6) {\small \textbf{Segment 2 ($G$-$C$)}};
-\draw[mainblue, line width=1.5pt] (7,0) -- (13,0);
-\gelenk{(7,0)}
-\loslager{(11,0)}
-\node[below] at (7,-0.25) {$G$};
-\node[below right] at (11,-0.95) {$B$};
-\node[below] at (13,-0.05) {$C$};
-\draw[force] (7,1.3) -- (7,0.05);
-\node[above] at (7,1.35) {\small $500\,\text{N}$};
-\draw[force] (13,1.3) -- (13,0.05);
-\node[above] at (13,1.35) {\small $P$};
-\end{tikzpicture}
-
 % ================= Ex 7.2 problem: pin + roller + hinge + roller, midspan load =================
+%% PNG: em_s07_ex2_problem
 \begin{tikzpicture}
 \festlager{(0,0)}
 \draw[mainblue, line width=1.5pt] (0,0) -- (5,0);
@@ -150,31 +131,8 @@
 \node[below] at (7.25,-1.95) {\small $1.5\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 7.2 split free bodies =================
-\begin{tikzpicture}
-\node[align=center] at (1.5,1.6) {\small \textbf{Segment 1 ($A$-$G$)}};
-\festlager{(0,0)}
-\draw[mainblue, line width=1.5pt] (0,0) -- (5,0);
-\loslager{(3,0)}
-\node[below] at (0,-0.75) {$A$};
-\node[below right] at (3,-0.95) {$D$};
-\node[below] at (5,-0.25) {$G$};
-\draw[force] (5,0.7) -- (5,0.05);
-\node[above] at (5,0.75) {\small $450\,\text{N}$ (from seg. 2)};
-%
-\node[align=center] at (9.5,2.2) {\small \textbf{Segment 2 ($G$-$B$)}};
-\draw[mainblue, line width=1.5pt] (8,0) -- (11,0);
-\gelenk{(8,0)}
-\loslager{(11,0)}
-\node[below] at (8,-0.25) {$G$};
-\node[below right] at (11,-0.95) {$B$};
-\draw[force] (8,0.05) -- (8,1.3);
-\node[above] at (8,1.35) {\small $450\,\text{N}$};
-\draw[force] (9.5,1.3) -- (9.5,0.05);
-\node[above] at (9.5,1.35) {\small $P$};
-\end{tikzpicture}
-
 % ================= Ex 7.3 problem: fixed + hinge + UDL over whole span 2 + roller + overhang =================
+%% PNG: em_s07_ex3_problem
 \begin{tikzpicture}
 \einspannung{(0,0)}
 \draw[mainblue, line width=1.5pt] (0,0) -- (3,0);
@@ -193,29 +151,6 @@
 \node[below] at (6,-1.95) {\small $6\,\text{m}$ (full length of segment 2)};
 \draw[dimline] (3,-2.5) -- (7,-2.5);
 \node[below] at (5,-2.55) {\small $4\,\text{m}$};
-\end{tikzpicture}
-
-% ================= Ex 7.3 split free bodies =================
-\begin{tikzpicture}
-\node[align=center] at (1.5,1.6) {\small \textbf{Segment 1 ($A$-$G$)}};
-\einspannung{(0,0)}
-\draw[mainblue, line width=1.5pt] (0,0) -- (3,0);
-\node[below] at (0,-0.75) {$A$};
-\node[below] at (3,-0.25) {$G$};
-\draw[force] (3,0.7) -- (3,0.05);
-\node[above] at (3,0.75) {\small $750\,\text{N}$ (from seg. 2)};
-%
-\node[align=center] at (10.5,1.6) {\small \textbf{Segment 2 ($G$-$C$)}};
-\draw[mainblue, line width=1.5pt] (7,0) -- (13,0);
-\gelenk{(7,0)}
-\loslager{(11,0)}
-\node[below right] at (7.05,-0.1) {$G$};
-\node[below right] at (11,-0.95) {$B$};
-\node[below] at (13,-0.05) {$C$};
-\qarrows{7}{13}{0.75}{0.7}
-\node[above] at (10,0.8) {\small $q=500\,\text{N/m}$};
-\draw[force] (7,-1.3) -- (7,-0.15);
-\node[left] at (6.95,-0.8) {\small $750\,\text{N}$};
 \end{tikzpicture}
 
 \end{document}

@@ -78,17 +78,31 @@ By symmetry (or $\sum M_A=0$): $\boxed{A_y=E_y=1000\ \text{N}}$, $A_x=0$.
 
 Cut at $x=5\ \text{m}$ crosses exactly 3 members: top chord $BD$, diagonal $CD$, bottom chord $CE$. Keep the **right** portion ($D$, $E$) as the free body.
 
-![bg right fit](./assets/em_s06_ex1_fbd.png)
+![bg right fit](./assets/em_s06_ex1_whole.png)
 
 ---
 
 ## Solution 6.1 - three equations, three members
 
+![bg right fit](./assets/em_s06_ex1_fbd.png)
+
 **Moment about $D$** (eliminates $S_{BD}$, $S_{CD}$ - both pass through $D$):
-$$\sum M_D = E_y\cdot2 - S_{CE}\cdot2 = 0 \ \Rightarrow\ \boxed{S_{CE}=1000\ \text{N (T)}}$$
+$$\begin{aligned}
+& \sum M_D = E_y\cdot2 - S_{CE}\cdot2 = 0 \\
+&\quad \Rightarrow\ \boxed{S_{CE}=1000\ \text{N (T)}}
+\end{aligned}$$
+
+---
+
+## Solution 6.1 - three equations, three members (cont.)
+
+![bg right fit](./assets/em_s06_ex1_fbd.png)
 
 **Moment about $C$** (eliminates $S_{CD}$, $S_{CE}$ - both pass through $C$):
-$$\sum M_C = E_y\cdot4 + S_{BD}\cdot2 = 0 \ \Rightarrow\ \boxed{S_{BD}=-2000\ \text{N (C)}}$$
+$$\begin{aligned}
+& \sum M_C = E_y\cdot4 + S_{BD}\cdot2 = 0 \\
+&\quad \Rightarrow\ \boxed{S_{BD}=-2000\ \text{N (C)}}
+\end{aligned}$$
 
 **$\sum F_y=0$** (only $S_{CD}$ has a vertical component): $E_y - S_{CD}\sin45^\circ=0 \ \Rightarrow\ \boxed{S_{CD}\approx1414.2\ \text{N (T)}}$
 
@@ -164,22 +178,38 @@ Same truss, but now $P=1600\ \text{N}$ acts at $B$ only (not at $C$).
 $$\begin{aligned}
 & \sum M_A = E_y\cdot8-P\cdot2=0 \\
 &\quad \Rightarrow\ E_y=400\ \text{N} \\
-& \boxed{A_y=1200\ \text{N}}
+& \sum F_y = A_y+E_y-P=0 \\
+&\quad \Rightarrow\ \boxed{A_y=1200\ \text{N}}, \quad A_x=0
 \end{aligned}$$
 
 Cut at $x=3\ \text{m}$ crosses $AC$ (bottom), $BC$ (diagonal), $BD$ (top) - all reachable from joints $A$, $B$.
 
-![bg right fit](./assets/em_s06_ex2_fbd.png)
+![bg right fit](./assets/em_s06_ex2_whole.png)
 
 ---
 
 ## Solution 6.2 - three equations, three members
 
+![bg right fit](./assets/em_s06_ex2_fbd.png)
+
 **Moment about $B$** (eliminates $S_{BC}$, $S_{BD}$ - both pass through $B$; $P$ also passes through $B$):
-$$\sum M_B = -A_y\cdot2 + S_{AC}\cdot2 = 0 \ \Rightarrow\ \boxed{S_{AC}=1200\ \text{N (T)}}$$
+$$\begin{aligned}
+& \sum M_B = -A_y\cdot2 + S_{AC}\cdot2 = 0 \\
+&\quad \Rightarrow\ \boxed{S_{AC}=1200\ \text{N (T)}}
+\end{aligned}$$
+
+---
+
+## Solution 6.2 - three equations, three members (cont.)
+
+![bg right fit](./assets/em_s06_ex2_fbd.png)
 
 **Moment about $C$** (eliminates $S_{AC}$, $S_{BC}$ - both pass through $C$):
-$$\sum M_C = -A_y\cdot4 + P\cdot2 - S_{BD}\cdot2 = 0 \ \Rightarrow\ \boxed{S_{BD}=-800\ \text{N (C)}}$$
+$$\begin{aligned}
+& \sum M_C = -A_y\cdot4 + P\cdot2 \\
+&\quad - S_{BD}\cdot2 = 0 \\
+&\quad \Rightarrow\ \boxed{S_{BD}=-800\ \text{N (C)}}
+\end{aligned}$$
 
 **$\sum F_y=0$:** $A_y - P - S_{BC}\sin45^\circ = 0 \ \Rightarrow\ \boxed{S_{BC}\approx-565.7\ \text{N (C)}}$
 
@@ -195,11 +225,22 @@ Same truss as Exercise 6.1, same cut at $x=5\ \text{m}$, but now $P=3000\ \text{
 
 ## Solution 6.3 - sum forces, not moments
 
+![bg right fit](./assets/em_s06_ex1_fbd.png)
+
 By symmetry: $A_y=E_y=1500\ \text{N}$. Keep the right portion ($D$, $E$), same free body as Exercise 6.1.
 
 $S_{BD}$ (top chord) and $S_{CE}$ (bottom chord) are both **horizontal** - neither has a vertical component, so $\sum F_y=0$ isolates $S_{CD}$ **directly**, no moment equation needed:
 
-$$\sum F_y = E_y - S_{CD}\sin45^\circ = 0 \ \Rightarrow\ S_{CD}=\frac{1500}{\sin45^\circ}\approx\boxed{2121.3\ \text{N (T)}}$$
+---
+
+## Solution 6.3 - sum forces, not moments (cont.)
+
+![bg right fit](./assets/em_s06_ex1_fbd.png)
+
+$$\begin{aligned}
+& \sum F_y = E_y - S_{CD}\sin45^\circ = 0 \\
+&\quad \Rightarrow\ S_{CD}=\frac{1500}{\sin45^\circ}\approx\boxed{2121.3\ \text{N (T)}}
+\end{aligned}$$
 
 **Lesson:** when two of the three cut members are parallel, summing forces perpendicular to them is even faster than hunting for a moment centre.
 
@@ -219,30 +260,65 @@ c) the support reactions at $A$ and $B$
 
 ---
 
-## Solution 6.4 a) - joints E and D
+## Solution 6.4 a) - joint E
 
+![bg right fit](./assets/em_s06_ex4_jointsED.png)
 
 **Tip:** with two pins at the wall the reactions (4 unknowns) cannot be found first - start at the **free end** instead.
 
 **Joint E** (unknowns $S_{DE}$, $S_{CE}$):
-$$\sum F_y = S_{CE}\sin45^\circ - P = 0 \ \Rightarrow\ \boxed{S_{CE}=28.28\ \text{kN (T)}}$$
-$$\sum F_x = -S_{DE} - S_{CE}\cos45^\circ = 0 \ \Rightarrow\ \boxed{S_{DE}=-20\ \text{kN (C)}}$$
+$$\begin{aligned}
+& \sum F_y = S_{CE}\sin45^\circ - P = 0 \\
+&\quad \Rightarrow\ \boxed{S_{CE}=28.28\ \text{kN (T)}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = -S_{DE} - S_{CE}\cos45^\circ = 0 \\
+&\quad \Rightarrow\ \boxed{S_{DE}=-20\ \text{kN (C)}}
+\end{aligned}$$
+
+---
+
+## Solution 6.4 a) - joint D
+
+![bg right fit](./assets/em_s06_ex4_jointsED.png)
 
 **Joint D** (unknowns $S_{AD}$, $S_{CD}$):
-$$\sum F_y = S_{CD} - Q = 0 \ \Rightarrow\ \boxed{S_{CD}=10\ \text{kN (T)}}$$
-$$\sum F_x = -S_{AD} + S_{DE} = 0 \ \Rightarrow\ \boxed{S_{AD}=-20\ \text{kN (C)}}$$
+$$\begin{aligned}
+& \sum F_y = S_{CD} - Q = 0 \\
+&\quad \Rightarrow\ \boxed{S_{CD}=10\ \text{kN (T)}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = -S_{AD} + S_{DE} = 0 \\
+&\quad \Rightarrow\ \boxed{S_{AD}=-20\ \text{kN (C)}}
+\end{aligned}$$
 
 ---
 
 ## Solution 6.4 a) - joint C
 
+![bg right fit](./assets/em_s06_ex4_jointC.png)
 
 **Joint C** (unknowns $S_{BC}$, $S_{AC}$; $S_{AC}$ points from $C$ towards $A$, i.e. down-left):
 
-$$\sum F_y = -S_{CD} - S_{CE}\sin45^\circ - S_{AC}\sin45^\circ = 0$$
-$$\Rightarrow\ -10 - 20 - 0.7071\,S_{AC} = 0 \ \Rightarrow\ \boxed{S_{AC}=-42.43\ \text{kN (C)}}$$
+$$\begin{aligned}
+\sum F_y &= -S_{CD} - S_{CE}\sin45^\circ \\
+&\quad - S_{AC}\sin45^\circ = 0
+\end{aligned}$$
+$$\begin{aligned}
+& \Rightarrow\ -10 - 20 - 0.7071\,S_{AC} = 0 \\
+&\quad \Rightarrow\ \boxed{S_{AC}=-42.43\ \text{kN (C)}}
+\end{aligned}$$
 
-$$\sum F_x = -S_{BC} + S_{CE}\cos45^\circ - S_{AC}\cos45^\circ = 0$$
+---
+
+## Solution 6.4 a) - joint C (cont.)
+
+![bg right fit](./assets/em_s06_ex4_jointC.png)
+
+$$\begin{aligned}
+\sum F_x &= -S_{BC} + S_{CE}\cos45^\circ \\
+&\quad - S_{AC}\cos45^\circ = 0
+\end{aligned}$$
 $$\Rightarrow\ S_{BC} = 20 + 30 = \boxed{50\ \text{kN (T)}}$$
 
 Upper chord in **tension**, lower chord in **compression** - like a cantilever beam bending downwards.
@@ -270,14 +346,31 @@ Same values as with the method of joints.
 
 ## Solution 6.4 c) - support reactions
 
+![bg right fit](./assets/em_s06_ex4_jointsBA.png)
+
 Reactions follow from the joints at the wall:
 
 **Joint B** (only member $BC$, horizontal):
-$$B_x = -S_{BC} = -50\ \text{kN} \ (\text{wall pulls}), \qquad B_y = 0$$
+$$\begin{aligned}
+& \sum F_x = B_x + S_{BC} = 0 \\
+&\quad \Rightarrow\ \boxed{B_x = -50\ \text{kN}}, \quad B_y = 0
+\end{aligned}$$
+
+---
+
+## Solution 6.4 c) - support reactions (cont.)
+
+![bg right fit](./assets/em_s06_ex4_jointsBA.png)
 
 **Joint A** (members $AD$, $AC$):
-$$A_x = -S_{AD} - S_{AC}\cos45^\circ = 20 + 30 = 50\ \text{kN} \ (\text{wall pushes})$$
-$$A_y = -S_{AC}\sin45^\circ = 30\ \text{kN}$$
+$$\begin{aligned}
+& \sum F_x = A_x + S_{AD} + S_{AC}\cos45^\circ = 0 \\
+&\quad \Rightarrow\ \boxed{A_x = 20 + 30 = 50\ \text{kN}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y + S_{AC}\sin45^\circ = 0 \\
+&\quad \Rightarrow\ \boxed{A_y = 30\ \text{kN}}
+\end{aligned}$$
 
 **Check (whole truss):** $\sum F_x = 50 - 50 = 0$, $\sum F_y = 30 - 10 - 20 = 0$ ✓
 
@@ -298,13 +391,30 @@ d) $S_{BC}$ again with the method of joints ($A$, then $B$)
 
 ---
 
-## Solution 6.5 a), b) - reactions and zero-force members
+## Solution 6.5 a) - support reactions
 
-**a)** $\sum M_A = E_y\cdot12 - 30\cdot3 - 20\cdot6 - 10\cdot9 = 0$
-$$\Rightarrow\ \boxed{E_y=25\ \text{kN}}, \qquad \boxed{A_y=60-25=35\ \text{kN}}, \qquad A_x=0$$
+![bg right fit](./assets/em_s06_ex5_whole.png)
 
-**b)** Joint $G$: unloaded, $FG$ and $GH$ collinear, $CG$ the only other member
-$$\Rightarrow\ \boxed{S_{CG}=0} \quad \text{(rule 2, Seminar 5)}$$
+$$\begin{aligned}
+\sum M_A &= E_y\cdot12 - 30\cdot3 \\
+&\quad - 20\cdot6 - 10\cdot9 = 0
+\end{aligned}$$
+$$\Rightarrow\ \boxed{E_y=25\ \text{kN}}$$
+$$\sum F_y:\ \boxed{A_y=60-25=35\ \text{kN}}$$
+$$\sum F_x:\ A_x=0$$
+
+---
+
+## Solution 6.5 b) - zero-force members
+
+![bg right fit](./assets/em_s06_ex5_jointG.png)
+
+Joint $G$: unloaded, $FG$ and $GH$ collinear, $CG$ the only other member:
+$$\begin{aligned}
+& \sum F_y = -S_{CG} = 0 \\
+&\quad \Rightarrow\ \boxed{S_{CG}=0} \\
+&\quad \text{(rule 2, Seminar 5)}
+\end{aligned}$$
 
 Careful: $BF$ and $DH$ look similar, but joints $B$ and $D$ **are loaded** - they are **not** zero-force members ($S_{BF}=30\ \text{kN}$, $S_{DH}=10\ \text{kN}$).
 
@@ -341,12 +451,29 @@ Check $\sum F_x$: $26.25 - 30 + 0.6\cdot6.25 = 0$ ✓
 
 ## Solution 6.5 d) - same member, method of joints
 
+![bg right fit](./assets/em_s06_ex5_jointsAB.png)
+
 **Joint A** (members $AB$, $AF$):
-$$\sum F_y = A_y + 0.8\,S_{AF} = 0 \ \Rightarrow\ S_{AF}=-43.75\ \text{kN (C)}$$
-$$\sum F_x = S_{AB} + 0.6\,S_{AF} = 0 \ \Rightarrow\ S_{AB}=26.25\ \text{kN (T)}$$
+$$\begin{aligned}
+& \sum F_y = A_y + 0.8\,S_{AF} = 0 \\
+&\quad \Rightarrow\ S_{AF}=-43.75\ \text{kN (C)}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_x = S_{AB} + 0.6\,S_{AF} = 0 \\
+&\quad \Rightarrow\ S_{AB}=26.25\ \text{kN (T)}
+\end{aligned}$$
+
+---
+
+## Solution 6.5 d) - same member, method of joints (cont.)
+
+![bg right fit](./assets/em_s06_ex5_jointsAB.png)
 
 **Joint B** ($AB$, $BC$ collinear, $BF$ vertical):
-$$\sum F_x:\ \boxed{S_{BC}=S_{AB}=26.25\ \text{kN (T)}} \qquad \sum F_y:\ S_{BF}=30\ \text{kN (T)}$$
+$$\begin{aligned}
+& \sum F_x:\ \boxed{S_{BC}=S_{AB}=26.25\ \text{kN (T)}} \\
+& \sum F_y:\ S_{BF}=30\ \text{kN (T)}
+\end{aligned}$$
 
 Same result as the method of sections - here 2 joints vs. 1 cut. For $S_{FG}$, the method of joints would additionally need joint $F$.
 

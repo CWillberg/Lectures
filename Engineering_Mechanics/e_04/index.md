@@ -172,7 +172,7 @@ $$\begin{aligned}
 
 # Exercise 4.4
 
-Beam $AB$ ($L=5\ \text{m}$): **pin** at $A$, **link support** at $B$, mounted at $\varphi=40^\circ$. A uniform load $q=300\ \text{N/m}$ acts only over the middle $3\ \text{m}$ (from $1\ \text{m}$ to $4\ \text{m}$ from $A$).
+Beam $AB$ ($L=5\ \text{m}$): **pin** at $A$, **link support** at $B$, mounted at $\varphi=40^\circ$ to the vertical. A uniform load $q=300\ \text{N/m}$ acts only over the middle $3\ \text{m}$ (from $1\ \text{m}$ to $4\ \text{m}$ from $A$).
 
 **Find** $A_x$, $A_y$, and the strut force $S$.
 

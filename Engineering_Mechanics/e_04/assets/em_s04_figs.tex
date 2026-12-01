@@ -70,6 +70,7 @@
 \begin{document}
 
 % ================= Ex 4.1 problem: beam, pin+roller, two point loads =================
+%% PNG: em_s04_ex1_beam_two_loads
 \begin{tikzpicture}
 \festlager{(0,0)}
 \loslager{(8,0)}
@@ -88,26 +89,8 @@
 \node[below] at (7,-1.55) {\small $2\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 4.1 FBD (Schnittbild) =================
-\begin{tikzpicture}
-\fill[mainblue] (0,0) circle (2.2pt);
-\fill[mainblue] (8,0) circle (2.2pt);
-\draw[line width=1.5pt, mainblue] (0,0) -- (8,0);
-\node[below left] at (0,-0.15) {$A$};
-\node[below right] at (8,-0.15) {$B$};
-\draw[force] (0,-1.1) -- (0,-0.05);
-\node[below] at (0,-1.15) {\small $A_y$};
-\draw[force] (-1.4,0) -- (-0.05,0);
-\node[left] at (-1.45,0) {\small $A_x$};
-\draw[force] (8,-1.1) -- (8,-0.05);
-\node[below] at (8,-1.15) {\small $B_y$};
-\draw[force] (3,1.9) -- (3,0.05);
-\node[above] at (3,1.95) {\small $F_1$};
-\draw[force] (6,1.9) -- (6,0.05);
-\node[above] at (6,1.95) {\small $F_2$};
-\end{tikzpicture}
-
 % ================= Ex 4.2 problem: cantilever, fixed support, force + applied moment =================
+%% PNG: em_s04_ex2_cantilever_moment
 \begin{tikzpicture}
 \einspannung{(0,0)}
 \draw[line width=1.5pt, mainblue] (0,0) -- (4,0);
@@ -115,31 +98,14 @@
 \node[below] at (4,-0.05) {$B$};
 \draw[force] (4,1.5) -- (4,0.05);
 \node[above] at (4,1.55) {\small $F=800\,\text{N}$};
-\draw[moment, {Stealth[length=2.5mm]}-] (4.75,0.75) arc (20:290:0.55);
+\draw[moment] (4.75,0.75) arc (20:290:0.55);
 \node[right] at (5.35,0.3) {\small $M_0=400\,\text{N}\!\cdot\!\text{m}$};
 \draw[dimline] (0,-1.3) -- (4,-1.3);
 \node[below] at (2,-1.35) {\small $L=2\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 4.2 FBD (Schnittbild) =================
-\begin{tikzpicture}
-\fill[mainblue] (0,0) circle (2.2pt);
-\draw[line width=1.5pt, mainblue] (0,0) -- (4,0);
-\node[below left] at (0,-0.15) {$A$};
-\node[below] at (4,-0.05) {$B$};
-\draw[force] (0,-1.1) -- (0,-0.05);
-\node[below] at (0,-1.15) {\small $A_y$};
-\draw[force] (-1.4,0) -- (-0.05,0);
-\node[left] at (-1.45,0) {\small $A_x$};
-\draw[moment, -{Stealth[length=2.5mm]}] (0.423,0.154) arc (20:160:0.45);
-\node[above] at (0,0.5) {\small $M_A$};
-\draw[force] (4,1.5) -- (4,0.05);
-\node[above] at (4,1.55) {\small $F$};
-\draw[moment, {Stealth[length=2.5mm]}-] (4.75,0.75) arc (20:290:0.55);
-\node[right] at (5.35,0.3) {\small $M_0$};
-\end{tikzpicture}
-
 % ================= Ex 4.3 problem: beam, pin+roller, full UDL + point load =================
+%% PNG: em_s04_ex3_beam_udl
 \begin{tikzpicture}
 \festlager{(0,0)}
 \loslager{(6,0)}
@@ -156,40 +122,21 @@
 \node[below] at (3,-2.15) {\small $L=6\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 4.3 FBD (Schnittbild) - q replaced by resultant R =================
-\begin{tikzpicture}
-\fill[mainblue] (0,0) circle (2.2pt);
-\fill[mainblue] (6,0) circle (2.2pt);
-\draw[line width=1.5pt, mainblue] (0,0) -- (6,0);
-\node[below left] at (0,-0.15) {$A$};
-\node[below right] at (6,-0.15) {$B$};
-\draw[force] (0,-1.1) -- (0,-0.05);
-\node[below] at (0,-1.15) {\small $A_y$};
-\draw[force] (-1.4,0) -- (-0.05,0);
-\node[left] at (-1.45,0) {\small $A_x$};
-\draw[force] (6,-1.1) -- (6,-0.05);
-\node[below] at (6,-1.15) {\small $B_y$};
-\draw[force] (3,2.1) -- (3,0.05);
-\node[left] at (2.95,1.4) {\small $R=qL=2400\,\text{N}$};
-\draw[dim, dashed] (3,0) -- (3,-0.55);
-\node[below] at (3,-0.6) {\small $3\,\text{m}$};
-\draw[force] (4,1.4) -- (4,0.05);
-\node[right] at (4.05,0.9) {\small $F$};
-\end{tikzpicture}
-
 % ================= Ex 4.4 problem: beam, pin + link support, partial UDL =================
+%% PNG: em_s04_ex4_beam_partial_udl
 \begin{tikzpicture}
 \festlager{(0,0)}
 \draw[line width=1.5pt, mainblue] (0,0) -- (5,0);
 \node[below left] at (0,-0.75) {$A$};
 \node[below right] at (5,-0.05) {$B$};
 \draw[fill=white, line width=0.8pt] (5,0) circle (0.08);
-\draw[line width=1.4pt] (5,0) -- (5.9,-1.4);
-\draw[fill=white, line width=0.8pt] (5.9,-1.4) circle (0.08);
-\draw[line width=1pt] (5.5,-1.6) -- (6.3,-1.6);
-\foreach \x in {5.5,5.7,...,6.3} {\draw[line width=0.4pt] (\x,-1.6) -- (\x-0.13,-1.78);}
-\draw[dim] (5,-0.5) arc (270:310:0.5);
-\node[right] at (4.8,-0.75) {\small $40^\circ$};
+\draw[line width=1.4pt] (5,0) -- ($(5,0)+(230:1.8)$);
+\draw[fill=white, line width=0.8pt] ($(5,0)+(230:1.8)$) circle (0.08);
+\draw[line width=1pt] ($(5,0)+(230:1.8)+(-0.4,-0.2)$) -- ++(0.8,0);
+\foreach \x in {-0.4,-0.2,...,0.4} {\draw[line width=0.4pt] ($(5,0)+(230:1.8)+(\x,-0.2)$) -- ++(-0.13,-0.18);}
+\draw[accent, dashed, line width=0.6pt] (5,0) -- (5,-1.3);
+\draw[dim,-] ($(5,0)+(270:0.9)$) arc (270:230:0.9);
+\node[accent] at ($(5,0)+(250:1.3)$) {\small $40^\circ$};
 \qarrows{1}{4}{1.5}{1.5}
 \node[above] at (2.5,2.4) {\small $q=300\,\text{N/m}$};
 \draw[dimline] (0,-2.6) -- (1,-2.6);
@@ -200,28 +147,8 @@
 \node[below] at (4.5,-2.65) {\small $1\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 4.4 FBD (Schnittbild) - q replaced by resultant R, strut force S =================
-\begin{tikzpicture}
-\fill[mainblue] (0,0) circle (2.2pt);
-\fill[mainblue] (5,0) circle (2.2pt);
-\draw[line width=1.5pt, mainblue] (0,0) -- (5,0);
-\node[below left] at (0,-0.15) {$A$};
-\node[below right] at (5,-0.15) {$B$};
-\draw[force] (0,-1.1) -- (0,-0.05);
-\node[below] at (0,-1.15) {\small $A_y$};
-\draw[force] (-1.4,0) -- (-0.05,0);
-\node[left] at (-1.45,0) {\small $A_x$};
-\draw[dim] (5,-0.5) arc (270:310:0.5);
-\node[right] at (4.8,-0.75) {\small $40^\circ$};
-\draw[force] ($(5,0)+(-50:1.6)$) -- (5,0);
-\node[right] at ($(5,0)+(-50:1.7)$) {\small $S$};
-\draw[force] (2.5,2.1) -- (2.5,0.05);
-\node[left] at (2.45,1.4) {\small $R=qb=900\,\text{N}$};
-\draw[dim, dashed] (2.5,0) -- (2.5,-0.75);
-\node[below] at (2.5,-0.8) {\small $2.5\,\text{m}$};
-\end{tikzpicture}
-
 % ================= Theory: general distributed load =================
+%% PNG: em_s04_theory_general
 \begin{tikzpicture}
 \draw[line width=1.5pt, mainblue] (0,0) -- (5,0);
 \node[below left] at (0,-0.1) {$A$};
@@ -233,6 +160,7 @@
 \end{tikzpicture}
 
 % ================= Theory: uniform distributed load + resultant =================
+%% PNG: em_s04_theory_uniform
 \begin{tikzpicture}
 \draw[line width=1.5pt, mainblue] (0,1.6) -- (5,1.6);
 \node[below left] at (0,1.5) {$A$};
@@ -249,6 +177,7 @@
 \end{tikzpicture}
 
 % ================= Theory: triangular distributed load + resultant =================
+%% PNG: em_s04_theory_triangular
 \begin{tikzpicture}
 \draw[line width=1.5pt, mainblue] (0,1.6) -- (5,1.6);
 \node[below left] at (0,1.5) {$A$};
@@ -265,6 +194,7 @@
 \end{tikzpicture}
 
 % ================= Ex 4.5 problem: beam, pin+roller, triangular load =================
+%% PNG: em_s04_ex5_triangular_beam
 \begin{tikzpicture}
 \festlager{(0,0)}
 \loslager{(6,0)}
@@ -277,23 +207,5 @@
 \node[below] at (3,-1.55) {\small $L=6\,\text{m}$};
 \end{tikzpicture}
 
-% ================= Ex 4.5 FBD (Free Body Diagram) - q replaced by resultant R =================
-\begin{tikzpicture}
-\fill[mainblue] (0,0) circle (2.2pt);
-\fill[mainblue] (6,0) circle (2.2pt);
-\draw[line width=1.5pt, mainblue] (0,0) -- (6,0);
-\node[below left] at (0,-0.15) {$A$};
-\node[below right] at (6,-0.15) {$B$};
-\draw[force] (0,-1.1) -- (0,-0.05);
-\node[below] at (0,-1.15) {\small $A_y$};
-\draw[force] (-1.4,0) -- (-0.05,0);
-\node[left] at (-1.45,0) {\small $A_x$};
-\draw[force] (6,-1.1) -- (6,-0.05);
-\node[below] at (6,-1.15) {\small $B_y$};
-\draw[force] (4,2.1) -- (4,0.05);
-\node[left] at (3.95,1.4) {\small $R=\tfrac12 q_0 L=1800\,\text{N}$};
-\draw[dim, dashed] (4,0) -- (4,-0.55);
-\node[below] at (4,-0.6) {\small $4\,\text{m}$};
-\end{tikzpicture}
 
 \end{document}

@@ -1,0 +1,303 @@
+\documentclass[tikz,border=8pt,multi=tikzpicture]{standalone}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta, calc}
+
+\definecolor{mainblue}{HTML}{001158}
+\definecolor{accent}{HTML}{8592bc}
+\definecolor{lightaccent}{HTML}{e7e9f2}
+
+% Free-body diagrams for the solution slides.
+% Convention: body only (no support symbols), every reaction drawn in its
+% assumed positive direction and named exactly as in the equilibrium equations,
+% every lever arm used in a moment equation dimensioned.
+\tikzset{
+  force/.style={-{Stealth[length=3mm]}, line width=1.2pt, color=mainblue},
+  dim/.style={-{Stealth[length=2mm]}, line width=0.7pt, color=accent},
+  dimline/.style={dim, {Stealth[length=2mm]}-{Stealth[length=2mm]}},
+  moment/.style={-{Stealth[length=2.5mm]}, line width=1.2pt, color=mainblue},
+  qload/.style={-{Stealth[length=1.6mm]}, line width=0.6pt, color=accent},
+  beam/.style={line width=1.5pt, color=mainblue},
+  member/.style={line width=1.4pt, color=mainblue},
+  stub/.style={line width=1.4pt, color=mainblue},
+  cut/.style={accent, dashed, line width=1.1pt},
+  every node/.append style={font=\sffamily}
+}
+\newcommand{\joint}[1]{\fill[mainblue] #1 circle (2.5pt);}
+\newcommand{\gelenk}[1]{\draw[draw=mainblue, fill=white, line width=1.3pt] #1 circle (0.13);}
+\newcommand{\refpt}[1]{\draw[accent, line width=1pt] #1 circle (0.12); \fill[accent] #1 circle (1.5pt);}
+% counterclockwise moment arrow around point #1, radius #2
+\newcommand{\momccw}[2]{\draw[moment] ($#1+(10:#2)$) arc (10:170:#2);}
+% clockwise moment arrow around point #1, radius #2
+\newcommand{\momcw}[2]{\draw[moment] ($#1+(170:#2)$) arc (170:10:#2);}
+% light outline of a replaced distributed load (uniform), from x=#1 to #2, beam at y=#3, height #4
+\newcommand{\qghost}[4]{
+  \fill[lightaccent] (#1,#3) rectangle (#2,#3+#4);
+  \draw[accent, line width=0.5pt] (#1,#3+#4) -- (#2,#3+#4);
+}
+\newcommand{\stubto}[2]{\draw[lightaccent, line width=6pt] #1 -- ($#1+(#2:1.1)$);}
+% Warren truss A(0,0) B(2,2) C(4,0) D(6,2) E(8,0)
+\newcommand{\warren}{
+  \draw[member] (0,0) -- (8,0); \draw[member] (2,2) -- (6,2);
+  \draw[member] (0,0) -- (2,2) -- (4,0) -- (6,2) -- (8,0);
+  \foreach \p in {(0,0),(2,2),(4,0),(6,2),(8,0)} {\joint{\p}}
+  \node[above left] at (-0.05,0.1) {$A$};
+  \node[left] at ($(2,2)+(-0.12,0.08)$) {$B$};
+  \ifdefined\noClabel\else\node[below] at (4,-0.1) {$C$};\fi
+  \node[above] at (6,2.05) {$D$};
+  \node[above right] at (8.05,0.1) {$E$};
+}
+
+\begin{document}
+
+%% PNG: em_s06_ex1_whole
+% ---------- 6.1: whole truss cut free (reactions) + position of the section ----------
+\begin{tikzpicture}
+\def\noClabel{}
+\warren
+\draw[force] (-1.4,0) -- (-0.1,0); \node[left] at (-1.45,0) {$A_x$};
+\draw[force] (0,-1.4) -- (0,-0.1); \node[below] at (0,-1.45) {$A_y$};
+\draw[force] (8,-1.4) -- (8,-0.1); \node[below] at (8,-1.45) {$E_y$};
+\draw[force] (4,-0.1) -- (4,-1.4); \node[below] at (4,-1.45) {$P$};
+\node[below right] at (4.05,-0.05) {$C$};
+\draw[cut] (5,-1.0) -- (5,2.9); \node[accent, above] at (5,2.95) {\small cut};
+\draw[dimline] (0,-2.3) -- (4,-2.3); \node[below] at (2,-2.3) {\small $4\,\text{m}$};
+\draw[dimline] (4,-2.3) -- (8,-2.3); \node[below] at (6,-2.3) {\small $4\,\text{m}$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex1_fbd
+% ---------- 6.1 / 6.3: right portion (D, E), cut members in tension ----------
+\begin{tikzpicture}
+\draw[member] (5,2) -- (6,2) -- (8,0) -- (5,0);
+\draw[member] (6,2) -- (5,1);
+\joint{(6,2)} \joint{(8,0)}
+\node[above] at (6,2.05) {$D$};
+\node[above right] at (8.05,0.1) {$E$};
+\refpt{(6,2)}
+\refpt{(4,0)} \node[accent, below left] at (4,-0.1) {$C$};
+\draw[accent, dashed, line width=0.6pt] (4,0) -- (5,0);
+\draw[accent, dashed, line width=0.6pt] (4,0) -- (5,1);
+\draw[force] (5,2) -- (4.2,2); \node[above] at (4.5,2.05) {$S_{BD}$};
+\draw[force] (5,1) -- ++(225:0.75); \node[left] at ($(5,1)+(225:0.75)+(-0.02,0.12)$) {$S_{CD}$};
+\draw[force] (5,0) -- (4.25,0); \node[below] at (4.7,-0.05) {$S_{CE}$};
+\draw[force] (8,-1.4) -- (8,-0.1); \node[below] at (8,-1.45) {$E_y$};
+\draw[cut] (5,-1.0) -- (5,2.9);
+\draw[dimline] (4,-2.3) -- (6,-2.3); \node[below] at (5,-2.3) {\small $2\,\text{m}$};
+\draw[dimline] (6,-2.3) -- (8,-2.3); \node[below] at (7,-2.3) {\small $2\,\text{m}$};
+\draw[dimline] (9.2,0) -- (9.2,2); \node[right] at (9.25,1) {\small $2\,\text{m}$};
+\end{tikzpicture}
+
+%% PNG: em_s06_cmp_jointE
+% ---------- comparison: joint E ----------
+\begin{tikzpicture}
+\stubto{(0,0)}{180} \stubto{(0,0)}{135}
+\joint{(0,0)} \node[below right] at (0.05,-0.05) {$E$};
+\draw[force] (0,-1.6) -- (0,-0.1); \node[below] at (0,-1.65) {$E_y=1000\,\text{N}$};
+\draw[force] (0,0) -- (180:1.9); \node[below] at (-1.4,-0.05) {$S_{CE}$};
+\draw[force] (0,0) -- (135:1.9); \node[above left] at (135:1.95) {$S_{DE}$};
+\draw[dim,-] (180:0.7) arc (180:135:0.7); \node[accent] at (157:1.15) {\small $45^\circ$};
+\end{tikzpicture}
+
+%% PNG: em_s06_cmp_jointD
+% ---------- comparison: joint D ----------
+\begin{tikzpicture}
+\stubto{(0,0)}{180} \stubto{(0,0)}{225} \stubto{(0,0)}{315}
+\joint{(0,0)} \node[above] at (0,0.1) {$D$};
+\draw[force] (0,0) -- (180:1.9); \node[above] at (-1.4,0.05) {$S_{BD}$};
+\draw[force] (0,0) -- (225:1.9); \node[below left] at (225:1.95) {$S_{CD}$};
+\draw[force] (0,0) -- (315:1.9); \node[below right] at (315:1.95) {$S_{DE}=-1414.2\,\text{N}$};
+\draw[accent, dashed, line width=0.6pt] (0,0) -- (1.3,0);
+\draw[dim,-] (180:0.7) arc (180:225:0.7); \node[accent] at (202:1.15) {\small $45^\circ$};
+\draw[dim,-] (0:0.7) arc (0:-45:0.7); \node[accent] at (-22:1.15) {\small $45^\circ$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex2_whole
+% ---------- 6.2: whole truss cut free, load at B ----------
+\begin{tikzpicture}
+\warren
+\draw[force] (-1.4,0) -- (-0.1,0); \node[left] at (-1.45,0) {$A_x$};
+\draw[force] (0,-1.4) -- (0,-0.1); \node[below] at (0,-1.45) {$A_y$};
+\draw[force] (8,-1.4) -- (8,-0.1); \node[below] at (8,-1.45) {$E_y$};
+\draw[force] (2,3.3) -- (2,2.1); \node[above] at (2,3.35) {$P$};
+\draw[cut] (3,-1.0) -- (3,2.9); \node[accent, above] at (3.4,2.95) {\small cut};
+\draw[dimline] (0,-2.3) -- (2,-2.3); \node[below] at (1,-2.3) {\small $2\,\text{m}$};
+\draw[dimline] (0,-2.95) -- (8,-2.95); \node[below] at (4,-2.95) {\small $8\,\text{m}$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex2_fbd
+% ---------- 6.2: left portion (A, B), cut members in tension ----------
+\begin{tikzpicture}
+\draw[member] (0,0) -- (3,0); \draw[member] (0,0) -- (2,2) -- (3,2); \draw[member] (2,2) -- (3,1);
+\joint{(0,0)} \joint{(2,2)}
+\node[above left] at (-0.05,0.1) {$A$};
+\node[left] at ($(2,2)+(-0.12,0.08)$) {$B$};
+\refpt{(2,2)}
+\refpt{(4,0)} \node[accent, below right] at (4,-0.1) {$C$};
+\draw[accent, dashed, line width=0.6pt] (3,0) -- (4,0);
+\draw[accent, dashed, line width=0.6pt] (3,1) -- (4,0);
+\draw[force] (-1.4,0) -- (-0.1,0); \node[left] at (-1.45,0) {$A_x$};
+\draw[force] (0,-1.4) -- (0,-0.1); \node[below] at (0,-1.45) {$A_y$};
+\draw[force] (2,3.3) -- (2,2.1); \node[above] at (2,3.35) {$P$};
+\draw[force] (3,2) -- (3.8,2); \node[right] at (3.85,2) {$S_{BD}$};
+\draw[force] (3,1) -- ++(-45:0.75); \node[right] at ($(3,1)+(-45:0.75)+(0.05,0.1)$) {$S_{BC}$};
+\draw[force] (3,0) -- (3.75,0); \node[below] at (3.3,-0.05) {$S_{AC}$};
+\draw[cut] (3,-1.0) -- (3,2.9);
+\draw[dimline] (0,-2.3) -- (2,-2.3); \node[below] at (1,-2.3) {\small $2\,\text{m}$};
+\draw[dimline] (2,-2.3) -- (4,-2.3); \node[below] at (3,-2.3) {\small $2\,\text{m}$};
+\draw[dimline] (-2.3,0) -- (-2.3,2); \node[left] at (-2.35,1) {\small $2\,\text{m}$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex4_jointsED
+% ---------- 6.4 a): joints E and D ----------
+\begin{tikzpicture}
+\node at (0,2.9) {\small \textbf{Joint $E$}};
+\stubto{(0,0)}{180} \stubto{(0,0)}{135}
+\joint{(0,0)} \node[above right] at (0.05,0.05) {$E$};
+\draw[force] (0,-0.1) -- (0,-1.5); \node[below] at (0,-1.55) {$P$};
+\draw[force] (0,0) -- (180:1.9); \node[below] at (-1.4,-0.05) {$S_{DE}$};
+\draw[force] (0,0) -- (135:1.9); \node[above left] at (135:1.95) {$S_{CE}$};
+\draw[dim,-] (180:0.7) arc (180:135:0.7); \node[accent] at (157:1.15) {\small $45^\circ$};
+\begin{scope}[xshift=5cm]
+\node at (0,2.9) {\small \textbf{Joint $D$}};
+\stubto{(0,0)}{180} \stubto{(0,0)}{90} \stubto{(0,0)}{0}
+\joint{(0,0)} \node[below right] at (0.05,-0.05) {$D$};
+\draw[force] (0,-0.1) -- (0,-1.5); \node[below] at (0,-1.55) {$Q$};
+\draw[force] (0,0) -- (180:1.9); \node[above] at (-1.4,0.05) {$S_{AD}$};
+\draw[force] (0,0) -- (90:1.9); \node[above] at (90:1.95) {$S_{CD}$};
+\draw[force] (0,0) -- (0:1.9); \node[above] at (1.4,0.05) {$S_{DE}$};
+\end{scope}
+\end{tikzpicture}
+
+%% PNG: em_s06_ex4_jointC
+% ---------- 6.4 a): joint C ----------
+\begin{tikzpicture}
+\stubto{(0,0)}{180} \stubto{(0,0)}{270} \stubto{(0,0)}{315} \stubto{(0,0)}{225}
+\joint{(0,0)} \node[above] at (0,0.1) {$C$};
+\draw[force] (0,0) -- (180:1.9); \node[above] at (-1.4,0.05) {$S_{BC}$};
+\draw[force] (0,0) -- (270:1.9); \node[below] at (270:1.95) {$S_{CD}$};
+\draw[force] (0,0) -- (315:1.9); \node[below right] at (315:1.95) {$S_{CE}$};
+\draw[force] (0,0) -- (225:1.9); \node[below left] at (225:1.95) {$S_{AC}$};
+\draw[accent, dashed, line width=0.6pt] (0,0) -- (1.6,0);
+\draw[dim,-] (0:0.9) arc (0:-45:0.9); \node[accent] at (-22:1.35) {\small $45^\circ$};
+\draw[dim,-] (180:0.9) arc (180:225:0.9); \node[accent] at (202:1.35) {\small $45^\circ$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex4_fbd
+% ---------- 6.4 b): right portion (C, D, E), cut members in tension ----------
+\begin{tikzpicture}
+\draw[member] (1,2) -- (2,2) -- (2,0) -- (4,0); \draw[member] (2,2) -- (4,0); \draw[member] (1,0) -- (2,0); \draw[member] (2,2) -- (1,1);
+\joint{(2,2)} \joint{(2,0)} \joint{(4,0)}
+\node[above right] at (2,2.05) {$C$};
+\node[below right] at (2,-0.05) {$D$};
+\node[right] at (4.1,0.15) {$E$};
+\refpt{(2,2)}
+\refpt{(0,0)} \node[accent, below left] at (0,-0.1) {$A$};
+\draw[accent, dashed, line width=0.6pt] (0,0) -- (1,0); \draw[accent, dashed, line width=0.6pt] (0,0) -- (1,1);
+\draw[force] (1,2) -- (0.2,2); \node[above] at (0.5,2.05) {$S_{BC}$};
+\draw[force] (1,1) -- ++(225:0.75); \node[left] at ($(1,1)+(225:0.75)+(-0.02,0.12)$) {$S_{AC}$};
+\draw[force] (1,0) -- (0.25,0); \node[below] at (0.7,-0.05) {$S_{AD}$};
+\draw[force] (2,-0.1) -- (2,-1.3); \node[below] at (2,-1.35) {$Q$};
+\draw[force] (4,-0.1) -- (4,-1.3); \node[below] at (4,-1.35) {$P$};
+\draw[cut] (1,-1.5) -- (1,2.8);
+\draw[dimline] (0,-2.2) -- (2,-2.2); \node[below] at (1,-2.2) {\small $2\,\text{m}$};
+\draw[dimline] (2,-2.2) -- (4,-2.2); \node[below] at (3,-2.2) {\small $2\,\text{m}$};
+\draw[dimline] (5.0,0) -- (5.0,2); \node[right] at (5.05,1) {\small $2\,\text{m}$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex4_jointsBA
+% ---------- 6.4 c): wall joints B and A ----------
+\begin{tikzpicture}
+\node at (0,4.6) {\small \textbf{Joint $B$}};
+\stubto{(0,3)}{0}
+\joint{(0,3)} \node[above left] at (-0.05,3.05) {$B$};
+\draw[force] (-1.5,3) -- (-0.1,3); \node[left] at (-1.55,3) {$B_x$};
+\draw[force] (0,1.6) -- (0,2.9); \node[below] at (0,1.55) {$B_y$};
+\draw[force] (0,3) -- (1.9,3); \node[above] at (1.5,3.05) {$S_{BC}$};
+\node at (0,-0.4) {\small \textbf{Joint $A$}};
+\begin{scope}[yshift=-2.4cm]
+\stubto{(0,0)}{0} \stubto{(0,0)}{45}
+\joint{(0,0)} \node[above left] at (-0.05,0.05) {$A$};
+\draw[force] (-1.5,0) -- (-0.1,0); \node[left] at (-1.55,0) {$A_x$};
+\draw[force] (0,-1.4) -- (0,-0.1); \node[below] at (0,-1.45) {$A_y$};
+\draw[force] (0,0) -- (0:1.9); \node[below] at (1.5,-0.05) {$S_{AD}$};
+\draw[force] (0,0) -- (45:1.9); \node[above right] at (45:1.95) {$S_{AC}$};
+\draw[dim,-] (0:0.8) arc (0:45:0.8); \node[accent] at (22:1.25) {\small $45^\circ$};
+\end{scope}
+\end{tikzpicture}
+
+%% PNG: em_s06_ex5_whole
+% ---------- 6.5 a): Pratt truss cut free ----------
+\begin{tikzpicture}[scale=0.8]
+\draw[member] (0,0) -- (12,0); \draw[member] (3,4) -- (9,4);
+\draw[member] (0,0) -- (3,4); \draw[member] (9,4) -- (12,0);
+\draw[member] (3,0) -- (3,4); \draw[member] (6,0) -- (6,4); \draw[member] (9,0) -- (9,4);
+\draw[member] (3,4) -- (6,0) -- (9,4);
+\foreach \p in {(0,0),(3,0),(6,0),(9,0),(12,0),(3,4),(6,4),(9,4)} {\joint{\p}}
+\refpt{(0,0)}
+\node[above left] at (0,0.1) {$A$};
+\node[below right] at (3,-0.05) {$B$}; \node[below right] at (6,-0.05) {$C$}; \node[below right] at (9,-0.05) {$D$};
+\node[above right] at (12,0.1) {$E$};
+\node[above] at (3,4.05) {$F$}; \node[above] at (6,4.05) {$G$}; \node[above] at (9,4.05) {$H$};
+\draw[force] (-1.8,0) -- (-0.12,0); \node[left] at (-1.85,0) {$A_x$};
+\draw[force] (0,-1.8) -- (0,-0.12); \node[below] at (0,-1.85) {$A_y$};
+\draw[force] (12,-1.8) -- (12,-0.12); \node[below] at (12,-1.85) {$E_y$};
+\foreach \x/\l in {3/30,6/20,9/10} {\draw[force] (\x,-0.12) -- (\x,-1.6); \node[below] at (\x,-1.65) {\small $\l\,\text{kN}$};}
+\foreach \x in {0,3,6,9} {\draw[dimline] (\x,-2.9) -- (\x+3,-2.9); \node[below] at (\x+1.5,-2.95) {\small $3\,\text{m}$};}
+\end{tikzpicture}
+
+%% PNG: em_s06_ex5_jointG
+% ---------- 6.5 b): joint G ----------
+\begin{tikzpicture}
+\stubto{(0,0)}{180} \stubto{(0,0)}{0} \stubto{(0,0)}{270}
+\joint{(0,0)} \node[above] at (0,0.1) {$G$};
+\draw[force] (0,0) -- (180:1.9); \node[above] at (-1.4,0.05) {$S_{FG}$};
+\draw[force] (0,0) -- (0:1.9); \node[above] at (1.4,0.05) {$S_{GH}$};
+\draw[force] (0,0) -- (270:1.9); \node[below] at (270:1.95) {$S_{CG}$};
+\node[accent] at (0,1.0) {\small no external load};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex5_fbd
+% ---------- 6.5 c): left portion (A, B, F), cut members in tension ----------
+\begin{tikzpicture}[scale=0.8]
+\draw[member] (0,0) -- (4.5,0); \draw[member] (0,0) -- (3,4) -- (4.5,4); \draw[member] (3,0) -- (3,4);
+\draw[member] (3,4) -- (4.5,2);
+\joint{(0,0)} \joint{(3,0)} \joint{(3,4)}
+\node[above left] at (0,0.1) {$A$}; \node[below left] at (3,-0.05) {$B$}; \node[above left] at (3,4.05) {$F$};
+\refpt{(3,4)}
+\refpt{(6,0)} \node[accent, below right] at (6,-0.1) {$C$};
+\draw[accent, dashed, line width=0.6pt] (4.5,0) -- (6,0); \draw[accent, dashed, line width=0.6pt] (4.5,2) -- (6,0);
+\draw[force] (-1.8,0) -- (-0.12,0); \node[left] at (-1.85,0) {$A_x$};
+\draw[force] (0,-1.8) -- (0,-0.12); \node[below] at (0,-1.85) {$A_y$};
+\draw[force] (3,-0.12) -- (3,-1.6); \node[below] at (3,-1.65) {\small $30\,\text{kN}$};
+\draw[force] (4.5,4) -- (6.4,4); \node[right] at (6.45,4) {$S_{FG}$};
+\draw[force] (4.5,2) -- ++(-53.13:0.9); \node[right] at ($(4.5,2)+(-53.13:0.9)+(0.05,0.1)$) {$S_{FC}$};
+\draw[force] (4.5,0) -- (5.4,0); \node[above] at (5.0,0.05) {$S_{BC}$};
+\draw[cut] (4.5,-1.4) -- (4.5,4.9);
+\draw[dimline] (0,-2.8) -- (3,-2.8); \node[below] at (1.5,-2.85) {\small $3\,\text{m}$};
+\draw[dimline] (3,-2.8) -- (6,-2.8); \node[below] at (4.5,-2.85) {\small $3\,\text{m}$};
+\draw[dimline] (-2.6,0) -- (-2.6,4); \node[left] at (-2.65,2) {\small $4\,\text{m}$};
+\end{tikzpicture}
+
+%% PNG: em_s06_ex5_jointsAB
+% ---------- 6.5 d): joints A and B ----------
+\begin{tikzpicture}
+\node at (0,2.9) {\small \textbf{Joint $A$}};
+\stubto{(0,0)}{0} \stubto{(0,0)}{53.13}
+\joint{(0,0)} \node[below right] at (0.05,-0.05) {$A$};
+\draw[force] (-1.5,0) -- (-0.1,0); \node[left] at (-1.55,0) {$A_x=0$};
+\draw[force] (0,-1.5) -- (0,-0.1); \node[below] at (0,-1.55) {$A_y=35\,\text{kN}$};
+\draw[force] (0,0) -- (0:1.9); \node[below] at (1.5,-0.05) {$S_{AB}$};
+\draw[force] (0,0) -- (53.13:1.9); \node[above right] at (53.13:1.95) {$S_{AF}$};
+\draw[dim,-] (0:0.8) arc (0:53.13:0.8); \node[accent] at (26:1.25) {\small $\alpha$};
+\begin{scope}[xshift=5.6cm]
+\node at (0,2.9) {\small \textbf{Joint $B$}};
+\stubto{(0,0)}{0} \stubto{(0,0)}{180} \stubto{(0,0)}{90}
+\joint{(0,0)} \node[below right] at (0.05,-0.05) {$B$};
+\draw[force] (0,0) -- (180:1.9); \node[above] at (-1.4,0.05) {$S_{AB}$};
+\draw[force] (0,0) -- (0:1.9); \node[above] at (1.4,0.05) {$S_{BC}$};
+\draw[force] (0,0) -- (90:1.9); \node[above] at (90:1.95) {$S_{BF}$};
+\draw[force] (0,-0.1) -- (0,-1.5); \node[below] at (0,-1.55) {$30\,\text{kN}$};
+\end{scope}
+\end{tikzpicture}
+
+\end{document}

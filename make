@@ -99,3 +99,6 @@ marp Engineering_Mechanics/e_03/index.md --pdf --theme-set themes/h2.css --allow
 marp Engineering_Mechanics/e_04/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o eng_mech_04.pdf
 marp Engineering_Mechanics/e_05/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o eng_mech_05.pdf
 marp Engineering_Mechanics/e_06/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o eng_mech_06.pdf
+
+marp Engineering_Mechanics/e_07/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o eng_mech_07.pdf
+marp Engineering_Mechanics/e_08/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o eng_mech_08.pdf

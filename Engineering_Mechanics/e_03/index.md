@@ -152,12 +152,32 @@ A joint $C$ carries a weight $W=800\ \text{N}$ and is held by two pendulum strut
 
 ## Solution 3.1
 
+![bg right fit](./assets/em_s03_ex1_fbd.png)
+
 Both struts meet at $C$ together with $W$ - this **is** a concurrent force system (Seminar 1 method applies directly):
 
-$$\sum F_x = -S_{AC}\cos35^\circ + S_{BC}\cos60^\circ = 0 \ \Rightarrow\ S_{AC}=0.6104\,S_{BC}$$
-$$\sum F_y = S_{AC}\sin35^\circ + S_{BC}\sin60^\circ - W = 0$$
+$$\begin{aligned}
+& \sum F_x = -S_{AC}\cos35^\circ \\
+&\quad + S_{BC}\cos60^\circ = 0 \\
+&\quad \Rightarrow\ S_{AC}=0.6104\,S_{BC}
+\end{aligned}$$
+$$\begin{aligned}
+\sum F_y &= S_{AC}\sin35^\circ + S_{BC}\sin60^\circ \\
+&\quad - W = 0
+\end{aligned}$$
 
-$$S_{BC}(0.6104\sin35^\circ+\sin60^\circ) = 800 \ \Rightarrow\ S_{BC}\cdot1.2162=800$$
+---
+
+## Solution 3.1 (cont.)
+
+![bg right fit](./assets/em_s03_ex1_fbd.png)
+
+Substitute $S_{AC}=0.6104\,S_{BC}$ into $\sum F_y$:
+
+$$\begin{aligned}
+& S_{BC}(0.6104\sin35^\circ+\sin60^\circ) = 800 \\
+&\quad \Rightarrow\ S_{BC}\cdot1.2162=800
+\end{aligned}$$
 $$\boxed{S_{BC}\approx 657.8\ \text{N}} \qquad \boxed{S_{AC}\approx 401.5\ \text{N}}$$
 
 Both come out **positive** - both struts are in tension (pulling on $C$), consistent with the assumed directions.
@@ -176,13 +196,21 @@ Beam $AB$ ($6\ \text{m}$): **pin support** at $A$, **roller support** at $B$. A 
 
 ## Solution 3.2
 
+![bg right fit](./assets/em_s03_ex2_fbd.png)
+
 **Free-body diagram:** $A_x$, $A_y$ at $A$; $B_y$ at $B$; $F$ downward at $4\ \text{m}$.
 
 Take moments about $A$ (eliminates $A_x$, $A_y$):
 
-$$\sum M_A = B_y\cdot6 - F\cdot4 = 0 \ \Rightarrow\ \boxed{B_y = 600\ \text{N}}$$
+$$\begin{aligned}
+& \sum M_A = B_y\cdot6 - F\cdot4 = 0 \\
+&\quad \Rightarrow\ \boxed{B_y = 600\ \text{N}}
+\end{aligned}$$
 
-$$\sum F_y = A_y + B_y - F = 0 \ \Rightarrow\ \boxed{A_y = 300\ \text{N}}$$
+$$\begin{aligned}
+& \sum F_y = A_y + B_y - F = 0 \\
+&\quad \Rightarrow\ \boxed{A_y = 300\ \text{N}}
+\end{aligned}$$
 
 $$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x = 0}$$
 
@@ -200,11 +228,26 @@ A cantilever beam is fixed (**fixed support**) at $A$ and free at $B$, length $L
 
 ## Solution 3.3
 
+![bg right fit](./assets/em_s03_ex3_fbd.png)
+
 A single fixed support already provides all **3** reactions - no second support is needed.
 
 $$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x = 0}$$
-$$\sum F_y = A_y - F = 0 \ \Rightarrow\ \boxed{A_y = 600\ \text{N}}$$
-$$\sum M_A = M_A - F\cdot L = 0 \ \Rightarrow\ \boxed{M_A = 600\cdot3 = 1800\ \text{N}\!\cdot\!\text{m}}$$
+$$\begin{aligned}
+& \sum F_y = A_y - F = 0 \\
+&\quad \Rightarrow\ \boxed{A_y = 600\ \text{N}}
+\end{aligned}$$
+
+---
+
+## Solution 3.3 (cont.)
+
+![bg right fit](./assets/em_s03_ex3_fbd.png)
+
+$$\begin{aligned}
+& \sum M_A = M_A - F\cdot L = 0 \\
+&\quad \Rightarrow\ \boxed{M_A = 600\cdot3 = 1800\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 The fixed support must supply a reaction **moment** as well as a force - that is exactly what distinguishes it from a pin support.
 
@@ -222,11 +265,29 @@ Same cantilever, fixed support at $A$, length $L=2.5\ \text{m}$ - but now the lo
 
 ## Solution 3.4
 
-Resolve the load first: $F_x = F\cos40^\circ \approx 383.0\ \text{N}$, $F_y = -F\sin40^\circ \approx -321.4\ \text{N}$.
+![bg right fit](./assets/em_s03_ex4_fbd.png)
 
-$$\sum F_x = A_x + F_x = 0 \ \Rightarrow\ \boxed{A_x \approx -383.0\ \text{N}}$$
-$$\sum F_y = A_y + F_y = 0 \ \Rightarrow\ \boxed{A_y \approx 321.4\ \text{N}}$$
-$$\sum M_A = M_A + (L\cdot F_y) = 0 \ \Rightarrow\ M_A = -2.5\cdot(-321.4) \approx \boxed{803.5\ \text{N}\!\cdot\!\text{m}}$$
+Resolve the load first: $F\cos40^\circ \approx 383.0\ \text{N}$ (to the right), $F\sin40^\circ \approx 321.4\ \text{N}$ (downward).
+
+$$\begin{aligned}
+& \sum F_x = A_x + F\cos40^\circ = 0 \\
+&\quad \Rightarrow\ \boxed{A_x \approx -383.0\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y - F\sin40^\circ = 0 \\
+&\quad \Rightarrow\ \boxed{A_y \approx 321.4\ \text{N}}
+\end{aligned}$$
+
+---
+
+## Solution 3.4 (cont.)
+
+![bg right fit](./assets/em_s03_ex4_fbd.png)
+
+$$\begin{aligned}
+& \sum M_A = M_A - F\sin40^\circ\cdot L = 0 \\
+&\quad \Rightarrow\ M_A = 321.4\cdot2.5 \approx \boxed{803.5\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 Only the load's **vertical** component contributes to the moment about $A$ (the horizontal component's line of action passes through the same height as $A$).
 
@@ -244,15 +305,37 @@ Beam $AB$ ($4\ \text{m}$): **pin support** at $A$, **link support** at $B$ mount
 
 ## Solution 3.5
 
+![bg right fit](./assets/em_s03_ex5_fbd.png)
+
 The strut force $S$ acts along its own axis, so it has **both** components: $S_x=S\cos\varphi$, $S_y=S\sin\varphi$. As with the pin, only $S_y$ has a moment arm about $A$ (both are at the same height):
 
-$$\sum M_A = S\sin50^\circ\cdot4 - F\cdot2.5 = 0 \ \Rightarrow\ S\sin50^\circ = \frac{700\cdot2.5}{4}=437.5$$
-$$\boxed{S \approx \frac{437.5}{\sin50^\circ} \approx 571.1\ \text{N}}, \qquad S_x = S\cos50^\circ \approx 367.1\ \text{N}$$
+$$\begin{aligned}
+& \sum M_A = S\sin50^\circ\cdot4 - F\cdot2.5 = 0 \\
+&\quad \Rightarrow\ S\sin50^\circ = \frac{700\cdot2.5}{4}=437.5
+\end{aligned}$$
+$$\begin{aligned}
+& \boxed{S \approx \frac{437.5}{\sin50^\circ} \approx 571.1\ \text{N}} \\
+& S_x = S\cos50^\circ \approx 367.1\ \text{N}
+\end{aligned}$$
 
-$$\sum F_x = A_x + S_x = 0 \ \Rightarrow\ \boxed{A_x \approx -367.1\ \text{N}}$$
-$$\sum F_y = A_y + S\sin50^\circ - F = 0 \ \Rightarrow\ \boxed{A_y = 700-437.5 = 262.5\ \text{N}}$$
+---
 
-The strut is a **two-force member** - once $S$ is known, the force *inside* the strut itself is simply $S$ (tension, since it pulls up on $B$ here).
+## Solution 3.5 (cont.)
+
+![bg right fit](./assets/em_s03_ex5_fbd.png)
+
+With $S$ known, the force equilibria give the pin reactions:
+
+$$\begin{aligned}
+& \sum F_x = A_x + S_x = 0 \\
+&\quad \Rightarrow\ \boxed{A_x \approx -367.1\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = A_y + S\sin50^\circ - F = 0 \\
+&\quad \Rightarrow\ \boxed{A_y = 700-437.5 = 262.5\ \text{N}}
+\end{aligned}$$
+
+The strut is a **two-force member** - once $S$ is known, the force *inside* the strut itself is simply $S$ (compression: it pushes $B$ up and to the right).
 
 ---
 

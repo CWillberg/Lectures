@@ -134,14 +134,22 @@ A horizontal beam $AB$ carries two downward forces: $F_1=400\ \text{N}$ at $1\ \
 
 ## Solution 2.1
 
+![bg right fit](./assets/em_s02_ex1_sol.png)
+
 **Resultant force:**
 
-$$R = F_1 + F_2 = 400 + 600 = \boxed{1000\ \text{N}} \ \text{(downward)}$$
+$$\begin{aligned}
+& R = F_1 + F_2 = 400 + 600 = \boxed{1000\ \text{N}} \\
+&\quad \text{(downward)}
+\end{aligned}$$
 
 **Location** - take moments about $A$; the single resultant $R$ at $\bar x$ must produce the same moment as the two original forces:
 
 $$R\cdot\bar{x} = F_1\cdot 1 + F_2\cdot 3.5$$
-$$1000\cdot\bar{x} = 400\cdot1 + 600\cdot3.5 = 400+2100 = 2500$$
+$$\begin{aligned}
+1000\cdot\bar{x} &= 400\cdot1 + 600\cdot3.5 \\
+&= 400+2100 = 2500
+\end{aligned}$$
 $$\boxed{\bar{x} = 2.5\ \text{m from } A}$$
 
 ---
@@ -158,13 +166,28 @@ A force $F=500\ \text{N}$ acts at point $B=(3,2)\ \text{m}$, directed $30^\circ$
 
 ## Solution 2.2
 
+![bg right fit](./assets/em_s02_ex2_sol.png)
+
 Resolve $F$ into components (unchanged by moving it - only the couple depends on the move):
 
-$$F_x = 500\cos30^\circ \approx 433.0\ \text{N}, \qquad F_y = 500\sin30^\circ = 250.0\ \text{N}$$
+$$\begin{aligned}
+& F_x = 500\cos30^\circ \approx 433.0\ \text{N} \\
+& F_y = 500\sin30^\circ = 250.0\ \text{N}
+\end{aligned}$$
+
+---
+
+## Solution 2.2 (cont.)
+
+![bg right fit](./assets/em_s02_ex2_sol.png)
 
 Moment of $F$ about $O$ (vector method, $\vec r = (3,2)$):
 
-$$M_O = xF_y - yF_x = 3\cdot250.0 - 2\cdot433.0 = 750 - 866.0 \approx \boxed{-116.0\ \text{N}\!\cdot\!\text{m}}$$
+$$\begin{aligned}
+M_O &= xF_y - yF_x \\
+&= 3\cdot250.0 - 2\cdot433.0 \\
+&= 750 - 866.0 \approx \boxed{-116.0\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 The equivalent system at $O$: the same force $F=500\ \text{N}$ at $30^\circ$, **plus** a clockwise couple of $116.0\ \text{N}\!\cdot\!\text{m}$.
 
@@ -184,15 +207,30 @@ A rigid bar $AB$ (length $4\ \text{m}$) is pinned at $A$. A downward force $F=30
 
 ## Solution 2.3
 
+![bg right fit](./assets/em_s02_ex3_fbd.png)
+
 Take moments about $A$ (this eliminates the unknown pin reaction):
 
 $$\sum M_A = -F\cdot3 + M + P\cdot4 = 0$$
-$$-300\cdot3 + 200 + 4P = 0 \quad\Rightarrow\quad 4P = 700 \quad\Rightarrow\quad \boxed{P = 175\ \text{N}}$$
+$$\begin{aligned}
+& -300\cdot3 + 200 + 4P = 0 \\
+&\quad \Rightarrow\ 4P = 700 \\
+&\quad \Rightarrow\ \boxed{P = 175\ \text{N}}
+\end{aligned}$$
+
+---
+
+## Solution 2.3 (cont.)
+
+![bg right fit](./assets/em_s02_ex3_fbd.png)
 
 Now the force equations give the pin reaction:
 
 $$\sum F_x = 0 \quad\Rightarrow\quad \boxed{A_x = 0}$$
-$$\sum F_y = A_y + P - F = 0 \quad\Rightarrow\quad A_y = 300 - 175 = \boxed{125\ \text{N}}$$
+$$\begin{aligned}
+& \sum F_y = A_y + P - F = 0 \\
+&\quad \Rightarrow\ A_y = 300 - 175 = \boxed{125\ \text{N}}
+\end{aligned}$$
 
 ---
 
@@ -208,9 +246,20 @@ A force $F=200\ \text{N}$ acts downward at $x=1\ \text{m}$ from $O$. A couple $M
 
 ## Solution 2.4
 
+![bg right fit](./assets/em_s02_ex4_sol.png)
+
 Total moment of the original system about $O$:
 
-$$M_{O,\text{total}} = -F\cdot1 + M = -200 + 150 = -50\ \text{N}\!\cdot\!\text{m}$$
+$$\begin{aligned}
+M_{O,\text{total}} &= -F\cdot1 + M \\
+&= -200 + 150 = -50\ \text{N}\!\cdot\!\text{m}
+\end{aligned}$$
+
+---
+
+## Solution 2.4 (cont.)
+
+![bg right fit](./assets/em_s02_ex4_sol.png)
 
 A single downward force $F$ at the unknown position $x'$ must produce the **same** moment about $O$:
 

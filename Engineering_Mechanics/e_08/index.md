@@ -76,6 +76,8 @@ Segment 1: **fixed** at $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **r
 
 ## Solution 8.1 - segment 2 first
 
+![bg right fit](./assets/em_s07_ex1_seg2.png)
+
 Segment 2 (hinge $G$ + roller $B$) is determinate on its own - solve it first:
 
 $$\begin{aligned}
@@ -86,20 +88,27 @@ $$\begin{aligned}
 & \sum F_y = G_y+B_y-P=0 \\
 &\quad \Rightarrow\ G_y=1000-1500=\boxed{-500\ \text{N}}
 \end{aligned}$$
+$$\sum F_x = G_x = 0$$
 
-$G_y$ negative: segment 1 actually pulls **down** on segment 2 at $G$ (the overhang moment at $C$ overpowers the roller alone).
-
-![bg right fit](./assets/em_s07_ex1_fbd.png)
+$G_y$ negative: segment 1 actually pulls **down** on segment 2 at $G$.
 
 ---
 
 ## Solution 8.1 - segment 1
 
+![bg right fit](./assets/em_s07_ex1_seg1.png)
+
 By Newton's third law, segment 2 pulls **up** on segment 1 at $G$ with $500\ \text{N}$:
 
 $$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x=0}$$
-$$\sum F_y = A_y+500=0 \ \Rightarrow\ \boxed{A_y=-500\ \text{N}}$$
-$$\sum M_A = M_A+500\cdot3=0 \ \Rightarrow\ \boxed{M_A=-1500\ \text{N}\!\cdot\!\text{m}}$$
+$$\begin{aligned}
+& \sum F_y = A_y+500=0 \\
+&\quad \Rightarrow\ \boxed{A_y=-500\ \text{N}}
+\end{aligned}$$
+$$\begin{aligned}
+& \sum M_A = M_A+500\cdot3=0 \\
+&\quad \Rightarrow\ \boxed{M_A=-1500\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 Check (whole system): $A_y+B_y-P=-500+1500-1000=0$ ✓
 
@@ -117,28 +126,36 @@ Segment 1: **pin** $A$, **roller** $D$ ($3\ \text{m}$ apart), to hinge $G$ ($2\ 
 
 ## Solution 8.2 - segment 2 first
 
+![bg right fit](./assets/em_s07_ex2_seg2.png)
+
 Segment 2 (hinge + roller, determinate alone):
 $$\begin{aligned}
 & \sum M_G = B_y\cdot3 - P\cdot1.5=0 \\
-&\quad \Rightarrow\ \boxed{B_y=450\ \text{N}} \\
-& G_y=900-450=\boxed{450\ \text{N}}
+&\quad \Rightarrow\ \boxed{B_y=450\ \text{N}}
 \end{aligned}$$
-
-![bg right fit](./assets/em_s07_ex2_fbd.png)
+$$\begin{aligned}
+& \sum F_y = G_y+B_y-P=0 \\
+&\quad \Rightarrow\ G_y=900-450=\boxed{450\ \text{N}}
+\end{aligned}$$
+$$\sum F_x = G_x = 0$$
 
 ---
 
 ## Solution 8.2 - segment 1
 
+![bg right fit](./assets/em_s07_ex2_seg1.png)
+
 Segment 1 receives $450\ \text{N}$ **downward** at $G$ (opposite of $G_y$ above):
 
 $$\begin{aligned}
 & \sum M_A = D_y\cdot3 - 450\cdot5=0 \\
-&\quad \Rightarrow\ \boxed{D_y=750\ \text{N}} \\
-& \sum F_y: \boxed{A_y=450-750=-300\ \text{N}}
+&\quad \Rightarrow\ \boxed{D_y=750\ \text{N}}
 \end{aligned}$$
-
-![bg right fit](./assets/em_s07_ex2_fbd.png)
+$$\begin{aligned}
+& \sum F_y = A_y+D_y-450=0 \\
+&\quad \Rightarrow\ \boxed{A_y=450-750=-300\ \text{N}}
+\end{aligned}$$
+$$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x=0}$$
 
 ---
 
@@ -152,24 +169,39 @@ Segment 1: **fixed** at $A$, to hinge $G$ ($3\ \text{m}$). Segment 2: $G$ to **r
 
 ---
 
-## Solution 8.3
+## Solution 8.3 - segment 2 first
 
-Resultant $R=q\cdot6=3000\ \text{N}$ at the centroid, $3\ \text{m}$ from $G$ (Seminar 4 technique). Segment 2:
+![bg right fit](./assets/em_s07_ex3_seg2.png)
+
+Resultant $R=q\cdot6=3000\ \text{N}$ at the centroid, $3\ \text{m}$ from $G$ (Seminar 4 technique):
 
 $$\begin{aligned}
 & \sum M_G = B_y\cdot4-R\cdot3=0 \\
-&\quad \Rightarrow\ \boxed{B_y=2250\ \text{N}} \\
-& G_y=3000-2250=\boxed{750\ \text{N}}
+&\quad \Rightarrow\ \boxed{B_y=2250\ \text{N}}
 \end{aligned}$$
+$$\begin{aligned}
+& \sum F_y = G_y+B_y-R=0 \\
+&\quad \Rightarrow\ G_y=3000-2250=\boxed{750\ \text{N}}
+\end{aligned}$$
+$$\sum F_x = G_x = 0$$
+
+---
+
+## Solution 8.3 - segment 1
+
+![bg right fit](./assets/em_s07_ex3_seg1.png)
 
 Segment 1 receives $750\ \text{N}$ **downward** at $G$:
 
+$$\sum F_x = A_x = 0 \ \Rightarrow\ \boxed{A_x=0}$$
 $$\begin{aligned}
-& \boxed{A_x=0}, \quad \boxed{A_y=750\ \text{N}} \\
-& \boxed{M_A=2250\ \text{N}\!\cdot\!\text{m}}
+& \sum F_y = A_y-750=0 \\
+&\quad \Rightarrow\ \boxed{A_y=750\ \text{N}}
 \end{aligned}$$
-
-![bg right fit](./assets/em_s07_ex3_fbd.png)
+$$\begin{aligned}
+& \sum M_A = M_A-750\cdot3=0 \\
+&\quad \Rightarrow\ \boxed{M_A=2250\ \text{N}\!\cdot\!\text{m}}
+\end{aligned}$$
 
 ---
 
