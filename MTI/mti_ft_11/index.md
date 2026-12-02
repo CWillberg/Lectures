@@ -884,7 +884,7 @@ $\text{HR}=N-\frac{t}{s}$
 - Skalen B, E-H, K: $N=130$, $s=0{,}002$ mm
 - Skalen N, T: $N=100$, $s=0{,}001$ mm
 
-![bg right 80%](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Duret%C3%A9_rockwell.svg/1920px-Duret%C3%A9_rockwell.svg.png)
+![bg right fit](../../assets/Figures/haerte/haerte_rockwell_de.png)
 
 ---
 
@@ -894,7 +894,7 @@ $\text{HR}=N-\frac{t}{s}$
 - es wird der mittlere Eindruckdurchmesser bestimmt
 - Härte = Kraft / Kalotten**oberfläche**
 
-![bg right 50%](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BrinellHardness.svg/1024px-BrinellHardness.svg.png)
+![bg right fit](../../assets/Figures/haerte/haerte_brinell_de.png)
 
 $\text{HBW}=\frac{0{,}102 \cdot 2F}{\pi D \left(D-\sqrt{D^2-d^2}\right)}$
 mit $d=\frac{d_1+d_2}{2}$, $F$ in N, $D$, $d$ in mm
@@ -906,7 +906,7 @@ mit $d=\frac{d_1+d_2}{2}$, $F$ in N, $D$, $d$ in mm
 - ähnlich zu Brinell, aber statt einer Kugel eine gleichseitige Diamantpyramide (Flächenwinkel 136°)
 - kleinere Eindrücke als bei Brinell, auch Mikrohärte (Gefügebestandteile, Schichten)
 
-![bg right 50%](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Vickers-path-2.svg/1024px-Vickers-path-2.svg.png)
+![bg right fit](../../assets/Figures/haerte/haerte_vickers_de.png)
 
 $\text{HV}=\frac{0{,}204\,F\cos 22°}{d^2} = 0{,}1891\,\frac{F}{d^2}$
 

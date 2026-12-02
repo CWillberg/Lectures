@@ -1,0 +1,115 @@
+% Haertepruefung: Rockwell, Brinell, Vickers - deutsche und englische Beschriftung
+% Erzeugen: lualatex '\def\EN{}\input{haertepruefung}' fuer Englisch, sonst Deutsch
+% Seitenreihenfolge: rockwell, brinell, vickers
+\documentclass[tikz,border=8pt,multi=tikzpicture]{standalone}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta, calc}
+\definecolor{mainblue}{HTML}{001158}
+\definecolor{accent}{HTML}{8592bc}
+\definecolor{lightaccent}{HTML}{e7e9f2}
+\definecolor{sample}{HTML}{d9d9d9}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\tikzset{
+  force/.style={-{Stealth[length=3mm]}, line width=1.4pt, color=mainblue},
+  dim/.style={-{Stealth[length=2mm]}, line width=0.7pt, color=accent},
+  dimline/.style={dim, {Stealth[length=2mm]}-{Stealth[length=2mm]}},
+  indenter/.style={fill=lightaccent, draw=mainblue, line width=1pt},
+  every node/.append style={font=\sffamily}
+}
+% sample block with a V-notch of depth #2 (cone, half angle 60 deg) at x-offset #1
+\newcommand{\vblock}[2]{
+  \pgfmathsetmacro{\w}{#2*1.732}
+  \fill[sample] ($(#1,0)+(-2.0,0)$) -- ($(#1,0)+(-\w,0)$) -- ($(#1,0)+(0,-#2)$) -- ($(#1,0)+(\w,0)$) -- ($(#1,0)+(2.0,0)$) -- ($(#1,0)+(2.0,-2.4)$) -- ($(#1,0)+(-2.0,-2.4)$) -- cycle;
+  \draw[line width=0.9pt] ($(#1,0)+(-2.0,0)$) -- ($(#1,0)+(-\w,0)$) -- ($(#1,0)+(0,-#2)$) -- ($(#1,0)+(\w,0)$) -- ($(#1,0)+(2.0,0)$);
+}
+% cone indenter (120 deg) with tip at (#1,-#2)
+\newcommand{\cone}[2]{
+  \pgfmathsetmacro{\top}{1.3}
+  \pgfmathsetmacro{\hw}{(\top+#2)*0.577}
+  \draw[indenter] ($(#1,-#2)$) -- ($(#1,\top)+(-\hw,0)$) -- ($(#1,\top)+(\hw,0)$) -- cycle;
+  \draw[indenter] ($(#1,\top)+(-0.45,0)$) rectangle ($(#1,\top)+(0.45,0.9)$);
+}
+
+\begin{document}
+
+%% PNG: haerte_rockwell
+\begin{tikzpicture}[every node/.append style={font=\sffamily\LARGE}]
+% Bezugsebene = Eindringtiefe unter Vorkraft
+\def\ref{0.35}
+\foreach \x/\d/\n/\lab/\F in {0/0.35/1/{\T{Vorkraft}{preload}}/{F_0}, 5/1.0/2/{\T{Prüfkraft}{test force}}/{F_0+F_1}, 10/0.75/3/{\T{zurück auf Vorkraft}{back to preload}}/{F_0}} {
+  \vblock{\x}{\d}
+  \cone{\x}{\d}
+  \draw[force] (\x,3.4) -- (\x,2.3);
+  \node[above] at (\x,3.45) {$\F$};
+  \node[align=center, text width=4.2cm] at (\x,-3.3) {\textbf{\n}\ \lab};
+  \draw[accent, dashed, line width=0.8pt] ($(\x,-\ref)+(-2.0,0)$) -- ($(\x,-\ref)+(2.0,0)$);
+}
+\node[accent, align=center] at (0,-1.4) {\T{Bezugsebene}{reference plane}};
+% Kegelwinkel
+\draw[accent, line width=0.7pt] ($(0,-0.35)+(60:1.2)$) arc (60:120:1.2);
+\node[accent] at (0,1.15) {$120^\circ$};
+% bleibende Eindringtiefe t
+\draw[dimline] (11.6,-0.35) -- (11.6,-0.75);
+\draw[accent, line width=0.5pt] (10.2,-0.75) -- (11.8,-0.75);
+\node[right] at (11.65,-0.55) {$t$};
+\node[align=center, accent] at (10,-4.6) {\T{bleibende Eindringtiefe $t$}{permanent depth $t$}};
+\end{tikzpicture}
+
+%% PNG: haerte_brinell
+\begin{tikzpicture}[every node/.append style={font=\sffamily\large}]
+% Seitenansicht: Kugel D = 3, Eindruck d = 2
+\pgfmathsetmacro{\R}{1.5}
+\pgfmathsetmacro{\yc}{sqrt(\R*\R-1)}
+\fill[sample] (-2.6,0) -- (-1,0) arc (228.19:311.81:\R) -- (2.6,0) -- (2.6,-2.0) -- (-2.6,-2.0) -- cycle;
+\draw[line width=0.9pt] (-2.6,0) -- (-1,0) arc (228.19:311.81:\R) -- (2.6,0);
+\draw[indenter] (0,\yc) circle (\R);
+\draw[force] (0,\yc+\R+1.3) -- (0,\yc+\R+0.1);
+\node[above] at (0,\yc+\R+1.35) {$F$};
+\draw[dimline] (-\R,\yc) -- (\R,\yc); \node[above] at (0,\yc+0.05) {$D$};
+\draw[accent, line width=0.5pt] (-1,0) -- (-1,-1.15); \draw[accent, line width=0.5pt] (1,0) -- (1,-1.15);
+\draw[dimline] (-1,-1.0) -- (1,-1.0); \node[below] at (0,-1.05) {$d$};
+\draw[accent, line width=0.5pt] (0,\yc-\R) -- (2.0,\yc-\R);
+\draw[dimline] (1.85,0) -- (1.85,\yc-\R); \node[right] at (1.95,-0.2) {$h$};
+\node at (0,-2.6) {\T{Seitenansicht (Schnitt)}{side view (section)}};
+% Draufsicht: Kalotte mit d1, d2
+\begin{scope}[xshift=5.6cm, yshift=0.4cm]
+\fill[sample] (-1.8,-1.8) rectangle (1.8,1.8);
+\draw[fill=lightaccent, draw=mainblue, line width=1pt] (0,0) circle (1.0);
+\draw[dimline] (-1,0) -- (1,0); \node[below] at (-0.5,-0.02) {$d_1$};
+\draw[dimline] (0,-1) -- (0,1); \node[right] at (0.02,0.55) {$d_2$};
+\node at (0,-3.0) {\T{Draufsicht}{top view}};
+\end{scope}
+\end{tikzpicture}
+
+%% PNG: haerte_vickers
+\begin{tikzpicture}[every node/.append style={font=\sffamily\large}]
+% Seitenansicht: Pyramide, Flaechenwinkel 136 deg (halb 68 deg)
+\pgfmathsetmacro{\h}{0.45}
+\pgfmathsetmacro{\w}{\h*2.475}
+\fill[sample] (-2.6,0) -- (-\w,0) -- (0,-\h) -- (\w,0) -- (2.6,0) -- (2.6,-2.0) -- (-2.6,-2.0) -- cycle;
+\draw[line width=0.9pt] (-2.6,0) -- (-\w,0) -- (0,-\h) -- (\w,0) -- (2.6,0);
+\pgfmathsetmacro{\tp}{0.55}
+\pgfmathsetmacro{\hw}{(\tp+\h)*2.475}
+\draw[indenter] (0,-\h) -- (-\hw,\tp) -- (\hw,\tp) -- cycle;
+\draw[indenter] (-0.45,\tp) rectangle (0.45,\tp+1.0);
+\draw[force] (0,\tp+2.3) -- (0,\tp+1.1); \node[above] at (0,\tp+2.35) {$F$};
+\draw[accent, line width=0.7pt] ($(0,-\h)+(22:0.7)$) arc (22:158:0.7);
+\draw[accent, line width=0.5pt] ($(0,-\h)+(60:0.7)$) -- (1.9,1.4);
+\node[accent, right] at (1.9,1.4) {$136^\circ$};
+\node[align=center] at (0,-2.6) {\T{Seitenansicht (Schnitt)}{side view (section)}};
+\node[align=center] at (0,-3.2) {\T{Diamantpyramide}{diamond pyramid}};
+% Draufsicht: quadratischer Eindruck mit Diagonalen
+\begin{scope}[xshift=5.6cm, yshift=0.4cm]
+\fill[sample] (-1.8,-1.8) rectangle (1.8,1.8);
+\draw[fill=lightaccent, draw=mainblue, line width=1pt] (-1,0) -- (0,1) -- (1,0) -- (0,-1) -- cycle;
+\draw[mainblue, line width=0.5pt] (-1,0) -- (1,0); \draw[mainblue, line width=0.5pt] (0,-1) -- (0,1);
+\draw[dimline] (-1,-1.35) -- (1,-1.35); \node[below] at (0,-1.4) {$d_1$};
+\draw[dimline] (1.35,-1) -- (1.35,1); \node[right] at (1.4,0) {$d_2$};
+\draw[accent, line width=0.5pt] (-1,0) -- (-1,-1.5); \draw[accent, line width=0.5pt] (1,0) -- (1,-1.5);
+\draw[accent, line width=0.5pt] (0,1) -- (1.5,1); \draw[accent, line width=0.5pt] (0,-1) -- (1.5,-1);
+\node at (0,-3.0) {\T{Draufsicht}{top view}};
+\end{scope}
+\end{tikzpicture}
+
+\end{document}

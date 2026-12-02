@@ -375,7 +375,7 @@ $\text{Rockwell hardness}=a-\frac{t}{d}$
 - scales B, E-H, K; $a=130$, $d=0.002mm$
 - scales N, T; $a=100$, $d=0.001mm$
 
-![bg right 80%](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Duret%C3%A9_rockwell.svg/1920px-Duret%C3%A9_rockwell.svg.png)
+![bg right fit](../../assets/Figures/haerte/haerte_rockwell_en.png)
 
 ---
 
@@ -385,9 +385,9 @@ $\text{Rockwell hardness}=a-\frac{t}{d}$
 
 - an average diameter is determined
 
-![bg right 50%](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BrinellHardness.svg/1024px-BrinellHardness.svg.png)
+![bg right fit](../../assets/Figures/haerte/haerte_brinell_en.png)
 
-$\text{Brinell hardness}=\frac{0.204F}{\pi D \sqrt{D-\sqrt{D^2-d^2}}}$
+$\text{Brinell hardness}=\frac{0.204F}{\pi D \left(D-\sqrt{D^2-d^2}\right)}$
 with $d=\frac{d_1+d_2}{2}$
 
 ---
@@ -395,7 +395,7 @@ with $d=\frac{d_1+d_2}{2}$
 ## Vickers
 - similar to Brinell, but instead of a ball an equilateral diamond pyramid is used
 - smaller area required compared to Brinell
-![bg right 50%](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Vickers-path-2.svg/1024px-Vickers-path-2.svg.png)
+![bg right fit](../../assets/Figures/haerte/haerte_vickers_en.png)
 
 $\text{Vickers hardness}=\frac{0.204F\cos 22°}{d^2}$
 
