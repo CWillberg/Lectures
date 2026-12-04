@@ -15,7 +15,7 @@ marp MTI/mti_ft_01/index.md --pdf --theme-set themes/h2.css --allow-local-files 
 marp MTI/mti_ft_02/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_02.pdf
 marp MTI/mti_ft_03/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_03.pdf
 
-marp MTI/mti_ft_04/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_05.pdf
+marp MTI/mti_ft_04/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_04.pdf
 marp MTI/mti_ft_05/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_05.pdf
 marp MTI/mti_ft_06/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_06.pdf
 
@@ -23,19 +23,19 @@ marp MTI/mti_ft_07/index.md --pdf --theme-set themes/h2.css --allow-local-files 
 marp MTI/mti_ft_08/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_08.pdf
 marp MTI/mti_ft_09/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o mti_ft_09.pdf
 
-marp wst2_mb_w1_bindungen/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w1_bindungen.pdf
-marp wst2_mb_w1_bindungen_seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w1_bindungen_seminar.pdf
-marp wst2_mb_w2_festigkeit_plastizitaet/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w2_festigkeit_plastizitaet.pdf
-marp wst2_mb_w2_festigkeit_plastizitaet_seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w2_festigkeit_plastizitaet_seminar.pdf
+marp Werkstofftechnik_2/wst2_mb_w1_bindungen/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w1_bindungen.pdf
+marp Werkstofftechnik_2/wst2_mb_w1_bindungen_seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w1_bindungen_seminar.pdf
+marp Werkstofftechnik_2/wst2_mb_w2_festigkeit_plastizitaet/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w2_festigkeit_plastizitaet.pdf
+marp Werkstofftechnik_2/wst2_mb_w2_festigkeit_plastizitaet_seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w2_festigkeit_plastizitaet_seminar.pdf
 
-marp wst2_mb_w3_Spannungen_Dehnungen/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w3_Spannungen_Dehnungen.pdf
+marp Werkstofftechnik_2/wst2_mb_w3_Spannungen_Dehnungen/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w3_Spannungen_Dehnungen.pdf
 
-marp wst2_mb_w3_Spannungen_Dehnungen_Seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w3_Spannungen_Dehnungen_Seminar.pdf
-marp wst2_mb_w3_thermisch_elektrisch/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w3_thermisch_elektrisch.pdf
-marp wst2_mb_w5_DOE/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w5_DOE.pdf
-marp wst2_mb_w5_DOE_Seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w5_DOE_Seminar.pdf
-marp wst2_mb_w7_Ermuedung_und_Rissbildung/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w7_Ermuedung_und_Rissbildung.pdf
-marp wst2_mb_w9_Faserverbundwerkstoffe/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o wst2_mb_w9_Faserverbundwerkstoffe.pdf
+marp Werkstofftechnik_2/wst2_mb_w3_Spannungen_Dehnungen_Seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w3_Spannungen_Dehnungen_Seminar.pdf
+marp Werkstofftechnik_2/wst2_mb_w3_thermisch_elektrisch/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w3_thermisch_elektrisch.pdf
+marp Werkstofftechnik_2/wst2_mb_w5_DOE/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w5_DOE.pdf
+marp Werkstofftechnik_2/wst2_mb_w5_DOE_Seminar/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w5_DOE_Seminar.pdf
+marp Werkstofftechnik_2/wst2_mb_w7_Ermuedung_und_Rissbildung/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w7_Ermuedung_und_Rissbildung.pdf
+marp Werkstofftechnik_2/wst2_mb_w9_Faserverbundwerkstoffe/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o Werkstofftechnik_2/pdf/wst2_mb_w9_Faserverbundwerkstoffe.pdf
 
 marp FF_introduction/index.md --pdf --theme-set themes/h2.css --allow-local-files --html -o FF_introduction.pdf
 

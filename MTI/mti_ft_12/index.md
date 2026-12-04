@@ -5,7 +5,7 @@ theme: h2
 header: 'Korrosion & Beschichtung'
 footer: ''
 
-title: MTI - Korrosion & Beschichtung'
+title: MTI - Korrosion & Beschichtung
 author: Christian Willberg
 ---
 

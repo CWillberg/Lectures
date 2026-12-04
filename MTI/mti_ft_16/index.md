@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Beschichten'
 footer: ''
 
 title: MTI - Fertigungstechnik - Beschichten
@@ -210,7 +210,7 @@ Beimischung anderer Fasertypen
 - Naturfasern: Haare, Wolle, Seide, Baumwolle, Flachs, Sisal, Hanf, Jute, Ramie, Bananenfasern ...
 - Organische Fasern: Polyethylen (PE), Polypropylen (PP), Polyamid (PA), Polyester (PES), Polyacrylnitril (PAN), Aramid, Kohlenstoff ...
 - Anorganische Fasern: Glas, Basalt, Quarz, SiC, Al2O3, Bor, ...
-- Metallfasern aus: Stahl, Aluminium, Kupfer, Nickel, Beryllium, Wolfram ... 
+- Metallfasern aus: Stahl, Aluminium, Kupfer, Nickel, Beryllium, Wolfram ...
 
 ![](../../assets/Figures/faservergleich.png)
 

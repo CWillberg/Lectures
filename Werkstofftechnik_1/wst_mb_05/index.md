@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Zustandsdiagramme'
 footer: ''
 
 title: Vorlesung Zustandsdiagramme

@@ -1,0 +1,31 @@
+% png: feder, daempfer
+\documentclass[tikz,border=6pt,multi=tikzpicture]{standalone}
+\usetikzlibrary{decorations.pathmorphing,patterns}
+\definecolor{mainblue}{HTML}{001158}
+\definecolor{accent}{HTML}{8592bc}
+\definecolor{lightaccent}{HTML}{e7e9f2}
+\begin{document}
+% Feder
+\begin{tikzpicture}[line width=1.4pt, mainblue]
+  \fill[pattern=north east lines, pattern color=accent] (-0.6,0) rectangle (0.6,0.25);
+  \draw (-0.6,0) -- (0.6,0);
+  \draw (0,0) -- (0,-0.5);
+  \draw[decorate, decoration={zigzag, segment length=6mm, amplitude=3mm}] (0,-0.5) -- (0,-3.0);
+  \draw (0,-3.0) -- (0,-3.5);
+  \draw[-{latex}] (0,-3.5) -- (0,-4.3) node[right] {\Large$\sigma$};
+  \node[right=4mm] at (0,-1.75) {\Large$E$};
+\end{tikzpicture}
+% Daempfer
+\begin{tikzpicture}[line width=1.4pt, mainblue]
+  \fill[pattern=north east lines, pattern color=accent] (-0.6,0) rectangle (0.6,0.25);
+  \draw (-0.6,0) -- (0.6,0);
+  \draw (0,0) -- (0,-1.0);
+  \draw (-0.5,-1.0) -- (0.5,-1.0);
+  \fill[lightaccent] (-0.45,-1.0) rectangle (0.45,-2.2);
+  \draw (-0.5,-1.0) -- (-0.5,-2.6) -- (0.5,-2.6) -- (0.5,-1.0);
+  \draw (-0.35,-2.0) -- (0.35,-2.0);
+  \draw (0,-2.0) -- (0,-3.5);
+  \draw[-{latex}] (0,-3.5) -- (0,-4.3) node[right] {\Large$\sigma$};
+  \node[right=5mm] at (0.3,-1.8) {\Large$\eta$};
+\end{tikzpicture}
+\end{document}

@@ -235,12 +235,13 @@ $l_b$ - length of specimen
 
 ---
 
+<!-- _class: video -->
+
 ## Stress Distributions
 
-<br/>
-<iframe width="1150" height="500" src="https://www.tec-science.com/wp-content/uploads/2021/03/de-animation-biegeversuch-spannungsverlauf-mit-verfestigung.mp4" title="Stress distribution" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<video controls src="https://www.tec-science.com/wp-content/uploads/2021/03/de-animation-biegeversuch-spannungsverlauf-mit-verfestigung.mp4"></video>
 
-[Video](https://www.tec-science.com/wp-content/uploads/2021/03/de-animation-biegeversuch-spannungsverlauf-mit-verfestigung.mp4)
+<div class="quelle">Source: tec-science.com, "Bending test – stress distribution with strain hardening"</div>
 
 ---
 
@@ -558,15 +559,19 @@ Shear waves
 
 ---
 
+<!-- _class: video -->
+
 ## Symmetric Modes (Longitudinal waves)
 
-<video controls="controls" width="600" src="../../assets/Videos/asym.avi">
+<video controls src="../../assets/Videos/sym.avi"></video>
 
 ---
 
+<!-- _class: video -->
+
 ## Anti-Symmetric Modes (Transverse waves)
 
-<video controls="controls" width="600" src="../../assets/Videos/asym.avi">
+<video controls src="../../assets/Videos/asym.avi"></video>
 
 ---
 
@@ -603,7 +608,7 @@ they have a group and phase velocity
 
 ![bg right 70%](../../assets/Figures/piezo.png)
 
-![bg vertical 100%](../../assets/Figures/polarization_2.png)
+![bg vertical 100%](../../assets/Figures/Polarization_2.png)
 
 ---
 

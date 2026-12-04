@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Phase Diagrams'
 footer: ''
 
 title: Lecture Phase Diagrams

@@ -460,10 +460,9 @@ H  +  H → H—H
 
 ## Bindungsenergie
 
-**Definition:**
-Energie, die benötigt wird, um eine Bindung zu trennen
+<div class="columns">
+<div>
 
-**Beispiele:**
 | Bindung | Energie [kJ/mol] |
 |---------|------------------|
 | H—H     | 436              |
@@ -473,8 +472,21 @@ Energie, die benötigt wird, um eine Bindung zu trennen
 | Si—Si   | 226              |
 | C—Si    | 301              |
 
+</div>
+<div>
+
+**Definition:**
+Energie, die benötigt wird, um eine Bindung zu trennen
+
+<div class="merke">
+
 **Trend:** Mehrfachbindungen sind stärker
+
 **Bedeutung:** Bestimmt mechanische und thermische Eigenschaften
+
+</div>
+</div>
+</div>
 
 ---
 
@@ -800,6 +812,9 @@ Schwache zwischenmolekulare Kräfte aufgrund von Ladungsverteilungen
 
 ## Van-der-Waals-Bindungen (2)
 
+<div class="columns">
+<div>
+
 **1. London-Kräfte** 
 - Temporäre, fluktuierende Dipole
 - Bei **allen** Atomen/Molekülen
@@ -810,9 +825,15 @@ Schwache zwischenmolekulare Kräfte aufgrund von Ladungsverteilungen
 - Nur bei polaren Molekülen
 - 5-25 kJ/mol
 
-**3. Dipol-induzierte Dipol** 
+</div>
+<div>
+
+**3. Dipol-induzierter Dipol** 
 - Permanenter Dipol induziert temporären Dipol
 - Mischungen
+
+</div>
+</div>
 
 ---
 
@@ -910,6 +931,9 @@ Unpolar:  ⊕ ⊖
 
 ## Eigenschaften von Stoffen mit Sekundärbindungen
 
+<div class="columns">
+<div>
+
 **Aggregatzustand**
 - Oft gasförmig oder niedrig siedend
 - Schwache intermolekulare Kräfte
@@ -919,14 +943,20 @@ Unpolar:  ⊕ ⊖
 - Niedrig (oft < 100°C)
 - Ausnahme: H-Brücken erhöhen Werte
 
+</div>
+<div>
+
 **Löslichkeit**
-- London-Kräfte: "Gleiches löst sich in Gleichem"
+- London-Kräfte: „Gleiches löst sich in Gleichem“
 - H-Brücken: gut löslich in polaren Lösungsmitteln
 
 **Mechanisch**
-- geringe Härte
+- Geringe Härte
 - Leicht verformbar
 - Geringe Festigkeit
+
+</div>
+</div>
 
 ---
 ## Werkstofftechnische Bedeutung

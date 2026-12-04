@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Stahl- und Gusseisensorten'
 footer: ''
 
 title: Stahl- und Gusseisensorten
@@ -96,7 +96,7 @@ Kontakt: christian.willberg@h2.de
 Teile des Skripts sind von \
 Prof. Dr.-Ing. Jürgen Häberle übernommen
 
-<div style="position: absolute; bottom: 10px; left: 660px; font-size: 14px; color: #666;">Bild: Frankemann, CC BY-SA 4.0, Wikimedia Commons</div>
+<div class="quelle">Bild: Frankemann, CC BY-SA 4.0, Wikimedia Commons</div>
 
 ---
 

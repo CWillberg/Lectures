@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: h2
-header: ''
+header: 'Legierungsbildung'
 footer: ''
 
 title: Vorlesung Legierungsbildung
@@ -414,13 +414,23 @@ $$D = D_0 \exp\left(-\frac{Q_A}{RT}\right)$$
 </div>
 </div>
 
+<div class="columns">
+<div>
+
 ![center width:340px](../../assets/Figures/mischkristalle.png)
+
+</div>
+<div>
 
 <div class="hinweis">
 
-**Wichtig:** Beide Arten sind **einphasig**! <small>(<a href="http://anorganik.chemie.vias.org/img/mischkristalle.png">Bildquelle</a>)</small>
+**Wichtig:** Beide Arten sind **einphasig**!
 
 </div>
+</div>
+</div>
+
+<div class="quelle">Bild: <a href="http://anorganik.chemie.vias.org/img/mischkristalle.png">anorganik.chemie.vias.org</a></div>
 
 ---
 
@@ -522,8 +532,13 @@ Charakterisiert durch **Art, Größe, Form, Orientierung und Anordnung** der ein
 
 ---
 
-<br/>
-<iframe width="1150" height="500" src="https://youtu.be/-J2ZOngBfcg?si=Ek3YpDJx4PgGPlFV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<!-- _class: video -->
+
+## Video
+
+<iframe src="https://www.youtube.com/embed/-J2ZOngBfcg" allowfullscreen></iframe>
+
+<div class="quelle">Quelle: YouTube</div>
 
 
 ---

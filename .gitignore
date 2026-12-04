@@ -62,3 +62,12 @@ FractureFatigue/FF_seminar_VII/assets/model_vertical_crack/ns_bottom_right.txt
 FractureFatigue/FF_seminar_VII/assets/model_vertical_crack/ns_bottom.txt
 FractureFatigue/FF_seminar_VII/assets/model_vertical_crack/ns_top.txt
 FractureFatigue/FF_seminar_VII/assets/model_vertical_crack/result_v.e
+
+# PDF-Ordner der Vorlesungsreihen gehoeren ins Repo
+!/*/pdf/
+!/*/pdf/*.pdf
+# LaTeX-Hilfsdateien der TikZ-Figuren
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz

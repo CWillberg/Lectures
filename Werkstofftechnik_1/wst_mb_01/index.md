@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Grundlagen'
 footer: ''
 
 title:  Grundlagen - Werkstofftechnik
@@ -197,15 +197,19 @@ Quellen: <a href="https://www.dwd.de/DE/klimaumwelt/klimawandel/klimawandel_node
 | Eisenerz | Stahl | Dammbrüche von Absetzbecken (Brumadinho, Brasilien 2019: rund 270 Tote) |
 | Seltene Erden | Magnete (Windkraft, E-Motoren) | radioaktive und chemische Rückstände |
 
-**Regulierung - erst im Aufbau**
+---
+
+## Rohstoffe – Regulierung erst im Aufbau
+
+<div class="hinweis">
+
 - Lieferkettensorgfaltspflichtengesetz (LkSG) in Deutschland, EU-Lieferkettenrichtlinie (CSDDD)
 - Sorgfaltspflichten für Rohstoffe in der EU-Batterieverordnung
 - Umfang und Zeitpläne werden derzeit teils abgeschwächt bzw. verschoben
 
-<div style="position: absolute; bottom: 10px; left: 10px; font-size: 14px;">
-Quellen: <a href="https://www.amnesty.org/en/documents/afr62/3183/2016/en/">Amnesty International (2016): This is what we die for</a> |
-<a href="https://www.bafa.de/DE/Lieferketten/lieferketten_node.html">BAFA - LkSG</a>
 </div>
+
+<div class="quelle">Quellen: <a href="https://www.amnesty.org/en/documents/afr62/3183/2016/en/">Amnesty International (2016): This is what we die for</a> (Tabelle vorige Folie) | <a href="https://www.bafa.de/DE/Lieferketten/lieferketten_node.html">BAFA – LkSG</a></div>
 
 
 
@@ -637,22 +641,37 @@ $\varepsilon_v = \frac{\Delta V}{V_0} = \varepsilon_1 + \varepsilon_2 + \varepsi
 
 
 ---
+## Elastische Kennwerte (E, G in GPa)
 
+<div class="columns">
+<div>
 
-| Werkstoff                         | E [GPa]   | G [GPa] | ν [-]     |
-|:----------------------------------|:----------|:--------|:----------|
-| Stahl unlegiert                   | 200       | 77      | 0.30      |
-| Titan                             | 110       | 40      | 0.36      |
-| Kupfer                            | 120       | 45      | 0.35      |
-| Aluminium                         | 70        | 26      | 0.34      |
-| Magnesium                         | 45        | 17      | 0.27      |
-| Wolfram                           | 360       | 130     | 0.35      |
-| Gusseisen mit lamellarem Graphit  | 120       | 60      | 0.25      |
-| Thermoplaste/Duromere             | 2-5       | 1-2     | ca. 0.35  |
-| Elastomere                        | 0.1       | 0.03    | 0.45-0.49 |
-| Sperrholz                         | 4-16      | -       | -         |
+| Werkstoff       | E       | G       | ν     |
+|:----------------|:--------|:--------|:------|
+| Stahl unlegiert | 200     | 77      | 0.30  |
+| Titan           | 110     | 40      | 0.36  |
+| Kupfer          | 120     | 45      | 0.35  |
+| Aluminium       | 70      | 26      | 0.34  |
+| Magnesium       | 45      | 17      | 0.27  |
 
-Achtung: Werte gelten bei **Raumtemperatur**. Bei Kunststoffen kann E zwischen 20 °C und 60 °C deutlich abfallen.
+<div class="merke">
+
+**Achtung:** Werte gelten bei **Raumtemperatur**. Bei Kunststoffen kann E zwischen 20 °C und 60 °C deutlich abfallen.
+
+</div>
+</div>
+<div>
+
+| Werkstoff                        | E       | G       | ν         |
+|:---------------------------------|:--------|:--------|:----------|
+| Wolfram                          | 360     | 130     | 0.35      |
+| Gusseisen mit lamellarem Graphit | 120     | 60      | 0.25      |
+| Thermoplaste/ Duromere           | 2-5     | 1-2     | ca. 0.35  |
+| Elastomere                       | 0.1     | 0.03    | 0.45-0.49 |
+| Sperrholz                        | 4-16    | -       | -         |
+
+</div>
+</div>
 
 ---
 
@@ -682,21 +701,26 @@ Achtung: Werte gelten bei **Raumtemperatur**. Bei Kunststoffen kann E zwischen 2
 - irreversibel
 - zeitabhängig, dehnratenabhängig
 
-Federmodel $\sigma = E\epsilon$ 
- - Elastischer Anteil
- - Dargestellt durch Federlemente
-<div style="position: absolute; bottom: -10px; left: 500px; color: blue; font-size: 20px;"> 
-    <img src="../../assets/Figures/spring.svg" alt="Presentation link" style="height:550px;width:auto;vertical-align: top;background-color:transparent;">
+<div class="columns">
+<div>
+
+**Federmodell** $\sigma = E\epsilon$
+- Elastischer Anteil
+- Dargestellt durch Federelemente
+
+![h:220](./assets/feder.png)
+
 </div>
+<div>
 
-<div style="position: absolute; bottom: -150px; left: 500px; color: blue; font-size: 20px;"> 
-    <img src="../../assets/Figures/damper.svg" alt="Presentation link" style="height:550px;width:auto;vertical-align: top;background-color:transparent;">
-</div>
-
-
-Dämpfer  $\sigma = \eta\dot{\epsilon}=\eta\frac{\partial \epsilon}{\partial t}$ 
+**Dämpfer** $\sigma = \eta\dot{\epsilon}=\eta\frac{\partial \epsilon}{\partial t}$
 - Viskoser Anteil
 - Dargestellt durch Dämpferelemente
+
+![h:220](./assets/daempfer.png)
+
+</div>
+</div>
 
 
 ---

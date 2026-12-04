@@ -280,9 +280,23 @@ Beide nach DIN 50100 empfohlen
 
 ## Haigh-Diagramm - Anwendung
 
-![](https://www.tec-science.com/wp-content/uploads/2021/03/de-dauerschwingversuch-haigh-diagramm-spannungsverhaeltnis.jpg)
+<div class="columns wide-right">
+<div>
+
+<div class="merke">
 
 **Linien konstanten R-Verhältnisses** verlaufen als Geraden durch den Ursprung
+
+</div>
+</div>
+<div>
+
+![](https://www.tec-science.com/wp-content/uploads/2021/03/de-dauerschwingversuch-haigh-diagramm-spannungsverhaeltnis.jpg)
+
+</div>
+</div>
+
+<div class="quelle">Bild: tec-science.com</div>
 
 ---
 
@@ -297,7 +311,9 @@ Beide nach DIN 50100 empfohlen
 - Oben und unten (parallele Linien) → statische Druck- und Zugfestigkeit
 - Kurven werden aus Wöhlerexperiment mit verschiedenen R bestimmt
 
-![bg right 80%](https://www.ing-hanke.de/wp-content/uploads/2020/03/Dauerfestigkeitsschaulbild_Smith-Diagramm.jpg)
+![bg right:40% 75%](https://www.ing-hanke.de/wp-content/uploads/2020/03/Dauerfestigkeitsschaulbild_Smith-Diagramm.jpg)
+
+<div class="quelle">Bild: ing-hanke.de</div>
 
 ---
 

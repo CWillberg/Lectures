@@ -288,9 +288,23 @@ Both recommended according to DIN 50100
 
 ## Haigh Diagram - Application
 
-![](https://www.tec-science.com/wp-content/uploads/2021/03/de-dauerschwingversuch-haigh-diagramm-spannungsverhaeltnis.jpg)
+<div class="columns wide-right">
+<div>
+
+<div class="merke">
 
 **Lines of constant R-ratio** run as straight lines through the origin
+
+</div>
+</div>
+<div>
+
+![](https://www.tec-science.com/wp-content/uploads/2021/03/de-dauerschwingversuch-haigh-diagramm-spannungsverhaeltnis.jpg)
+
+</div>
+</div>
+
+<div class="quelle">Image: tec-science.com</div>
 
 ---
 

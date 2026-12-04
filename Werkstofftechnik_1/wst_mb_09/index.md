@@ -269,13 +269,13 @@ $l_a$ Abstand zwischen Auflagepunkt und näher gelegenem Druckpunkt des Prüfste
 
 ---
 
+<!-- _class: video -->
+
 ## Spannungsverläufe
 
+<video controls src="https://www.tec-science.com/wp-content/uploads/2021/03/de-animation-biegeversuch-spannungsverlauf-mit-verfestigung.mp4"></video>
 
-<br/>
-<iframe width="1150" height="500" src="https://www.tec-science.com/wp-content/uploads/2021/03/de-animation-biegeversuch-spannungsverlauf-mit-verfestigung.mp4)" title="Spannungsverlauf" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-[Video](https://www.tec-science.com/wp-content/uploads/2021/03/de-animation-biegeversuch-spannungsverlauf-mit-verfestigung.mp4)
+<div class="quelle">Quelle: tec-science.com, „Biegeversuch – Spannungsverlauf mit Verfestigung“</div>
 
 ---
 
@@ -571,15 +571,19 @@ Schubwellen
 
 ---
 
+<!-- _class: video -->
+
 ## Symmetrische Moden (Longitudinalwellen)
 
-<video controls="constrols" width="600" scr=".../assets/Videos/asym.avi">
+<video controls src="../../assets/Videos/sym.avi"></video>
 
 ---
 
+<!-- _class: video -->
+
 ## Anti-Symmetrische Moden (Transversalwellen)
 
-<video controls="constrols" width="600" scr=".../assets/Videos/asym.avi">
+<video controls src="../../assets/Videos/asym.avi"></video>
 
 ---
 
@@ -617,7 +621,7 @@ sie haben eine Gruppen und Phasengeschwindigkeit
 
 ![bg right 70%](../../assets/Figures/piezo.png)
 
-![bg vertical 100%](../../assets/Figures/polarization_2.png)
+![bg vertical 100%](../../assets/Figures/Polarization_2.png)
 
 ---
 

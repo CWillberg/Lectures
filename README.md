@@ -7,7 +7,20 @@ Breitscheidstraße 2 - Haus 10, Raum 2.13\
 D-39114 Magdeburg, Germany\
 www.h2.de
 
-Um einen Foliensatz in pdf umzuwandeln, nutze folgenden Befehl in WSL.
+## Vorlesungsrahmen (make)
+
+Jede Reihe: `<Reihe>/<foliensatz>/index.md` + `assets/`, alle PDFs in `<Reihe>/pdf/`.
+
+```
+make check S=Werkstofftechnik_2            # Pfade, Auflösung, QR, Videos, Überlauf
+make figs  S=Werkstofftechnik_2            # TikZ (assets/*.tex) -> PNG
+make pdf   S=Werkstofftechnik_2            # alle PDFs nach Werkstofftechnik_2/pdf/
+make deck  S=Werkstofftechnik_2 D=wst2_mb_w1_bindungen
+```
+
+Regeln und Ablauf für Claude: `.claude/skills/vorlesung/SKILL.md`, Vorlage: `tools/lecture/vorlage/index.md`.
+
+Einzelner Foliensatz von Hand: Um einen Foliensatz in pdf umzuwandeln, nutze folgenden Befehl in WSL.
 
 ```
 marp composites_06/index.md \

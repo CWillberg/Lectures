@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Non-destructive Testing'
 footer: ''
 
 title: Materials-and-Production-Engineering-Lecture  Non-destructive Testing
@@ -151,14 +151,25 @@ Examples: 5G vs. 4G, FM radio vs. longwave radio, etc.
 
 ## Penetrant Testing  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ressuage_principe_2.svg/330px-Ressuage_principe_2.svg.png)  
+<div class="columns">
+<div>
 
-1. Cleaning  
-2. Applying penetrant and allowing it to penetrate  
-3. Surface cleaning  
-4. Applying developer  
+1. Cleaning
+2. Applying penetrant and allowing it to penetrate
+3. Surface cleaning
+4. Applying developer
 
-- Can be performed in daylight or darkness  
+- Can be performed in daylight or darkness
+
+</div>
+<div>
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ressuage_principe_2.svg/330px-Ressuage_principe_2.svg.png)
+
+</div>
+</div>
+
+<div class="quelle">Image: Wikimedia Commons, Ressuage_principe_2.svg</div>
 
 ---
 
@@ -235,15 +246,19 @@ $\omega = 2\pi f = \sqrt{\frac{c}{m}}$
 
 ---
 
+<!-- _class: video -->
+
 ## Symmetric Modes (Longitudinal Waves)
 
-<video controls="controls" width="600" src="../../assets/Videos/sym.avi"></video>
+<video controls src="../../assets/Videos/sym.avi"></video>
 
 ---
 
+<!-- _class: video -->
+
 ## Asymmetric Modes (Transverse Waves)
 
-<video controls="controls" width="600" src="../../assets/Videos/asym.avi"></video>
+<video controls src="../../assets/Videos/asym.avi"></video>
 
 ---
 
@@ -282,7 +297,7 @@ For a single frequency, group and phase velocities are identical.
 
 ![bg right 70%](../../assets/Figures/piezo.png)
 
-![bg vertical 100%](../../assets/Figures/polarization_2.png)
+![bg vertical 100%](../../assets/Figures/Polarization_2.png)
 
 ---
 
@@ -325,6 +340,9 @@ $SNR = \frac{P_{\text{Signal}}}{P_{\text{Noise}}}$
 
 ## Coupling of the Probe to the Surface
 
+<div class="columns">
+<div>
+
 **Water**  
 - Low cost  
 - Easily automated  
@@ -333,6 +351,9 @@ $SNR = \frac{P_{\text{Signal}}}{P_{\text{Noise}}}$
 - Already present in the component  
 - Not optimized for testing  
 
+</div>
+<div>
+
 **Glycerin, gel**  
 - High viscosity and acoustic impedance advantageous  
 - Suitable for rough surfaces and highly damping materials (e.g., weld seam inspection)  
@@ -340,6 +361,9 @@ $SNR = \frac{P_{\text{Signal}}}{P_{\text{Noise}}}$
 **Air**  
 - No coupling medium required  
 - High noise level  
+
+</div>
+</div>
 
 ---
 

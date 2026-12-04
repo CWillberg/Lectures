@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Legierungsbildung'
 footer: ''
 
 title: Legierungsbildung
@@ -387,8 +387,13 @@ $$D = D_0 \exp\left(-\frac{Q_A}{RT}\right)$$
 
 ---
 
-<br/>
-<iframe width="1150" height="500" src="https://youtu.be/-J2ZOngBfcg?si=Ek3YpDJx4PgGPlFV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<!-- _class: video -->
+
+## Video
+
+<iframe src="https://www.youtube.com/embed/-J2ZOngBfcg" allowfullscreen></iframe>
+
+<div class="quelle">Quelle: YouTube</div>
 
 ---
 

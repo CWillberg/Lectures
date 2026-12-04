@@ -75,22 +75,22 @@ jobs:
           - Peridynamics/pd_02
           - Peridynamics/pd_03
           - fracture_and_fatigue_01
-          - wst2_mb_w0_Kurs
-          - wst2_mb_w1_bindungen
-          - wst2_mb_w4_EKD_II
-          - wst2_mb_w1_bindungen_seminar
-          - wst2_mb_w2_festigkeit_plastizitaet
-          - wst2_mb_w2_festigkeit_plastizitaet_seminar
-          - wst2_mb_w3_Spannungen_Dehnungen
-          - wst2_mb_w3_Spannungen_Dehnungen_Seminar
-          - wst2_mb_w3_thermisch_elektrisch
-          - wst2_mb_w3_thermisch_elektrisch_seminar
-          - wst2_mb_w5_DOE
-          - wst2_mb_w5_DOE_Seminar
-          - wst2_mb_w6_Seminar_Normen
-          - wst2_mb_w7_Ermuedung_und_Rissbildung
-          - wst2_mb_w9_Faserverbundwerkstoffe
-          - wst2_mb_ZfP
+          - Werkstofftechnik_2/wst2_mb_w0_Kurs
+          - Werkstofftechnik_2/wst2_mb_w1_bindungen
+          - Werkstofftechnik_2/wst2_mb_w4_EKD_II
+          - Werkstofftechnik_2/wst2_mb_w1_bindungen_seminar
+          - Werkstofftechnik_2/wst2_mb_w2_festigkeit_plastizitaet
+          - Werkstofftechnik_2/wst2_mb_w2_festigkeit_plastizitaet_seminar
+          - Werkstofftechnik_2/wst2_mb_w3_Spannungen_Dehnungen
+          - Werkstofftechnik_2/wst2_mb_w3_Spannungen_Dehnungen_Seminar
+          - Werkstofftechnik_2/wst2_mb_w3_thermisch_elektrisch
+          - Werkstofftechnik_2/wst2_mb_w3_thermisch_elektrisch_seminar
+          - Werkstofftechnik_2/wst2_mb_w5_DOE
+          - Werkstofftechnik_2/wst2_mb_w5_DOE_Seminar
+          - Werkstofftechnik_2/wst2_mb_w6_Seminar_Normen
+          - Werkstofftechnik_2/wst2_mb_w7_Ermuedung_und_Rissbildung
+          - Werkstofftechnik_2/wst2_mb_w9_Faserverbundwerkstoffe
+          - Werkstofftechnik_2/wst2_mb_ZfP
           - Werkstofftechnik_1/wst_mb_01
           - Werkstofftechnik_1/wst_mb_02
           - Werkstofftechnik_1/wst_mb_03
@@ -103,6 +103,7 @@ jobs:
           - Werkstofftechnik_1/wst_mb_10
           - Werkstofftechnik_1/wst_mb_11
           - Werkstofftechnik_1/wst_mb_12
+          - Werkstofftechnik_1/wst_mb_13
           - MTI/mti_ft_01
           - MTI/mti_ft_02
           - MTI/mti_ft_03

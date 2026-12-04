@@ -1320,7 +1320,7 @@ Geführte Ultraschallwellen sind dispersiv: sie haben eine Gruppen- und eine Pha
 
 ![bg right 70%](../../assets/Figures/piezo.png)
 
-![bg vertical 100%](../../assets/Figures/polarization_2.png)
+![bg vertical 100%](../../assets/Figures/Polarization_2.png)
 
 ---
 

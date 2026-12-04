@@ -214,12 +214,21 @@ Examples:
 - Thermal expansion is direction-dependent
 - Optical properties (birefringence)
 
-**Practical Significance:**
+![bg right fit](https://www.edelmetallschmiede.ch/wp-content/uploads/2018/05/Gefuege1.jpg)
+
+<div class="quelle">Image: edelmetallschmiede.ch</div>
+
+---
+
+## Anisotropy – Practical Significance
+
 - Textured materials (rolling direction)
 - Single-crystal turbine blades
 - Anisotropic magnetic materials
 
 ![bg right fit](https://www.edelmetallschmiede.ch/wp-content/uploads/2018/05/Gefuege1.jpg)
+
+<div class="quelle">Image: edelmetallschmiede.ch</div>
 
 ---
 

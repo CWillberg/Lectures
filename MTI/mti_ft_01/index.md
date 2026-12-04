@@ -506,21 +506,26 @@ $\varepsilon_v = \frac{\Delta V}{V_0} = \varepsilon_1 + \varepsilon_2 + \varepsi
 - irreversibel
 - zeitabhängig, dehnratenabhängig
 
-Federmodel $\sigma = E\epsilon$ 
- - Elastischer Anteil
- - Dargestellt durch Federlemente
-<div style="position: absolute; bottom: -10px; left: 500px; color: blue; font-size: 20px;"> 
-    <img src="../../assets/Figures/spring.svg" alt="Presentation link" style="height:550px;width:auto;vertical-align: top;background-color:transparent;">
+<div class="columns">
+<div>
+
+**Federmodell** $\sigma = E\epsilon$
+- Elastischer Anteil
+- Dargestellt durch Federelemente
+
+![h:220](./assets/feder.png)
+
 </div>
+<div>
 
-<div style="position: absolute; bottom: -150px; left: 500px; color: blue; font-size: 20px;"> 
-    <img src="../../assets/Figures/damper.svg" alt="Presentation link" style="height:550px;width:auto;vertical-align: top;background-color:transparent;">
-</div>
-
-
-Dämpfer  $\sigma = \eta\dot{\epsilon}=\eta\frac{\partial \epsilon}{\partial t}$ 
+**Dämpfer** $\sigma = \eta\dot{\epsilon}=\eta\frac{\partial \epsilon}{\partial t}$
 - Viskoser Anteil
 - Dargestellt durch Dämpferelemente
+
+![h:220](./assets/daempfer.png)
+
+</div>
+</div>
 
 
 ---

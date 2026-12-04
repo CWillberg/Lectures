@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Materials'
 footer: ''
 
 title: Materials-and-Production-Engineering - Materials
@@ -194,15 +194,19 @@ Sources: <a href="https://www.dwd.de/DE/klimaumwelt/klimawandel/klimawandel_node
 | Iron ore | Steel | Tailings dam failures (Brumadinho, Brazil 2019: around 270 deaths) |
 | Rare earths | Magnets (wind power, e-motors) | Radioactive and chemical residues |
 
-**Regulation - still being built up**
+---
+
+## Raw materials – regulation still being built up
+
+<div class="hinweis">
+
 - Supply Chain Due Diligence Act (LkSG) in Germany, EU Corporate Sustainability Due Diligence Directive (CSDDD)
 - Due diligence obligations for raw materials under the EU Battery Regulation
 - Scope and timelines are currently being weakened or delayed in places
 
-<div style="position: absolute; bottom: 10px; left: 10px; font-size: 14px;">
-Sources: <a href="https://www.amnesty.org/en/documents/afr62/3183/2016/en/">Amnesty International (2016): This is what we die for</a> |
-<a href="https://www.bafa.de/DE/Lieferketten/lieferketten_node.html">BAFA - LkSG</a>
 </div>
+
+<div class="quelle">Sources: <a href="https://www.amnesty.org/en/documents/afr62/3183/2016/en/">Amnesty International (2016): This is what we die for</a> (table on previous slide) | <a href="https://www.bafa.de/DE/Lieferketten/lieferketten_node.html">BAFA – LkSG</a></div>
 
 
 
@@ -238,13 +242,23 @@ Sources: <a href="https://climate.ec.europa.eu/">EU Climate Action</a> |
 | Plastics (PE, PP) | approx. 2-3 kg | Mechanical recycling significantly less |
 | Carbon fibres | approx. 20-40 kg | Recycled fibres significantly less |
 
+<div class="quelle">Sources: <a href="https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-11/">IPCC AR6 WGIII Ch. 11</a> |
+<a href="https://www.worldsteel.org/">worldsteel</a> |
+<a href="https://european-aluminium.eu/">European Aluminium</a></div>
+
+---
+
+## Recycling as a lever
+
+<div class="merke">
+
 **Recycling is not optional extra credit - it is one of the most effective levers an engineer has to cut a component's carbon footprint**, often more effective than optimizing the manufacturing process itself.
 
-<div style="position: absolute; bottom: 10px; left: 10px; font-size: 14px;">
-Sources: <a href="https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-11/">IPCC AR6 WGIII Ch. 11</a> |
-<a href="https://www.worldsteel.org/">worldsteel</a> |
-<a href="https://european-aluminium.eu/">European Aluminium</a>
 </div>
+
+<div class="quelle">Sources: <a href="https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-11/">IPCC AR6 WGIII Ch. 11</a> |
+<a href="https://www.worldsteel.org/">worldsteel</a> |
+<a href="https://european-aluminium.eu/">European Aluminium</a></div>
 
 ---
 
@@ -661,21 +675,37 @@ $\varepsilon_v = \frac{\Delta V}{V_0} = \varepsilon_1 + \varepsilon_2 + \varepsi
 
 ---
 
+## Elastic constants (E, G in GPa)
 
-| Material                          | E [GPa]   | G [GPa] | ν [-]     |
-|:----------------------------------|:----------|:--------|:----------|
-| Unalloyed steel                   | 200       | 77      | 0.30      |
-| Titanium                          | 110       | 40      | 0.36      |
-| Copper                            | 120       | 45      | 0.35      |
-| Aluminium                         | 70        | 26      | 0.34      |
-| Magnesium                         | 45        | 17      | 0.27      |
-| Tungsten                          | 360       | 130     | 0.35      |
-| Cast iron with lamellar graphite  | 120       | 60      | 0.25      |
-| Thermoplastics/thermosets         | 2-5       | 1-2     | ca. 0.35  |
-| Elastomers                        | 0.1       | 0.03    | 0.45-0.49 |
-| Plywood                           | 4-16      | -       | -         |
+<div class="columns">
+<div>
 
-Note: values apply at **room temperature**. For plastics, E can drop significantly between 20 °C and 60 °C.
+| Material        | E       | G       | ν     |
+|:----------------|:--------|:--------|:------|
+| Unalloyed steel | 200     | 77      | 0.30  |
+| Titanium        | 110     | 40      | 0.36  |
+| Copper          | 120     | 45      | 0.35  |
+| Aluminium       | 70      | 26      | 0.34  |
+| Magnesium       | 45      | 17      | 0.27  |
+
+<div class="merke">
+
+**Note:** values apply at **room temperature**. For plastics, E can drop significantly between 20 °C and 60 °C.
+
+</div>
+</div>
+<div>
+
+| Material                         | E       | G       | ν         |
+|:---------------------------------|:--------|:--------|:----------|
+| Tungsten                         | 360     | 130     | 0.35      |
+| Cast iron with lamellar graphite | 120     | 60      | 0.25      |
+| Thermoplastics/ thermosets       | 2-5     | 1-2     | ca. 0.35  |
+| Elastomers                       | 0.1     | 0.03    | 0.45-0.49 |
+| Plywood                          | 4-16    | -       | -         |
+
+</div>
+</div>
 
 ---
 
@@ -705,21 +735,26 @@ Note: values apply at **room temperature**. For plastics, E can drop significant
 - irreversible
 - time-dependent, strain-rate-dependent
 
-Spring model $\sigma = E\epsilon$ 
- - elastic component
- - represented by spring elements
-<div style="position: absolute; bottom: -10px; left: 500px; color: blue; font-size: 20px;"> 
-    <img src="../../assets/Figures/spring.svg" alt="Presentation link" style="height:550px;width:auto;vertical-align: top;background-color:transparent;">
+<div class="columns">
+<div>
+
+**Spring model** $\sigma = E\epsilon$
+- elastic component
+- represented by spring elements
+
+![h:220](./assets/feder.png)
+
 </div>
+<div>
 
-<div style="position: absolute; bottom: -150px; left: 500px; color: blue; font-size: 20px;"> 
-    <img src="../../assets/Figures/damper.svg" alt="Presentation link" style="height:550px;width:auto;vertical-align: top;background-color:transparent;">
-</div>
-
-
-Damper  $\sigma = \eta\dot{\epsilon}=\eta\frac{\partial \epsilon}{\partial t}$ 
+**Damper** $\sigma = \eta\dot{\epsilon}=\eta\frac{\partial \epsilon}{\partial t}$
 - viscous component
 - represented by damper elements
+
+![h:220](./assets/daempfer.png)
+
+</div>
+</div>
 
 
 ---

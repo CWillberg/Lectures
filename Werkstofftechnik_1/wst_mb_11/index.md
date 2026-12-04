@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: ''
+header: 'Zerstörungsfreie Prüfung'
 footer: ''
 
 title: Vorlesung Zerstörungsfreie Prüfung
@@ -148,8 +148,7 @@ $\lambda = \frac{c}{f} = \frac{6000 m/s}{10^6 1/s} = 6 mm$
 
 - auch als Computertomographie nutzbar
 ![bg right fit](https://www.researchgate.net/profile/Christian-Willberg/publication/258207141/figure/fig1/AS:297342013067264@1447903268377/Plate-and-actuator_W640.jpg)
-![bg vertical fit](https://www.researchgate.net/profile/Christian-Willberg/publication/258207141/figure/fig3/AS:297342013067266@1447903268956/The-continues-debonding-region-A-shown-by-C-T-images-in-several-fram
-es-see-Fig-2_W640.jpg)
+![bg vertical fit](https://www.researchgate.net/profile/Christian-Willberg/publication/258207141/figure/fig3/AS:297342013067266@1447903268956/The-continues-debonding-region-A-shown-by-C-T-images-in-several-frames-see-Fig-2_W640.jpg)
 
 
 ---
@@ -224,15 +223,19 @@ Schubwellen
 
 ---
 
+<!-- _class: video -->
+
 ## Symmetrische Moden (Longitudinalwellen)
 
-<video controls="constrols" width="600" scr=".../assets/Videos/asym.avi">
+<video controls src="../../assets/Videos/sym.avi"></video>
 
 ---
 
+<!-- _class: video -->
+
 ## Anti-Symmetrische Moden (Transversalwellen)
 
-<video controls="constrols" width="600" scr=".../assets/Videos/asym.avi">
+<video controls src="../../assets/Videos/asym.avi"></video>
 
 ---
 
@@ -270,7 +273,7 @@ sie haben eine Gruppen und Phasengeschwindigkeit
 
 ![bg right 70%](../../assets/Figures/piezo.png)
 
-![bg vertical 100%](../../assets/Figures/polarization_2.png)
+![bg vertical 100%](../../assets/Figures/Polarization_2.png)
 
 ---
 

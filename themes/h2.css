@@ -200,3 +200,55 @@ img[alt~="center"] {
 .katex-display {
   font-size: 1em;
 }
+
+/* ── Vorlesungsrahmen: zentrale Bausteine (siehe .claude/skills/vorlesung) ── */
+
+/* 2 Spalten:  <div class="columns"><div>…</div><div>…</div></div>
+   Varianten: .columns.wide-left (60/40), .columns.wide-right (40/60) */
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+.columns.wide-left  { grid-template-columns: 3fr 2fr; }
+.columns.wide-right { grid-template-columns: 2fr 3fr; }
+.columns > div { min-width: 0; }
+.columns img { max-width: 100%; max-height: 480px; object-fit: contain; }
+
+/* Farbliche Untermalung */
+.merke, .hinweis, .aufgabe, .loesung, .eq {
+  padding: 8px 14px;
+  margin: 8px 0;
+  border-radius: 4px;
+}
+.merke   { border-left: 4px solid #d4a017; background: #fdf6e3; }
+.hinweis { border-left: 4px solid #2e86c1; background: #eaf2f8; }
+.aufgabe { border: 2px solid #e67e22;      background: #fdf2e9; border-radius: 8px; }
+.loesung { border-left: 4px solid #27ae60; background: #eafaf1; }
+.eq      { border: 2px solid #c39bd3;      background: #f5eef8; text-align: center; }
+.kasten  { border-left: 4px solid var(--main-color); background: var(--light-accent-color);
+           padding: 8px 14px; margin: 8px 0; border-radius: 4px; }
+
+/* Quellen klein unten:  <div class="quelle">Quelle: …</div> (letzte Zeile der Folie) */
+.quelle {
+  position: absolute;
+  left: 75px;
+  right: 140px;
+  bottom: 22px;
+  font-size: 13px;
+  line-height: 1.25;
+  color: #777;
+}
+.quelle a { color: #777; }
+
+/* Video als Einzelfolie:  <!-- _class: video --> + <iframe …> */
+section.video { display: flex; flex-direction: column; justify-content: center; }
+section.video iframe, section.video video {
+  display: block;
+  margin: 0 auto;
+  width: 864px;
+  height: 486px;
+  margin-top: 40px;
+  border: 0;
+}

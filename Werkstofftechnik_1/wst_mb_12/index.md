@@ -154,17 +154,28 @@ Nicht-Eisenmetalle spielen trotz geringerer Produktionsmengen eine entscheidende
 
 ## Aluminium - Herstellung
 
+<div class="columns">
+<div>
+
 **Schmelzflusselektrolyse**
 - Ausgangsmaterial: Bauxit (Al₂O₃)
 - Schmelzpunkt Bauxit: 2060 °C (zu hoch für direktes Schmelzen)
 - Lösung: Elektrolyse in geschmolzenem Kryolith
 - Kryolith: Mineral aus Natrium, Aluminium und Fluor
 
+</div>
+<div>
+
+![w:460](https://www.maschinenbau-wissen.de/bilder/skripte/werkstofftechnik/aluminium-herstellung-05.PNG)
+
 **Energiebilanz:**
 - Primärproduktion: sehr energieintensiv
-- Recycling: nur 5% der Primärenergie
+- Recycling: nur 5 % der Primärenergie
 
-![bg right fit](https://www.maschinenbau-wissen.de/bilder/skripte/werkstofftechnik/aluminium-herstellung-05.PNG)
+</div>
+</div>
+
+<div class="quelle">Bild: maschinenbau-wissen.de</div>
 
 ---
 
@@ -204,7 +215,12 @@ Nicht-Eisenmetalle spielen trotz geringerer Produktionsmengen eine entscheidende
 
 **Prozess aus Kupferstein:**
 
-$6\text{CuFeS}_2 + 10\text{O}_2 \rightarrow 3\text{Cu}_2\text{S} + 2\text{FeS} + 2\text{Fe}_2\text{O}_3 + 7\text{SO}_2$
+$$
+\begin{aligned}
+6\,\text{CuFeS}_2 + 10\,\text{O}_2 \rightarrow\ & 3\,\text{Cu}_2\text{S} + 2\,\text{FeS}\\
+& + 2\,\text{Fe}_2\text{O}_3 + 7\,\text{SO}_2
+\end{aligned}
+$$
 
 **Endreaktion:**
 
@@ -232,6 +248,9 @@ $\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \rightarrow 6\text{Cu} + \text{SO}_2
 
 ## Weitere Nicht-Eisenmetalle II
 
+<div class="columns" style="grid-template-columns: 1fr 1fr 0.6fr;">
+<div>
+
 **Nickel**
 - Korrosionsbeständigkeit
 - Hohe Warmfestigkeit
@@ -241,14 +260,25 @@ $\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \rightarrow 6\text{Cu} + \text{SO}_2
 - Korrosionsschutz (Verzinkung)
 - Witterungsbeständige Bleche
 
+</div>
+<div>
+
 **Blei**
 - Leicht gießbar
 - Chemisch beständig
 - Batterien, Lager, Lote
 
-![bg right 30%](https://images-of-elements.com/nickel.jpg)
-![bg right 30% vertical](https://images-of-elements.com/zinc.jpg)
-![bg right 30%](https://images-of-elements.com/lead.jpg)
+</div>
+<div>
+
+![h:140](https://images-of-elements.com/nickel.jpg)
+![h:140](https://images-of-elements.com/zinc.jpg)
+![h:140](https://images-of-elements.com/lead.jpg)
+
+</div>
+</div>
+
+<div class="quelle">Bilder: images-of-elements.com</div>
 
 ---
 
@@ -384,7 +414,7 @@ Polyethylen (PE), Polypropylen (PP), Polystyrol (PS), Polycarbonat (PC)
 - Stabile Zwischenprodukte (Oligomere)
 - Finale Vernetzung zu Makromolekülen
 
-![bg right 60%](https://upload.wikimedia.org/wikipedia/commons/0/02/Polymerstruktur-engmaschig_vernetzt.svg)
+![bg right:40% 80%](https://upload.wikimedia.org/wikipedia/commons/0/02/Polymerstruktur-engmaschig_vernetzt.svg)
 
 ---
 
@@ -549,10 +579,9 @@ Epoxidharze, vernetzbare Polyurethane, ungesättigte Polyesterharze
 - Unempfindlich gegen klimatische Einflüsse
 - Resistent gegen Salznebel, Industriegase, UV-Strahlung
 
-**Anwendungen:**
-Stecker, Klemmleisten, Schalter, Isolatoren
+**Anwendungen:** Stecker, Klemmleisten, Schalter, Isolatoren
 
-![bg right fit](../../assets/Figures/isolator.jpg)
+![bg right:40%](../../assets/Figures/isolator.jpg)
 
 ---
 
@@ -1151,6 +1180,9 @@ Thermische Ausdehnung sollte mit Bauteil kompatibel sein
 
 ## Delaminationen
 
+<div class="columns" style="grid-template-columns: 1.3fr 1fr 0.9fr;">
+<div>
+
 **Ursachen:**
 - Hohe interlaminare Spannungen
 - Querkontraktionseffekte
@@ -1158,13 +1190,22 @@ Thermische Ausdehnung sollte mit Bauteil kompatibel sein
 - Kanten, Mikrorisse, Poren
 - Trennfolien, Verschmutzungen
 
+</div>
+<div>
+
 **Auswirkungen:**
 - Trennung zwischen Lagen
 - Feuchtigkeitseintritt
 - Lebensdauerreduktion
 - Stabilitätsverlust
 
-![bg right fit](../../assets/Figures/delamination.png)
+</div>
+<div>
+
+![h:300](../../assets/Figures/delamination.png)
+
+</div>
+</div>
 
 ---
 
@@ -1200,11 +1241,17 @@ Thermische Ausdehnung sollte mit Bauteil kompatibel sein
 
 ## Porosität
 
+<div class="columns">
+<div>
+
 **Ursachen:**
 - Schlechte Material-/Prozesskontrolle
 - Überaltertes Material
 - Feuchtigkeit im Prepreg
 - Autoklav-Fehlfunktion
+
+</div>
+<div>
 
 **Auswirkungen:**
 - Verschlechterte Lageneigenschaften
@@ -1212,7 +1259,10 @@ Thermische Ausdehnung sollte mit Bauteil kompatibel sein
 - Porenkonzentration kritischer als Größe
 - Beeinträchtigte Dichtheit
 
-![bg right fit](../../assets/Figures/Poren.png)
+</div>
+</div>
+
+![center h:190](../../assets/Figures/Poren.png)
 
 ---
 

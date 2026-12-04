@@ -215,12 +215,21 @@ Beispiele:
 - Thermische Ausdehnung richtungsabhängig
 - Optische Eigenschaften (Doppelbrechung)
 
-**Praktische Bedeutung:**
+![bg right fit](https://www.edelmetallschmiede.ch/wp-content/uploads/2018/05/Gefuege1.jpg)
+
+<div class="quelle">Bild: edelmetallschmiede.ch</div>
+
+---
+
+## Anisotropie – praktische Bedeutung
+
 - Texturierte Materialien (Walzrichtung)
 - Einkristall-Turbinenschaufeln
 - Anisotrope Magnetwerkstoffe
 
 ![bg right fit](https://www.edelmetallschmiede.ch/wp-content/uploads/2018/05/Gefuege1.jpg)
+
+<div class="quelle">Bild: edelmetallschmiede.ch</div>
 
 ---
 
@@ -841,7 +850,7 @@ Die plastische Verformung eines Kristalls vollzieht sich  im Wesentlichen durch 
 
 ## Streckgrenzenphänomen
 
-![bg right 90%](https://upload.wikimedia.org/wikipedia/commons/6/6e/Spgs-Dehnungs-Kurve_Streckgrenze.svg)
+![bg right:40% 95%](https://upload.wikimedia.org/wikipedia/commons/6/6e/Spgs-Dehnungs-Kurve_Streckgrenze.svg)
 
 **Obere und untere Streckgrenze:**
 - $R_{eH}$ - obere Streckgrenze (Maximum)

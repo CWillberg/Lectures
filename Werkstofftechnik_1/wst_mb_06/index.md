@@ -388,9 +388,13 @@ Ausscheidung aus dem Ferrit (Linie PQ)
 - hohe chemische Stabilität
 - orthorhombisches Kristallgitter
 
+![bg right:40% 80%](../../assets/Figures/Zementit.png)
+
+<div class="merke">
+
 **Bedeutung**: Zementit bestimmt maßgeblich die Härte von Stählen!
 
-![bg right 80%](../../assets/Figures/Zementit.png)
+</div>
 
 ---
 
@@ -778,6 +782,9 @@ $$Schmelze_{4.3\%C} \rightarrow \gamma_{2.06\%C} + Fe_3C_{6.67\%C}$$
 
 **Kurznamen-System**:
 
+<div class="columns">
+<div>
+
 **Beispiel 1**: S235JR
 - S = Baustahl (structural)
 - 235 = Mindest-Streckgrenze in MPa
@@ -787,11 +794,17 @@ $$Schmelze_{4.3\%C} \rightarrow \gamma_{2.06\%C} + Fe_3C_{6.67\%C}$$
 - C = unlegierter Stahl
 - 45 = mittlerer C-Gehalt × 100 (0.45%)
 
+</div>
+<div>
+
 **Beispiel 3**: X5CrNi18-10
 - X = hochlegiert
 - 5 = C-Gehalt × 100 (0.05%)
 - CrNi = Hauptlegierungselemente
 - 18-10 = Gehalte in % (18% Cr, 10% Ni)
+
+</div>
+</div>
 
 ---
 
