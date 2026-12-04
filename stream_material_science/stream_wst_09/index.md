@@ -368,39 +368,44 @@ Influencing factors
 
 ## Rockwell
 
-- the penetration depth $t$ is measured with various standardized test bodies
-- test procedure is specified
+<style scoped>section{font-size:23px;}</style>
 
-$\text{Rockwell hardness}=a-\frac{t}{d}$
-- scales A, C, D; $a=100$, $d=0.002mm$
-- scales B, E-H, K; $a=130$, $d=0.002mm$
-- scales N, T; $a=100$, $d=0.001mm$
+- measured: permanent indentation depth $t$; $\;\text{HR}=N-\frac{t}{s}$
+- the indenter depends on the **scale**:
 
-![bg right fit](../../assets/Figures/haerte/haerte_rockwell_en.png)
+| Scale | Indenter | $N$ | $s$ in mm |
+|---|---|---|---|
+| A, C, D | **diamond cone** 120° | 100 | 0.002 |
+| B, E–H, K | **carbide ball** 1.588 / 3.175 mm | 130 | 0.002 |
+| N | **diamond cone** 120° | 100 | 0.001 |
+| T | **carbide ball** 1.588 mm | 100 | 0.001 |
+
+**HRB** (ball): soft materials · **HRC** (diamond): hardened steel · sketch: cone
+
+![bg right:40% fit](../../assets/Figures/haerte/haerte_rockwell_en.png)
 
 ---
 
 ## Brinell
 
 - a hard metal ball is pressed onto the surface with a specified force
-
-- an average diameter is determined
+- the mean indentation diameter is determined
 
 ![bg right fit](../../assets/Figures/haerte/haerte_brinell_en.png)
 
 $\text{Brinell hardness}=\frac{0.204F}{\pi D \left(D-\sqrt{D^2-d^2}\right)}$
-with $d=\frac{d_1+d_2}{2}$
+with $d=\frac{d_1+d_2}{2}$, $F$ in N, $D$, $d$ in mm
 
 ---
 
 ## Vickers
-- similar to Brinell, but instead of a ball an equilateral diamond pyramid is used
+- similar to Brinell, but instead of a ball a square-based diamond pyramid (face angle 136°) is used
 - smaller area required compared to Brinell
 ![bg right fit](../../assets/Figures/haerte/haerte_vickers_en.png)
 
 $\text{Vickers hardness}=\frac{0.204F\cos 22°}{d^2}$
 
-with $d=\frac{d_1+d_2}{2}$
+with $d=\frac{d_1+d_2}{2}$, $F$ in N, $d$ in mm
 
 ---
 

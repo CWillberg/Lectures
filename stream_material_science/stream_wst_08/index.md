@@ -167,35 +167,135 @@ After this lecture, you will be able to:
 
 ---
 
-![bg fit](https://upload.wikimedia.org/wikipedia/commons/1/1c/Woehlerlinie.png)
-![bg fit 80%](https://upload.wikimedia.org/wikipedia/commons/6/64/Spgs-Dehnungs-Kurve_Dehngrenze.svg)
+## The Wöhler Test
+
+<div class="columns">
+<div>
+
+**August Wöhler** (1819–1914) investigated railway axle failures from 1858 on
+
+**Procedure**
+1. many identical, polished specimens
+2. load each with a **constant** amplitude $\sigma_a$
+3. count cycles $N$ to fracture; no fracture up to $N_G = 10^7$: **run-out**
+4. plot on log-log axes
+
+</div>
+<div>
+
+![w:520](https://upload.wikimedia.org/wikipedia/commons/1/1c/Woehlerlinie.png)
+
+</div>
+</div>
+
+<div class="quelle">Source: Wikimedia Commons, "Woehlerlinie.png"</div>
 
 ---
 
-## The Wöhler Diagram - Basics
+## Regions of the S-N Curve
 
-**What does the Wöhler diagram show?**
-- X-axis: Number of load cycles N (logarithmic)
-- Y-axis: Stress amplitude σ (often logarithmic)
+<div class="columns">
+<div>
 
-**Three important regions:**
-- **Low cycle fatigue (LCF):** N < 10⁴
-- **Finite life (FL):** 10⁴ < N < 10⁶
-- **Fatigue limit (FL):** N > 10⁶
+| Region | Cycles |
+|---|---|
+| Low cycle fatigue (LCF) | $N < 10^4$ |
+| Finite life (HCF) | $10^4 … N_D$ |
+| Fatigue limit (FL) | $N > N_D$ |
+
+- $N_D$: knee point, steel $10^6 … 10^7$
+- $\sigma_D$: fatigue limit
+- rule of thumb, steel, smooth specimen: $\sigma_W \approx 0.4 … 0.5 \cdot R_m$
+- for $N \to 1$ the curve approaches the tensile strength $R_m$
+
+</div>
+<div>
+
+![](../../assets/Figures/woehler/woehler_bereiche_en.png)
+
+</div>
+</div>
 
 ---
 
-## Wöhler Diagram - Interpretation
+## Scatter of Test Results
 
-**What does the curve mean?**
-- Higher stress → shorter lifetime
-- Below the fatigue limit: theoretically infinite lifetime
-- **Caution:** Only valid for the tested material under defined conditions!
+<div class="columns">
+<div>
 
-**Practical application:**
-- Component dimensioning
-- Lifetime prediction
-- Material selection
+- identical specimens, identical load → cycles to failure scatter by a **factor of 3 … 10**
+- causes: defects, inclusions, surface, microstructure
+- statistical evaluation: lines of equal **probability of survival** $P_S$
+- handbook values mostly for $P_S = 50\,\%$, design often with $P_S = 90 … 99\,\%$
+
+<div class="merke">
+
+An S-N curve without $P_S$ is a mean value – not a safe limit.
+
+</div>
+
+</div>
+<div>
+
+![](../../assets/Figures/woehler/woehler_streuung_en.png)
+
+</div>
+</div>
+
+---
+
+## Fatigue Limit: Not Every Material Has One
+
+<div class="columns">
+<div>
+
+- **steel, titanium** (bcc/hcp): distinct knee, no fracture below it
+- **Al, Cu, Ni alloys** (fcc): no knee, the curve keeps falling
+  → **endurance strength** defined at e.g. $N = 10^8$
+- **corrosion** removes the fatigue limit of steel as well (corrosion fatigue)
+- very high cycle numbers ($N > 10^8$, VHCF): steel can still fail (cracks from internal inclusions)
+
+</div>
+<div>
+
+![](../../assets/Figures/woehler/woehler_werkstoffe_en.png)
+
+</div>
+</div>
+
+---
+
+## Finite Life Calculation (Basquin)
+
+In the finite life region the S-N curve is a **straight line** on log-log axes:
+
+<div class="eq">
+
+$$N = N_D \cdot \left(\frac{\sigma_a}{\sigma_D}\right)^{-k} \qquad \text{for } \sigma_a > \sigma_D$$
+
+</div>
+
+- $k$: **slope exponent** – the larger $k$, the flatter the curve
+- typical: welded joints $k = 3$, notched components $k \approx 5$, smooth specimens $k \approx 8 … 15$
+
+<div class="merke">
+
+Small stress increase, large effect: for $k = 6$ only **12 % more** stress halves the lifetime ($1.12^6 \approx 2$).
+
+</div>
+
+---
+
+## S-N Diagram – Application and Limits
+
+**Application**
+- design: infinite life ($\sigma_a < \sigma_D$) or finite life (required lifetime $N$)
+- lifetime prediction, material selection, inspection intervals
+
+**Limits**
+- only valid for the tested material, specimen shape and stress ratio $R$ of the test
+- a component is weaker than the smooth specimen: notches, surface, size, environment (→ reduction factors)
+- real loads have varying amplitudes → load spectrum and damage accumulation (Palmgren-Miner)
 
 ---
 
@@ -405,24 +505,36 @@ Both recommended according to DIN 50100
 
 ## Calculation Example: Lifetime Estimation
 
-**Given:**
-- Steel component with fatigue limit $\sigma_D = 300$ MPa at N = 10⁷
-- Wöhler curve: $\sigma_a \cdot N^k = C$ with k = 0.1
-- Operating stress: $\sigma_a = 400$ MPa
+<div class="aufgabe">
 
-**Find:** Expected lifetime N
+**Given:**
+- steel component, fatigue limit $\sigma_D = 300$ MPa at $N_D = 10^7$
+- slope exponent of the S-N curve $k = 10$
+- operating stress $\sigma_a = 400$ MPa
+
+**Find:**
+a) expected lifetime $N$
+b) lifetime if the amplitude is reduced to 350 MPa
+
+</div>
 
 ---
 
 ## Solution
 
-**From fatigue limit point:**
-$$C = \sigma_D \cdot N^k = 300 \cdot (10^7)^{0.1} = 300 \cdot 10^{0.7} = 1505$$
+<div class="loesung">
 
-**For operating stress:**
-$$N = \left(\frac{C}{\sigma_a}\right)^{1/k} = \left(\frac{1505}{400}\right)^{10} = 3.76^{10} \approx 4.1 \cdot 10^5 \text{ cycles}$$
+**a)**
 
-**Interpretation:** The component is expected to fail after approximately 410,000 cycles
+$$N = N_D \cdot \left(\frac{\sigma_a}{\sigma_D}\right)^{-k} = 10^7 \cdot \left(\frac{400}{300}\right)^{-10} = \frac{10^7}{17.76} \approx 5.6 \cdot 10^5$$
+
+**b)**
+
+$$N = 10^7 \cdot \left(\frac{350}{300}\right)^{-10} = \frac{10^7}{4.67} \approx 2.1 \cdot 10^6$$
+
+</div>
+
+**Interpretation:** 12.5 % less stress → almost **four times** the lifetime ($5.6 \cdot 10^5 \to 2.1 \cdot 10^6$)
 
 ---
 

@@ -363,47 +363,52 @@ Einflussgrößen
 
 - Probe oder Bauteil wird nicht vollständig zerstört
 - Bedingt zerstörungsfreie Werkstoffprüfung
-- am verbreitesten Rockwell (HR), Brinell, Vickers und Shore
-- Härteeigschaften der Bauteiloberfläche beeinflussen die Ermüdung und den Verschleiß
+- am verbreitetsten: Rockwell (HR), Brinell, Vickers und Shore
+- Härteeigenschaften der Bauteiloberfläche beeinflussen die Ermüdung und den Verschleiß
 
 ---
 
 ## Rockwell
 
-- die Eindringtiefe $t$ mit verschiedenen normierten Prüfkörpern vermessen
-- Ablauf der Messung ist vorgeben
+<style scoped>section{font-size:23px;}</style>
 
-$\text{Rockwellh\"arte}=a-\frac{t}{d}$
-- Skalen A, C, D; $a=100$, $d=0.002mm$
-- Skalen B, E-H, K; $a=130$, $d=0.002mm$
-- Skalen N, T; $a=100$, $d=0.001mm$
+- gemessen: bleibende Eindringtiefe $t$; $\;\text{HR}=N-\frac{t}{s}$
+- Eindringkörper je nach **Skala**:
 
-![bg right fit](../../assets/Figures/haerte/haerte_rockwell_de.png)
+| Skala | Eindringkörper | $N$ | $s$ in mm |
+|---|---|---|---|
+| A, C, D | **Diamantkegel** 120° | 100 | 0,002 |
+| B, E–H, K | **Hartmetallkugel** 1,588 / 3,175 mm | 130 | 0,002 |
+| N | **Diamantkegel** 120° | 100 | 0,001 |
+| T | **Hartmetallkugel** 1,588 mm | 100 | 0,001 |
+
+**HRB** (Kugel): weiche Werkstoffe · **HRC** (Diamant): gehärteter Stahl · Skizze: Kegel
+
+![bg right:40% fit](../../assets/Figures/haerte/haerte_rockwell_de.png)
 
 ---
 
 ## Brinell
 
-- mit einer Hartmetallkugel wird mit einer festgelegten Kraft auf die Oberfläche gedrückt
-
-- wird ein mittlere Durchmesser bestimmt 
+- eine Hartmetallkugel wird mit festgelegter Kraft auf die Oberfläche gedrückt
+- es wird der mittlere Eindruckdurchmesser bestimmt
 
 ![bg right fit](../../assets/Figures/haerte/haerte_brinell_de.png)
 
 $\text{Brinellh\"arte}=\frac{0.204F}{\pi D \left(D-\sqrt{D^2-d^2}\right)}$
-mit $d=\frac{d_1+d_2}{2}$
+mit $d=\frac{d_1+d_2}{2}$, $F$ in N, $D$, $d$ in mm
 
 
 ---
 
 ## Vickers
-- ähnlich zu Brinell, aber es wird statt einer Kugel eine gleichseitige Diamantpyramide verwendet
+- ähnlich zu Brinell, aber statt einer Kugel eine quadratische Diamantpyramide (Flächenwinkel 136°)
 - kleinere Fläche nötig gegenüber Brinell
 ![bg right fit](../../assets/Figures/haerte/haerte_vickers_de.png)
 
 $\text{Vickersh\"arte}=\frac{0.204F\cos 22°}{d^2}$
 
-mit $d=\frac{d_1+d_2}{2}$
+mit $d=\frac{d_1+d_2}{2}$, $F$ in N, $d$ in mm
 
 ---
 

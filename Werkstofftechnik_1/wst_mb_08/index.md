@@ -159,35 +159,135 @@ Nach dieser Vorlesung können Sie:
 
 ---
 
-![bg fit](https://upload.wikimedia.org/wikipedia/commons/1/1c/Woehlerlinie.png)
-![bg fit 80%](https://upload.wikimedia.org/wikipedia/commons/6/64/Spgs-Dehnungs-Kurve_Dehngrenze.svg)
+## Der Wöhlerversuch
+
+<div class="columns">
+<div>
+
+**August Wöhler** (1819–1914) untersuchte ab 1858 Achsbrüche bei der Eisenbahn
+
+**Ablauf**
+1. viele gleiche, polierte Proben
+2. jede mit **konstanter** Amplitude $\sigma_a$ belasten
+3. Schwingspiele $N$ bis zum Bruch zählen; ohne Bruch bis $N_G = 10^7$: **Durchläufer**
+4. doppelt-logarithmisch auftragen
+
+</div>
+<div>
+
+![w:520](https://upload.wikimedia.org/wikipedia/commons/1/1c/Woehlerlinie.png)
+
+</div>
+</div>
+
+<div class="quelle">Quelle: Wikimedia Commons, „Woehlerlinie.png“</div>
 
 ---
 
-## Das Wöhlerdiagramm - Grundlagen
+## Bereiche der Wöhlerlinie
 
-**Was zeigt das Wöhlerdiagramm?**
-- X-Achse: Anzahl der Lastzyklen N (logarithmisch)
-- Y-Achse: Spannungsamplitude σ (oft logarithmisch)
+<div class="columns">
+<div>
 
-**Drei wichtige Bereiche:**
-- **Kurzzeitfestigkeit (K):** N < 10⁴
-- **Zeitfestigkeit (Z):** 10⁴ < N < 10⁶
-- **Dauerfestigkeit (D):** N > 10⁶
+| Bereich | Schwingspiele |
+|---|---|
+| **K**urzzeitfestigkeit (LCF) | $N < 10^4$ |
+| **Z**eitfestigkeit (HCF) | $10^4 … N_D$ |
+| **D**auerfestigkeit | $N > N_D$ |
+
+- $N_D$: Ecklastspielzahl, Stahl $10^6 … 10^7$
+- $\sigma_D$: Dauerfestigkeit
+- Faustwert Stahl, glatte Probe: $\sigma_W \approx 0{,}4 … 0{,}5 \cdot R_m$
+- bei $N \to 1$ nähert sich die Linie der Zugfestigkeit $R_m$
+
+</div>
+<div>
+
+![](../../assets/Figures/woehler/woehler_bereiche_de.png)
+
+</div>
+</div>
 
 ---
 
-## Wöhlerdiagramm - Interpretation
+## Streuung der Versuchsergebnisse
 
-**Was bedeutet die Kurve?**
-- Höhere Spannung → kürzere Lebensdauer
-- Unterhalb der Dauerfestigkeitsgrenze: theoretisch unendliche Lebensdauer
-- **Achtung:** Gilt nur für den getesteten Werkstoff unter definierten Bedingungen!
+<div class="columns">
+<div>
 
-**Praktische Anwendung:**
-- Dimensionierung von Bauteilen
-- Lebensdauervorhersage
-- Werkstoffauswahl
+- gleiche Proben, gleiche Last → Bruchschwingspielzahlen streuen um **Faktor 3 … 10**
+- Ursache: Fehlstellen, Einschlüsse, Oberfläche, Gefüge
+- Auswertung statistisch: Linien gleicher **Überlebenswahrscheinlichkeit** $P_Ü$
+- Katalogwerte meist für $P_Ü = 50\,\%$, Auslegung oft mit $P_Ü = 90 … 99\,\%$
+
+<div class="merke">
+
+Eine Wöhlerlinie ohne Angabe von $P_Ü$ ist ein Mittelwert – kein sicherer Grenzwert.
+
+</div>
+
+</div>
+<div>
+
+![](../../assets/Figures/woehler/woehler_streuung_de.png)
+
+</div>
+</div>
+
+---
+
+## Dauerfestigkeit: nicht jeder Werkstoff hat eine
+
+<div class="columns">
+<div>
+
+- **Stahl, Titan** (krz/hdp): ausgeprägter Knick, darunter kein Bruch mehr
+- **Al-, Cu-, Ni-Legierungen** (kfz): kein Knick, Linie fällt weiter ab
+  → **technische Dauerfestigkeit** bei z. B. $N = 10^8$
+- **Korrosion** hebt auch bei Stahl die Dauerfestigkeit auf (Schwingungsrisskorrosion)
+- sehr hohe Lastspielzahlen ($N > 10^8$, VHCF): auch Stahl kann noch brechen (Risse von inneren Einschlüssen)
+
+</div>
+<div>
+
+![](../../assets/Figures/woehler/woehler_werkstoffe_de.png)
+
+</div>
+</div>
+
+---
+
+## Zeitfestigkeit rechnen (Basquin)
+
+Im Zeitfestigkeitsbereich ist die Wöhlerlinie im doppelt-logarithmischen Diagramm eine **Gerade**:
+
+<div class="eq">
+
+$$N = N_D \cdot \left(\frac{\sigma_a}{\sigma_D}\right)^{-k} \qquad \text{für } \sigma_a > \sigma_D$$
+
+</div>
+
+- $k$: **Neigungsexponent** – je größer $k$, desto flacher die Linie
+- typisch: Schweißverbindungen $k = 3$, gekerbte Bauteile $k \approx 5$, glatte Proben $k \approx 8 … 15$
+
+<div class="merke">
+
+Kleine Spannungserhöhung, große Wirkung: bei $k = 6$ halbieren schon **12 % mehr** Spannung die Lebensdauer ($1{,}12^6 \approx 2$).
+
+</div>
+
+---
+
+## Wöhlerdiagramm – Anwendung und Grenzen
+
+**Anwendung**
+- Dimensionierung: dauerfest ($\sigma_a < \sigma_D$) oder zeitfest (Lebensdauer $N$ vorgeben)
+- Lebensdauervorhersage, Werkstoffauswahl, Inspektionsintervalle
+
+**Grenzen**
+- gilt nur für den geprüften Werkstoff, die Probenform und das Spannungsverhältnis $R$ des Versuchs
+- Bauteil ist schwächer als die glatte Probe: Kerben, Oberfläche, Größe, Umgebung (→ Abminderungsfaktoren)
+- reale Lasten haben wechselnde Amplituden → Lastkollektiv und Schadensakkumulation (Palmgren-Miner)
 
 ---
 
@@ -400,24 +500,36 @@ Beide nach DIN 50100 empfohlen
 
 ## Rechenbeispiel: Lebensdauerabschätzung
 
-**Gegeben:**
-- Bauteil aus Stahl mit Dauerfestigkeit $\sigma_D = 300$ MPa bei N = 10⁷
-- Wöhlerlinie: $\sigma_a \cdot N^k = C$ mit k = 0,1
-- Betriebsspannung: $\sigma_a = 400$ MPa
+<div class="aufgabe">
 
-**Gesucht:** Erwartete Lebensdauer N
+**Gegeben:**
+- Bauteil aus Stahl, Dauerfestigkeit $\sigma_D = 300$ MPa bei $N_D = 10^7$
+- Neigungsexponent der Wöhlerlinie $k = 10$
+- Betriebsspannung $\sigma_a = 400$ MPa
+
+**Gesucht:**
+a) erwartete Lebensdauer $N$
+b) Lebensdauer, wenn die Amplitude auf 350 MPa gesenkt wird
+
+</div>
 
 ---
 
 ## Lösung
 
-**Aus Dauerfestigkeitspunkt:**
-$$C = \sigma_D \cdot N^k = 300 \cdot (10^7)^{0{,}1} = 300 \cdot 10^{0{,}7} = 1505$$
+<div class="loesung">
 
-**Für Betriebsspannung:**
-$$N = \left(\frac{C}{\sigma_a}\right)^{1/k} = \left(\frac{1505}{400}\right)^{10} = 3{,}76^{10} \approx 4{,}1 \cdot 10^5 \text{ Zyklen}$$
+**a)**
 
-**Interpretation:** Das Bauteil versagt voraussichtlich nach ca. 410.000 Zyklen
+$$N = N_D \cdot \left(\frac{\sigma_a}{\sigma_D}\right)^{-k} = 10^7 \cdot \left(\frac{400}{300}\right)^{-10} = \frac{10^7}{17{,}76} \approx 5{,}6 \cdot 10^5$$
+
+**b)**
+
+$$N = 10^7 \cdot \left(\frac{350}{300}\right)^{-10} = \frac{10^7}{4{,}67} \approx 2{,}1 \cdot 10^6$$
+
+</div>
+
+**Interpretation:** 12,5 % weniger Spannung → fast **vierfache** Lebensdauer ($5{,}6 \cdot 10^5 \to 2{,}1 \cdot 10^6$)
 
 ---
 

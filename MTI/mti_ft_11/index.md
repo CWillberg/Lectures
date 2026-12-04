@@ -874,17 +874,21 @@ Probendicke mindestens das **10-fache** der Eindringtiefe; Abstand zwischen Eind
 
 ## Rockwell
 
-<style scoped>section{font-size:26px;}</style>
+<style scoped>section{font-size:23px;}</style>
 
-- die bleibende Eindringtiefe $t$ wird mit normierten Prüfkörpern gemessen
-- Ablauf: Vorkraft → Prüfkraft → zurück auf Vorkraft → Tiefe messen
+- gemessen: bleibende Eindringtiefe $t$; $\;\text{HR}=N-\frac{t}{s}$
+- Eindringkörper je nach **Skala**:
 
-$\text{HR}=N-\frac{t}{s}$
-- Skalen A, C, D: $N=100$, $s=0{,}002$ mm
-- Skalen B, E-H, K: $N=130$, $s=0{,}002$ mm
-- Skalen N, T: $N=100$, $s=0{,}001$ mm
+| Skala | Eindringkörper | $N$ | $s$ in mm |
+|---|---|---|---|
+| A, C, D | **Diamantkegel** 120° | 100 | 0,002 |
+| B, E–H, K | **Hartmetallkugel** 1,588 / 3,175 mm | 130 | 0,002 |
+| N | **Diamantkegel** 120° | 100 | 0,001 |
+| T | **Hartmetallkugel** 1,588 mm | 100 | 0,001 |
 
-![bg right fit](../../assets/Figures/haerte/haerte_rockwell_de.png)
+**HRB** (Kugel): weiche Werkstoffe · **HRC** (Diamant): gehärteter Stahl · Skizze: Kegel
+
+![bg right:40% fit](../../assets/Figures/haerte/haerte_rockwell_de.png)
 
 ---
 
@@ -903,7 +907,7 @@ mit $d=\frac{d_1+d_2}{2}$, $F$ in N, $D$, $d$ in mm
 
 ## Vickers
 
-- ähnlich zu Brinell, aber statt einer Kugel eine gleichseitige Diamantpyramide (Flächenwinkel 136°)
+- ähnlich zu Brinell, aber statt einer Kugel eine quadratische Diamantpyramide (Flächenwinkel 136°)
 - kleinere Eindrücke als bei Brinell, auch Mikrohärte (Gefügebestandteile, Schichten)
 
 ![bg right fit](../../assets/Figures/haerte/haerte_vickers_de.png)

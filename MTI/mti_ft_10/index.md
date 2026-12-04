@@ -410,6 +410,52 @@ Ergebnisse **streuen** - die Wöhlerlinie gilt für eine Überlebenswahrscheinli
 
 ---
 
+## Streuung der Versuchsergebnisse
+
+<!-- _class: cols-2 -->
+
+<div class="ldiv">
+
+- gleiche Proben, gleiche Last → Bruchschwingspielzahlen streuen um **Faktor 3 … 10**
+- Ursache: Fehlstellen, Einschlüsse, Oberfläche, Gefüge
+- Linien gleicher **Überlebenswahrscheinlichkeit** $P_Ü$: Katalogwerte meist 50 %, Auslegung 90 … 99 %
+
+<div class="merke">
+
+Eine Wöhlerlinie ohne Angabe von $P_Ü$ ist ein Mittelwert – kein sicherer Grenzwert.
+
+</div>
+</div>
+
+<div class="rdiv">
+
+![](../../assets/Figures/woehler/woehler_streuung_de.png)
+
+</div>
+
+---
+
+## Dauerfestigkeit: nicht jeder Werkstoff hat eine
+
+<!-- _class: cols-2 -->
+
+<div class="ldiv">
+
+- **Stahl, Titan** (krz/hdp): ausgeprägter Knick, darunter kein Bruch mehr
+- **Al-, Cu-, Ni-Legierungen** (kfz): kein Knick, Linie fällt weiter ab → **technische Dauerfestigkeit** bei z. B. $N = 10^8$
+- **Korrosion** hebt auch bei Stahl die Dauerfestigkeit auf (Schwingungsrisskorrosion)
+- sehr hohe Lastspielzahlen ($N > 10^8$, VHCF): auch Stahl kann noch brechen (Risse von inneren Einschlüssen)
+
+</div>
+
+<div class="rdiv">
+
+![](../../assets/Figures/woehler/woehler_werkstoffe_de.png)
+
+</div>
+
+---
+
 ## Zeitfestigkeit rechnen (Basquin)
 
 Im Zeitfestigkeitsbereich ist die Wöhlerlinie im doppelt-logarithmischen Diagramm eine **Gerade**:
