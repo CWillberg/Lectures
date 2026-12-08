@@ -1,0 +1,39 @@
+% Gummigefedertes Rad (ICE 1, Eschede 1998) mit Ermüdungsriss im Radreifen - Vorderansicht, schematisch
+% Bauen (Deutsch / Englisch), im Ordner assets/Figures/ermuedung:
+%   TEXINPUTS=../../../tools/lecture//: lualatex -jobname=eschede_rad_de eschede_rad
+%   TEXINPUTS=../../../tools/lecture//: lualatex -jobname=eschede_rad_en '\def\EN{}\input{eschede_rad}'
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[scale=0.68]
+% Schiene
+\fill[sample] (-4.6,-3.75) rectangle (2.2,-4.25);
+\draw[line width=0.8pt] (-4.6,-3.75) -- (2.2,-3.75);
+% Radreifen (Stahl)
+\draw[fill=lightaccent, draw=mainblue, line width=1.2pt, even odd rule] (0,0) circle (3.75) (0,0) circle (3.15);
+% Gummifederung
+\fill[white] (0,0) circle (3.15);
+\foreach \a in {0,20,...,340} \fill[accent] (\a:2.95) circle (0.14);
+\draw[mainblue, line width=0.6pt] (0,0) circle (2.75);
+% Radkörper
+\fill[sample!60] (0,0) circle (2.75);
+\draw[mainblue, line width=1pt] (0,0) circle (2.75);
+\fill[white] (0,0) circle (0.7); \draw[mainblue, line width=1pt] (0,0) circle (0.7);
+\draw[guide] (-0.95,0) -- (0.95,0); \draw[guide] (0,-0.95) -- (0,0.95);
+% Riss an der Innenseite des Radreifens
+\draw[highlight, line width=2pt] (130:3.15) -- (130:3.55);
+% Verformung je Umdrehung (gestrichelt, übertrieben)
+\draw[accent, dashed, line width=0.8pt] (0,-0.12) ellipse (3.95 and 3.62);
+% Beschriftungen rechts
+\draw[accent, line width=0.5pt] (40:3.45) -- (4.3,2.9) node[right, text=mainblue] {\T{Radreifen (Stahl)}{wheel tyre (steel)}};
+\draw[accent, line width=0.5pt] (10:2.95) -- (4.3,1.2) node[right, text=mainblue] {\T{Gummifederung}{rubber springs}};
+\draw[accent, line width=0.5pt] (-25:2.0) -- (4.3,-0.6) node[right, text=mainblue] {\T{Radkörper}{wheel centre}};
+\draw[accent, line width=0.5pt] (-60:3.95) -- (4.3,-2.3) node[right, text=mainblue, align=left] {\T{Walkverformung}{flexing in}\\\T{bei jeder Umdrehung}{every revolution}};
+\draw[highlight, line width=0.5pt] (130:3.4) -- (-3.2,4.3) node[above, text=highlight, align=center] {\T{Ermüdungsriss an der Innenseite}{fatigue crack on the inside}};
+\node[mainblue] at (-1.0,-4.65) {\T{Schiene}{rail}};
+\end{scope}
+\figcanvas{col}
+\end{tikzpicture}
+\end{document}

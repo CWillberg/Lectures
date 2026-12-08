@@ -32,7 +32,7 @@ pdf: $(PDFS)
 
 deck:
 	@test -n "$(D)" || (echo "D=<foliensatz> angeben" && false)
-	$(MAKE) $(S)/pdf/$(D).pdf
+	$(PY) $(TOOLS)/pdf.py $(S)/$(D) $(S)/pdf/$(D).pdf   # immer neu (auch geaenderte Bilder aus assets/ im Root)
 
 # PDF neu bauen, wenn sich index.md oder ein Asset des Foliensatzes aendert
 $(S)/pdf/%.pdf: $(S)/%/index.md $$(wildcard $(S)/%/assets/*)

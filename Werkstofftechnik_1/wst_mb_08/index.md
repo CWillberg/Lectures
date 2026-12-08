@@ -109,6 +109,88 @@ Nach dieser Vorlesung können Sie:
 
 ---
 
+## Schadensfall: de Havilland Comet (1954)
+
+<div class="columns">
+<div>
+
+- erstes Strahlverkehrsflugzeug; 1954 brechen zwei Maschinen im Reiseflug auseinander: **56 Tote**
+- jeder Flug = **ein Lastwechsel** (Kabine aufpumpen und entlasten)
+- Ursache: **Ermüdungsrisse** an den Ecken von Rumpfausschnitten (Kerbwirkung)
+- Nachweis: ganzer Rumpf im Wassertank zyklisch belastet
+
+</div>
+<div>
+
+![w:560](https://upload.wikimedia.org/wikipedia/commons/b/b2/Fatigue_Test_on_Fuselage_of_Comet_1_G-ALYU_%2827698073420%29.jpg)
+
+Rumpfteil aus dem Ermüdungsversuch (G&#8209;ALYU). Folge: runde Fenster, Bauteilversuche
+
+</div>
+</div>
+
+<div class="quelle">Bild: Clemens Vasters, Wikimedia Commons, CC BY 2.0</div>
+
+---
+
+## Schadensfall: Aloha Airlines 243 (1988)
+
+<div class="columns">
+<div>
+
+- Boeing 737, 19 Jahre alt, rund **90 000 Flüge** (kurze Inselflüge)
+- in 7300 m Höhe reißt 5,5 m Rumpfdach ab: 1 Tote, 65 Verletzte
+- Ursache: **viele kleine Ermüdungsrisse** an einer Nietreihe (dazu Korrosion) wachsen zusammen
+- jeder einzelne Riss war zu klein für die Sichtprüfung
+
+</div>
+<div>
+
+![w:560](https://upload.wikimedia.org/wikipedia/commons/1/1e/Aloha_Airlines_Flight_243_fuselage.png)
+
+</div>
+</div>
+
+<div class="quelle">Bild: National Transportation Safety Board (NTSB), gemeinfrei</div>
+
+---
+
+## Schadensfall: ICE-Unglück Eschede (1998)
+
+<div class="columns">
+<div>
+
+- ICE 884 entgleist bei 200 km/h: **101 Tote**
+- Ursache: **Ermüdungsbruch eines Radreifens** an einem gummigefederten Rad
+- Radreifen wird bei **jeder Umdrehung** verformt; stark abgefahren → höhere Spannung
+- Riss von der **Innenseite**, nicht erkannt. Folge: **Vollräder**
+
+</div>
+<div>
+
+![](../../assets/Figures/ermuedung/eschede_rad_de.png)
+
+</div>
+</div>
+
+---
+
+## Was die Schadensfälle gemeinsam haben
+
+| Fall | Lastwechsel durch | Rissort | Warum nicht erkannt? |
+|---|---|---|---|
+| Comet (1954) | Druckzyklen des Rumpfs | Ecke eines Ausschnitts (Kerbe) | Ermüdung in der Auslegung unterschätzt |
+| Aloha 243 (1988) | rund 90 000 Druckzyklen | viele kleine Risse an einer Nietreihe | jeder einzelne Riss zu klein |
+| Eschede (1998) | jede Radumdrehung | Innenseite des Radreifens | Riss verdeckt, Prüfung ungeeignet |
+
+<div class="merke">
+
+In allen Fällen lag die Spannung **unter der Streckgrenze**. Mit Wöhlerlinie, Kerbwirkung und Rissfortschritt war das Versagen **vorhersagbar** – genau das ist der Inhalt dieses Kapitels.
+
+</div>
+
+---
+
 ## Arten der Ermüdung
 
 - Tritt typischerweise bei zyklischer Belastung auf

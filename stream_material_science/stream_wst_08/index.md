@@ -109,6 +109,88 @@ After this lecture, you will be able to:
 
 ---
 
+## Case Study: de Havilland Comet (1954)
+
+<div class="columns">
+<div>
+
+- first jet airliner; in 1954 two aircraft broke up in cruise: **56 dead**
+- every flight = **one load cycle** (cabin pressurised and released)
+- cause: **fatigue cracks** at the corners of fuselage cut-outs (notch effect)
+- proof: complete fuselage cycled in a water tank
+
+</div>
+<div>
+
+![w:560](https://upload.wikimedia.org/wikipedia/commons/b/b2/Fatigue_Test_on_Fuselage_of_Comet_1_G-ALYU_%2827698073420%29.jpg)
+
+Fuselage section from the fatigue test (G&#8209;ALYU). Consequence: round windows, full-scale tests
+
+</div>
+</div>
+
+<div class="quelle">Image: Clemens Vasters, Wikimedia Commons, CC BY 2.0</div>
+
+---
+
+## Case Study: Aloha Airlines 243 (1988)
+
+<div class="columns">
+<div>
+
+- Boeing 737, 19 years old, about **90,000 flights** (short island hops)
+- at 7,300 m, 5.5 m of the fuselage roof tore off: 1 dead, 65 injured
+- cause: **many small fatigue cracks** along a rivet row (plus corrosion) linked up
+- each single crack was too small for the visual inspection
+
+</div>
+<div>
+
+![w:560](https://upload.wikimedia.org/wikipedia/commons/1/1e/Aloha_Airlines_Flight_243_fuselage.png)
+
+</div>
+</div>
+
+<div class="quelle">Image: National Transportation Safety Board (NTSB), public domain</div>
+
+---
+
+## Case Study: ICE Disaster at Eschede (1998)
+
+<div class="columns">
+<div>
+
+- ICE 884 derailed at 200 km/h: **101 dead**
+- cause: **fatigue fracture of a wheel tyre** on a rubber-sprung wheel
+- the tyre deforms in **every revolution**; heavily worn → higher stress
+- crack from the **inside**, not detected. Consequence: **monobloc wheels**
+
+</div>
+<div>
+
+![](../../assets/Figures/ermuedung/eschede_rad_en.png)
+
+</div>
+</div>
+
+---
+
+## What the Cases Have in Common
+
+| Case | Load cycles from | Crack location | Why not detected? |
+|---|---|---|---|
+| Comet (1954) | fuselage pressure cycles | corner of a cut-out (notch) | fatigue underestimated in design |
+| Aloha 243 (1988) | about 90,000 pressure cycles | many small cracks along a rivet row | each crack too small |
+| Eschede (1998) | every wheel revolution | inside of the wheel tyre | crack hidden, unsuitable inspection |
+
+<div class="merke">
+
+In all cases the stress was **below the yield strength**. With the S-N curve, notch effect and crack growth the failure was **predictable** – which is exactly what this chapter is about.
+
+</div>
+
+---
+
 ## Types of Fatigue
 
 - Typically occurs under cyclic loading

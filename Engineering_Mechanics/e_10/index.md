@@ -1,13 +1,13 @@
 ---
 marp: true
-header: 'Engineering Mechanics - Seminar 10: Internal Forces I'
+header: 'Engineering Mechanics - Seminar 10: Internal Forces II'
 theme: h2
 paginate: true
 math: katex
 ---
 
 <!-- _class: lead -->
-# Internal Forces I
+# Internal Forces II
 ## Engineering Mechanics - Seminar 10
 Prof. Dr.-Ing. Christian Willberg
 Hochschule Magdeburg-Stendal
@@ -21,161 +21,413 @@ Hochschule Magdeburg-Stendal
 
 ## Overview
 
-- Three internal reactions at any cut through a beam: normal force $N$, shear force $V$, bending moment $M$
-- Sign convention: tension, "clockwise shear", sagging
-- How to compute and sketch $V(x)$ and $M(x)$ along a beam
-- Three worked examples: a point load, a cantilever, a full uniform load - the three basic diagram shapes
+- Beams with **several load regions**: point loads and distributed loads
+- One cut per region - each cut gives its own $V(x)$ and $M(x)$
+- Four exercises: three regions, two regions, two regions (overhang), three regions
+- Every solution: reactions, one free-body diagram per region, then the diagrams
 
 ---
 
-# Theory
+## Procedure and checks
 
----
+1. Support reactions from the free-body diagram of the whole beam
+2. Split the beam into **regions** - a new region starts at every point load, support and start/end of a distributed load
+3. Cut once in each region; take the side with fewer forces
+4. $V$ and $M$ on the cut face drawn **positive** as in the free-body diagrams
 
-## Internal forces: cutting the beam
+<div class="merke">
 
-Every beam carries loads *through itself* by developing internal forces at every cross-section. Cut the beam anywhere and ask: what must the material transmit across that cut to keep both halves in equilibrium?
+**Check the diagrams:** point load → jump in $V$, kink in $M$ · no load → $V$ constant, $M$ linear · uniform load $q$ → $V$ linear, $M$ parabolic · $M$ is extremal where $V = 0$ · $M = 0$ at a free end and at pin/roller ends
 
-- **Normal force $N$** - along the beam axis (tension/compression)
-- **Shear force $V$** - perpendicular to the axis
-- **Bending moment $M$** - resists rotation of the cut faces
-
-All three are found the same way as every free-body diagram so far: isolate one side, apply $\sum F_x=0,\sum F_y=0,\sum M=0$.
-
----
-
-## Sign convention
-
-![bg right fit](./assets/em_s09_concept.png)
-
-- Positive $N$: **tension** - the two cut faces pulled apart
-- Positive $V$: would **rotate** a thin slice at the cut **clockwise**
-- Positive $M$: **sagging** - the beam curves like a smile, bottom fibre in tension
-
-This seminar only needs $V(x)$ and $M(x)$ - no axial load acts in any example, so $N\equiv0$ throughout.
-
----
-
-## Procedure for $V(x)$ and $M(x)$
-
-1. Find the support reactions (whole beam)
-2. Cut at a variable position $x$ within each load region (at most 3 regions per problem here)
-3. Take **one** side (whichever has fewer forces) as a free body
-4. $V(x)=$ net transverse force on that side; $M(x)=$ net moment of that side's forces about the cut
-5. Plot $V(x)$ and $M(x)$ along the full length - $M$ is extremal wherever $V=0$ (or changes sign)
+</div>
 
 ---
 
 # Exercise 10.1
 
-Beam $AB$ ($L=6\ \text{m}$): pin at $A$, roller at $B$. $P=1200\ \text{N}$ at $2\ \text{m}$ from $A$.
+![bg right fit](./assets/em_s11_ex1_problem.png)
 
-**Find** $V(x)$ and $M(x)$, and sketch both diagrams.
+Beam $AB$ ($L = 6\ \text{m}$): pin at $A$, roller at $B$.
+$F_1 = 6\ \text{kN}$ at $2\ \text{m}$, $F_2 = 3\ \text{kN}$ at $4\ \text{m}$ from $A$.
 
-![bg right fit](./assets/em_s09_ex1_problem.png)
+**Find**
+a) the support reactions
+b) $V(x)$ and $M(x)$ in all **three** regions
+c) the diagrams and $M_{max}$
 
 ---
 
-## Solution 10.1 - reactions and cuts
+## Solution 10.1 - reactions
 
-![bg right fit](./assets/em_s09_ex1_fbd.png)
+![bg right fit](./assets/em_s11_ex1_fbd.png)
 
-$$\begin{aligned}
-& \sum M_B = -A_y\cdot6+P\cdot4=0 \\
-&\quad \Rightarrow\ A_y=800\ \text{N}
-\end{aligned}$$
-$$\begin{aligned}
-& \sum F_y = A_y+B_y-P=0 \\
-&\quad \Rightarrow\ B_y=400\ \text{N}
-\end{aligned}$$
-
-Left part at each cut:
+$$\sum F_x = A_x = 0$$
 
 $$\begin{aligned}
-0\le x<2: &\quad V=A_y=800\ \text{N} \\
-&\quad M(x)=A_y\,x \\[4pt]
-2<x\le6: &\quad V=A_y-P=-400\ \text{N} \\
-&\quad M(x)=A_y\,x-P(x-2)
+& \sum M_A = B_y\cdot6 - F_1\cdot2 - F_2\cdot4 = 0 \\
+&\quad \Rightarrow\ B_y = 4\ \text{kN}
 \end{aligned}$$
+
+$$\begin{aligned}
+& \sum F_y = A_y + B_y - F_1 - F_2 = 0 \\
+&\quad \Rightarrow\ A_y = 5\ \text{kN}
+\end{aligned}$$
+
+---
+
+## Solution 10.1 - region 1
+
+![bg right fit](./assets/em_s11_ex1_cut1.png)
+
+$0 \le x < 2\ \text{m}$, left part:
+
+$$\begin{aligned}
+& \sum F_y = A_y - V = 0 \\
+&\quad \Rightarrow\ V = 5\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + M = 0 \\
+&\quad \Rightarrow\ M(x) = 5x
+\end{aligned}$$
+
+$M(0) = 0$, $\ M(2) = 10\ \text{kNm}$
+
+---
+
+## Solution 10.1 - region 2
+
+![bg right fit](./assets/em_s11_ex1_cut2.png)
+
+$2 < x < 4\ \text{m}$, left part:
+
+$$\begin{aligned}
+& \sum F_y = A_y - F_1 - V = 0 \\
+&\quad \Rightarrow\ V = -1\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + F_1(x-2) + M = 0 \\
+&\quad \Rightarrow\ M(x) = 12 - x
+\end{aligned}$$
+
+$M(2) = 10\ \text{kNm}$, $\ M(4) = 8\ \text{kNm}$
+
+---
+
+## Solution 10.1 - region 3
+
+![bg right fit](./assets/em_s11_ex1_cut3.png)
+
+$4 < x \le 6\ \text{m}$, left part:
+
+$$\begin{aligned}
+& \sum F_y = A_y - F_1 - F_2 - V = 0 \\
+&\quad \Rightarrow\ V = -4\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + F_1(x-2) \\
+&\qquad + F_2(x-4) + M = 0 \\
+&\quad \Rightarrow\ M(x) = 24 - 4x
+\end{aligned}$$
+
+$M(4) = 8\ \text{kNm}$, $\ M(6) = 0$ ✓
 
 ---
 
 ## Solution 10.1 - diagrams
 
-![bg right fit](./assets/em_s09_ex1_solution.png)
+![bg right fit](./assets/em_s11_ex1_vm.png)
 
-$M$ is **linear** on each side, peaking at the load: $M(2)=1600\ \text{N}\!\cdot\!\text{m}$.
+- $V$ is constant in each region and **jumps** by $F_1$ and $F_2$
+- $M$ is linear in each region with a **kink** under each load
+- $V$ changes sign at $F_1$:
 
-$V$ **jumps** by $-P$ exactly where the point load acts - a general rule.
+$$M_{max} = M(2) = 10\ \text{kNm}$$
+
+Check: $M(6) = 0$ at the roller.
 
 ---
 
 # Exercise 10.2
 
-Cantilever $AB$ ($L=3\ \text{m}$): fixed at $A$, free at $B$, $P=900\ \text{N}$ at the tip.
+![bg right fit](./assets/em_s11_ex2_problem.png)
 
-**Find** $V(x)$ and $M(x)$.
+Beam $AB$ ($L = 5\ \text{m}$): pin at $A$, roller at $B$.
+Uniform load $q = 2\ \text{kN/m}$ from $A$ over $3\ \text{m}$.
 
-![bg right fit](./assets/em_s09_ex2_problem.png)
+**Find**
+a) the support reactions
+b) $V(x)$ and $M(x)$ in both regions
+c) the position and value of $M_{max}$
 
 ---
 
-## Solution 10.2
+## Solution 10.2 - reactions
 
-![bg right fit](./assets/em_s09_ex2_fbd.png)
+![bg right fit](./assets/em_s11_ex2_fbd.png)
 
-For a cantilever, cut from the **free end** - that side never needs the (unknown) reactions. Measuring $\xi$ from the tip, positive $V$ and $M$ on the **left** face of the right part:
+Resultant: $q\cdot3\ \text{m} = 6\ \text{kN}$ at $1.5\ \text{m}$; $\ A_x = 0$
 
 $$\begin{aligned}
-& \sum F_y = V-P=0 \\
-&\quad \Rightarrow\ V=P=900\ \text{N}
+& \sum M_A = B_y\cdot5 - 6\cdot1.5 = 0 \\
+&\quad \Rightarrow\ B_y = 1.8\ \text{kN}
 \end{aligned}$$
+
 $$\begin{aligned}
-& \sum M_{\text{cut}} = -M-P\,\xi=0 \\
-&\quad \Rightarrow\ M(\xi)=-P\,\xi \\
-&\quad M(L)=-2700\ \text{N}\!\cdot\!\text{m}
+& \sum F_y = A_y + B_y - 6 = 0 \\
+&\quad \Rightarrow\ A_y = 4.2\ \text{kN}
 \end{aligned}$$
+
+---
+
+## Solution 10.2 - region 1
+
+![bg right fit](./assets/em_s11_ex2_cut1.png)
+
+$0 \le x \le 3\ \text{m}$, left part, load $q\,x$ at $x/2$:
+
+$$\begin{aligned}
+& \sum F_y = A_y - q\,x - V = 0 \\
+&\quad \Rightarrow\ V(x) = 4.2 - 2x
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + q\,x\cdot\tfrac{x}{2} + M = 0 \\
+&\quad \Rightarrow\ M(x) = 4.2x - x^2
+\end{aligned}$$
+
+---
+
+## Solution 10.2 - region 2
+
+![bg right fit](./assets/em_s11_ex2_cut2.png)
+
+$3 \le x \le 5\ \text{m}$: the **right** part is simpler. $\xi = 5\ \text{m} - x$ measured from $B$:
+
+$$\begin{aligned}
+& \sum F_y = V + B_y = 0 \\
+&\quad \Rightarrow\ V = -1.8\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = B_y\,\xi - M = 0 \\
+&\quad \Rightarrow\ M = 1.8\,\xi = 1.8\,(5 - x)
+\end{aligned}$$
+
+Check: $M(3) = 3.6\ \text{kNm}$ from both regions ✓
 
 ---
 
 ## Solution 10.2 - diagrams
 
-$M$ is **negative throughout** - hogging (top fibre in tension), the opposite of Exercise 10.1's sagging. $V$ is constant, $M$ is linear - just like a point-load region, but with no second region to switch to.
+![bg right fit](./assets/em_s11_ex2_vm.png)
 
-![bg right fit](./assets/em_s09_ex2_solution.png)
+$V = 0$ inside region 1:
+
+$$4.2 - 2x = 0 \ \Rightarrow\ x = 2.1\ \text{m}$$
+
+$$\begin{aligned}
+M_{max} &= 4.2\cdot2.1 - 2.1^2 \\
+&= 4.41\ \text{kNm}
+\end{aligned}$$
+
+The maximum is **not** at the end of the load - it lies where $V$ crosses zero.
 
 ---
 
 # Exercise 10.3
 
-Beam $AB$ ($L=4\ \text{m}$): pin at $A$, roller at $B$, $q=500\ \text{N/m}$ over the whole span.
+![bg right fit](./assets/em_s11_ex3_problem.png)
 
-**Find** $V(x)$ and $M(x)$.
+Beam with overhang: pin at $A$, roller at $B$ ($4\ \text{m}$ from $A$), free end $2\ \text{m}$ beyond $B$.
+$F = 4\ \text{kN}$ at the free end.
 
-![bg right fit](./assets/em_s09_ex3_problem.png)
+**Find**
+a) the support reactions
+b) $V(x)$ and $M(x)$ in both regions
+c) the diagrams - where is $|M|$ largest?
 
 ---
 
-## Solution 10.3 - cut at $x$
+## Solution 10.3 - reactions
 
-![bg right fit](./assets/em_s09_ex3_fbd.png)
+![bg right fit](./assets/em_s11_ex3_fbd.png)
 
-By symmetry, $A_y=B_y=q L/2=1000\ \text{N}$. Left part of length $x$, load $q\,x$ at $x/2$:
+$A_x = 0$
 
-$$\sum F_y = A_y-q\,x-V=0$$
-$$\Rightarrow\ V(x)=1000-500x$$
-$$\sum M_{\text{cut}} = -A_y\,x+q\,x\cdot\tfrac{x}{2}+M=0$$
-$$\Rightarrow\ M(x)=1000x-250x^2$$
+$$\begin{aligned}
+& \sum M_A = B_y\cdot4 - F\cdot6 = 0 \\
+&\quad \Rightarrow\ B_y = 6\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum F_y = A_y + B_y - F = 0 \\
+&\quad \Rightarrow\ A_y = -2\ \text{kN}
+\end{aligned}$$
+
+$A_y < 0$: the support at $A$ pulls the beam **down** - the overhang load lifts the beam off at $A$.
+
+---
+
+## Solution 10.3 - region 1
+
+![bg right fit](./assets/em_s11_ex3_cut1.png)
+
+$0 \le x < 4\ \text{m}$, left part:
+
+$$\begin{aligned}
+& \sum F_y = A_y - V = 0 \\
+&\quad \Rightarrow\ V = -2\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + M = 0 \\
+&\quad \Rightarrow\ M(x) = -2x
+\end{aligned}$$
+
+$M(4) = -8\ \text{kNm}$
+
+---
+
+## Solution 10.3 - region 2
+
+![bg right fit](./assets/em_s11_ex3_cut2.png)
+
+$4 < x \le 6\ \text{m}$: right part, $\xi = 6\ \text{m} - x$ measured from the free end:
+
+$$\begin{aligned}
+& \sum F_y = V - F = 0 \\
+&\quad \Rightarrow\ V = 4\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -F\,\xi - M = 0 \\
+&\quad \Rightarrow\ M = -4\,\xi
+\end{aligned}$$
+
+At $B$ ($\xi = 2\ \text{m}$): $M = -8\ \text{kNm}$ ✓
 
 ---
 
 ## Solution 10.3 - diagrams
 
-![bg right fit](./assets/em_s09_ex3_solution.png)
+![bg right fit](./assets/em_s11_ex3_vm.png)
 
-Unlike the point-load case, $q$ is distributed: $V$ is now **linear**, not constant, and $M$ is **parabolic**, not piecewise-straight.
+- $M \le 0$ everywhere: the beam is **hogging** (top fibre in tension)
+- $|M|$ is largest **over the support** $B$:
 
-$M$ is maximal at $x=2\ \text{m}$ (where $V=0$): $M(2)=1000\ \text{N}\!\cdot\!\text{m}$.
+$$M_B = -F\cdot2\ \text{m} = -8\ \text{kNm}$$
+
+- $V$ jumps by $B_y = 6\ \text{kN}$ at the support
+
+---
+
+# Exercise 10.4
+
+![bg right fit](./assets/em_s11_ex4_problem.png)
+
+Beam $AB$ ($L = 6\ \text{m}$): pin at $A$, roller at $B$.
+Uniform load $q = 2\ \text{kN/m}$ from $A$ over $3\ \text{m}$, $F = 4\ \text{kN}$ at $4.5\ \text{m}$ from $A$.
+
+**Find**
+a) the support reactions
+b) $V(x)$ and $M(x)$ in all **three** regions
+c) the position and value of $M_{max}$
+
+---
+
+## Solution 10.4 - reactions
+
+![bg right fit](./assets/em_s11_ex4_fbd.png)
+
+Resultant: $q\cdot3\ \text{m} = 6\ \text{kN}$ at $1.5\ \text{m}$; $\ A_x = 0$
+
+$$\begin{aligned}
+& \sum M_A = B_y\cdot6 - 6\cdot1.5 - F\cdot4.5 = 0 \\
+&\quad \Rightarrow\ B_y = 4.5\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum F_y = A_y + B_y - 6 - F = 0 \\
+&\quad \Rightarrow\ A_y = 5.5\ \text{kN}
+\end{aligned}$$
+
+---
+
+## Solution 10.4 - region 1
+
+![bg right fit](./assets/em_s11_ex4_cut1.png)
+
+$0 \le x \le 3\ \text{m}$, left part, load $q\,x$ at $x/2$:
+
+$$\begin{aligned}
+& \sum F_y = A_y - q\,x - V = 0 \\
+&\quad \Rightarrow\ V(x) = 5.5 - 2x
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + q\,x\cdot\tfrac{x}{2} + M = 0 \\
+&\quad \Rightarrow\ M(x) = 5.5x - x^2
+\end{aligned}$$
+
+---
+
+## Solution 10.4 - region 2
+
+![bg right fit](./assets/em_s11_ex4_cut2.png)
+
+$3 \le x < 4.5\ \text{m}$, left part, the **whole** load $6\ \text{kN}$ at $1.5\ \text{m}$:
+
+$$\begin{aligned}
+& \sum F_y = A_y - 6 - V = 0 \\
+&\quad \Rightarrow\ V = -0.5\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = -A_y\,x + 6\,(x-1.5) + M = 0 \\
+&\quad \Rightarrow\ M(x) = 9 - 0.5x
+\end{aligned}$$
+
+$M(3) = 7.5\ \text{kNm}$, $\ M(4.5) = 6.75\ \text{kNm}$
+
+---
+
+## Solution 10.4 - region 3
+
+![bg right fit](./assets/em_s11_ex4_cut3.png)
+
+$4.5 < x \le 6\ \text{m}$: right part, $\xi = 6\ \text{m} - x$ measured from $B$:
+
+$$\begin{aligned}
+& \sum F_y = V + B_y = 0 \\
+&\quad \Rightarrow\ V = -4.5\ \text{kN}
+\end{aligned}$$
+
+$$\begin{aligned}
+& \sum M_{\text{cut}} = B_y\,\xi - M = 0 \\
+&\quad \Rightarrow\ M = 4.5\,\xi
+\end{aligned}$$
+
+Check: $M(4.5) = 4.5\cdot1.5 = 6.75\ \text{kNm}$ ✓
+
+---
+
+## Solution 10.4 - diagrams
+
+![bg right fit](./assets/em_s11_ex4_vm.png)
+
+$V = 0$ in region 1:
+
+$$5.5 - 2x = 0 \ \Rightarrow\ x = 2.75\ \text{m}$$
+
+$$\begin{aligned}
+M_{max} &= 5.5\cdot2.75 - 2.75^2 \\
+&\approx 7.56\ \text{kNm}
+\end{aligned}$$
+
+$V$ jumps by $F$ at $4.5\ \text{m}$; $M$ has a kink there.
 
 ---
 

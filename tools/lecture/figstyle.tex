@@ -1,0 +1,95 @@
+% Gemeinsamer Abbildungsstil aller Vorlesungen (TikZ).
+% Einbinden:  \documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+%             \input{figstyle}
+% `make figs` findet die Datei automatisch (TEXINPUTS). Manuell: TEXINPUTS=<repo>/tools/lecture//: lualatex ...
+%
+% Schrift: serifenlos (Latin Modern Sans) 12 pt, Formeln LaTeX-Standard. In Knoten KEINE
+% Größenbefehle (\small, \large, ...) – nur so ist die Schrift in allen Bildern gleich groß.
+% Bildfläche: jedes Bild endet mit \figcanvas{half} (12 x 13.5 cm, halbe Folie / Spalte),
+% \figcanvas{col} (12 x 8 cm, Bild in einer .columns-Spalte), \figcanvas{full} (24 x 13.5 cm, ganze Folie) oder \figcanvas{strip} (24 x 6.75 cm).
+% Gleiche Fläche => gleicher Maßstab auf der Folie => gleiche Schriftgröße.
+% Gegenstück für matplotlib: figstyle.py.
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta, calc}
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{mainblue}{HTML}{001158}
+\definecolor{accent}{HTML}{8592bc}
+\definecolor{lightaccent}{HTML}{e7e9f2}
+\definecolor{sample}{HTML}{d9d9d9}
+\definecolor{highlight}{HTML}{e67e22}
+
+\tikzset{
+  every node/.append style={font=\sffamily},
+  force/.style={-{Stealth[length=3mm]}, line width=1.2pt, color=mainblue},
+  dim/.style={-{Stealth[length=2mm]}, line width=0.7pt, color=accent},
+  dimline/.style={dim, {Stealth[length=2mm]}-{Stealth[length=2mm]}},
+  moment/.style={-{Stealth[length=2.5mm]}, line width=1.2pt, color=mainblue},
+  qload/.style={-{Stealth[length=1.8mm]}, line width=0.7pt, color=mainblue!70},
+  beam/.style={line width=1.5pt, color=mainblue},
+  guide/.style={accent, dashed, line width=0.6pt},
+  cut/.style={accent, dashed, line width=1.1pt},
+  diagram/.style={mainblue, line width=1.3pt},
+  axisline/.style={line width=0.6pt},
+  indenter/.style={fill=lightaccent, draw=mainblue, line width=1pt},
+}
+
+% ---------- Bildfläche (immer als letzte Zeile im tikzpicture) ----------
+\newcommand{\figcanvasWH}[2]{%
+  \path let \p1=(current bounding box.center) in
+    ($(\x1,\y1)-(#1/2,#2/2)$) rectangle ($(\x1,\y1)+(#1/2,#2/2)$);}
+\newcommand{\figcanvashalf}{\figcanvasWH{12cm}{13.5cm}}
+\newcommand{\figcanvascol}{\figcanvasWH{12cm}{8cm}}
+\newcommand{\figcanvasfull}{\figcanvasWH{24cm}{13.5cm}}
+\newcommand{\figcanvasstrip}{\figcanvasWH{24cm}{6.75cm}}
+\newcommand{\figcanvas}[1]{\csname figcanvas#1\endcsname}
+
+% ---------- Lager (Modell) ----------
+\newcommand{\festlager}[1]{\begin{scope}[shift={#1}]
+  \draw[line width=1pt] (0,0) -- (-0.3,-0.5) -- (0.3,-0.5) -- cycle;
+  \draw[line width=1pt] (-0.42,-0.5) -- (0.42,-0.5);
+  \foreach \x in {-0.42,-0.24,...,0.42} {\draw[line width=0.4pt] (\x,-0.5) -- (\x-0.13,-0.68);}
+\end{scope}}
+\newcommand{\loslager}[1]{\begin{scope}[shift={#1}]
+  \draw[line width=1pt] (0,0) -- (-0.3,-0.5) -- (0.3,-0.5) -- cycle;
+  \foreach \x in {-0.18,0,0.18} {\draw[fill=white, line width=0.7pt] (\x,-0.6) circle (0.1);}
+  \draw[line width=1pt] (-0.42,-0.72) -- (0.42,-0.72);
+  \foreach \x in {-0.42,-0.24,...,0.42} {\draw[line width=0.4pt] (\x,-0.72) -- (\x-0.13,-0.9);}
+\end{scope}}
+\newcommand{\einspannung}[1]{\begin{scope}[shift={#1}]
+  \draw[mainblue, line width=1.5pt] (0,0.6) -- (0,-0.6);
+  \foreach \y in {-0.5,-0.25,...,0.5} {\draw[line width=0.5pt] (0,\y) -- (-0.25,\y+0.22);}
+\end{scope}}
+
+% ---------- Lasten ----------
+% Linienlast von x=#1 bis #2, Balken bei y=#3, Höhe #4 (Pfeile enden auf dem Balken)
+\newcommand{\qarrows}[4]{
+  \draw[mainblue!70, line width=0.8pt] (#1,#3+#4) -- (#2,#3+#4);
+  \pgfmathsetmacro{\qn}{max(2,int(round((#2-#1)/0.4)))}
+  \foreach \i in {0,...,\qn} {\pgfmathsetmacro{\qx}{(#1)+\i*((#2)-(#1))/\qn}
+    \draw[qload] (\qx,#3+#4) -- (\qx,#3+0.03);}
+}
+% ersetzte Linienlast (hell) im Freikörperbild
+\newcommand{\qghost}[4]{\fill[lightaccent] (#1,#3) rectangle (#2,#3+#4);
+  \draw[accent, line width=0.5pt] (#1,#3+#4) -- (#2,#3+#4);}
+% Einzellast von oben auf Punkt #1, Beschriftung #2
+\newcommand{\ldown}[2]{\draw[force] ($#1+(0,1.3)$) -- ($#1+(0,0.06)$); \node[above] at ($#1+(0,1.35)$) {$#2$};}
+
+% ---------- Freikörperbild ----------
+\newcommand{\rxy}[3]{
+  \draw[force] ($#1+(-1.3,0)$) -- ($#1+(-0.14,0)$); \node[left] at ($#1+(-1.35,0)$) {$#2$};
+  \draw[force] ($#1+(0,-1.3)$) -- ($#1+(0,-0.14)$); \node[below] at ($#1+(0,-1.35)$) {$#3$};}
+\newcommand{\ry}[2]{\draw[force] ($#1+(0,-1.3)$) -- ($#1+(0,-0.1)$); \node[below] at ($#1+(0,-1.35)$) {$#2$};}
+\newcommand{\refpt}[1]{\draw[accent, line width=1pt] #1 circle (0.12); \fill[accent] #1 circle (1.5pt);}
+\newcommand{\dimx}[4]{\draw[dimline] (#1,#3) -- (#2,#3); \node[below] at ({(#1+#2)/2},#3) {#4};}
+% positive Schnittgrößen am RECHTEN Ufer eines linken Teils (V nach unten, M gegen Uhrzeigersinn)
+\newcommand{\cutright}[1]{
+  \draw[cut] ($#1+(0,-0.9)$) -- ($#1+(0,0.9)$);
+  \draw[force] ($#1+(0.12,0.9)$) -- ($#1+(0.12,0.08)$); \node[right] at ($#1+(0.15,0.65)$) {$V$};
+  \draw[moment] ($#1+(0.55,-0.45)$) arc (-40:40:0.7); \node[right] at ($#1+(0.8,0.05)$) {$M$};}
+% positive Schnittgrößen am LINKEN Ufer eines rechten Teils (V nach oben, M im Uhrzeigersinn)
+\newcommand{\cutleft}[1]{
+  \draw[cut] ($#1+(0,-0.9)$) -- ($#1+(0,0.9)$);
+  \draw[force] ($#1+(-0.12,-0.9)$) -- ($#1+(-0.12,-0.08)$); \node[left] at ($#1+(-0.15,-0.65)$) {$V$};
+  \draw[moment] ($#1+(-0.55,-0.45)$) arc (220:140:0.7); \node[left] at ($#1+(-0.8,0.05)$) {$M$};}

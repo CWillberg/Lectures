@@ -1,0 +1,16 @@
+% Vorlage für eigene Skizzen - gemeinsamer Stil (Schrift 12 pt, Farben, feste Bildfläche).
+% Bauen: make figs S=<Reihe> D=<foliensatz>
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\begin{document}
+
+%% PNG: skizze_beispiel
+\begin{tikzpicture}
+\festlager{(0,0)} \loslager{(9,0)}
+\draw[beam] (0,0) -- (9,0);
+\ldown{(4.5,0)}{F}
+\dimx{0}{9}{-1.7}{$L$}
+\figcanvas{half}   % half | col | full | strip
+\end{tikzpicture}
+
+\end{document}

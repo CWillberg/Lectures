@@ -2,7 +2,8 @@
 
 Interne Übersicht, kein Foliensatz. Inhaltliche Planung (Themen, Aufgabenzahl, Status-Log): `SEMINAR_PLAN.md`.
 Prüfen/Bauen: `make check S=Engineering_Mechanics` / `make pdf S=Engineering_Mechanics`.
-Regeln: `.claude/skills/vorlesung/SKILL.md`. Stand der Prüfung: 2026-12-04.
+Regeln: `.claude/skills/vorlesung/SKILL.md`. Stand der Prüfung: 2026-12-08.
+Neue Balkenskizzen (e_10, e_11): `beamfig.py` + `e_XX/assets/gen_figs.py` → `em_sXX_figs.tex` (gemeinsamer Bildstil `figstyle`).
 
 ## Foliensätze
 
@@ -16,15 +17,16 @@ Regeln: `.claude/skills/vorlesung/SKILL.md`. Stand der Prüfung: 2026-12-04.
 | 6 | `e_06` | Trusses II – method of sections | 1 Warnung (Bildauflösung) |
 | 7 | `e_07` | Trusses III – calculation practice | ok |
 | 8 | `e_08` | Hinges in beams – introduction | ok |
-| 9 | `e_09` | Hinges in beams – calculations | ok |
-| 10 | `e_10` | Internal forces I | ok |
-| 11 | `e_11` | Internal forces III | ok |
-| 12 | `e_12` | Second moment of area | ok |
-| 13 | `e_13` | Normal and bending stress | ok |
+| 9 | `e_09` | Introduction to internal forces and moments | ok |
+| 10 | `e_10` | Internal forces II – 4 exercises with solutions (3, 2, 2, 3 regions) | ok |
+| 11 | `e_11` | Internal forces III – exam practice, 5 tasks without solutions | ok |
+| 12 | `e_12` | Normal and bending stress (Gerüst, noch ohne Inhalt) | ok |
 
 ## Offene Punkte
 
 - [ ] Bilder < 600 px als TikZ neu erzeugen: `e_05/assets/em_s05_ex2_jointC.png`, `em_s05_ex3_jointB.png`, `e_06/assets/em_s06_ex5_jointG.png`
-- [ ] `e_10` Folie 8: Lösungsbild reicht oben bis an das Hochschul-Logo (Überlappung, vom Prüfskript nicht erkannt) – Bild etwas kleiner bzw. tiefer setzen
-- [ ] „Internal forces II“ fehlt noch (siehe `SEMINAR_PLAN.md`, e_14)
+- [ ] `e_09` Folie 8: Lösungsbild reicht oben bis an das Hochschul-Logo (Überlappung, vom Prüfskript nicht erkannt) – Bild etwas kleiner bzw. tiefer setzen
+- [x] 2026-12-08: alter Foliensatz „Hinges – calculations“ (e_09) gestrichen, danach neu nummeriert: e_10→e_09, e_11→e_10, e_12→e_11, e_13→e_12 (Ordner, Seminar- und Aufgabennummern, QR-Links, Pages-Workflow)
+- [ ] Second moment of area hat keinen Foliensatz mehr (e_11 jetzt Prüfungsübung) – einplanen?
+- [ ] Alte Skizzen (e_01–e_09) auf den gemeinsamen Bildstil `figstyle` (Schrift 12 pt, feste Fläche) umstellen
 - [ ] PDFs aller Foliensätze nach `pdf/` bauen (`make pdf S=Engineering_Mechanics`)

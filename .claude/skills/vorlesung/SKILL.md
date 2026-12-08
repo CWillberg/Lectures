@@ -27,7 +27,7 @@ Muster für eine fertige Reihe: `Engineering_Mechanics/` (Seminar-Stil). Pilot: 
 | Befehl | Wirkung |
 |---|---|
 | `make check S=<Reihe> [D=<foliensatz>]` | Bildpfade (inkl. Groß-/Kleinschreibung), Bildauflösung, QR-Ziel, Pages-Workflow, Video-Folien, **Überlauf** (headless Chrome) |
-| `make figs S=… [D=…]` | `assets/*.tex` → PNG (300 dpi); Namen über `% png: a, b` je Seite |
+| `make figs S=… [D=…]` | `assets/*.tex` → PNG (300 dpi); Namen über `% png: a, b` oder `%% PNG: name` vor jedem Bild; warnt bei falscher Bildfläche |
 | `make deck S=… D=…` / `make pdf S=…` | PDF(s) nach `<Reihe>/pdf/` (Videos werden im PDF zum Link-Kasten) |
 | `make check S=… D=… ` + `--online` direkt am Skript | prüft zusätzlich, ob die QR-URL erreichbar ist |
 
@@ -59,6 +59,18 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
 - **Skizzen mit TikZ** (`standalone`, Farben wie EM: `mainblue #001158`, `accent #8592bc`,
   `lightaccent #e7e9f2`). Fotos/Mikroskopie bleiben Rasterbilder. Unscharfe Diagramme/Skizzen
   (< 600 px) als TikZ neu zeichnen.
+- **Einheitliche Schrift und Schriftgröße in allen eigenen Bildern** (TikZ und matplotlib):
+  - TikZ: `\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}` + `\input{figstyle}`
+    (`tools/lecture/figstyle.tex`: Latin Modern Sans 12 pt, Farben, Kraft-/Maß-/Lager-Makros).
+    In Knoten **keine** `\small`, `\large`, `font=…`-Größen.
+  - matplotlib: `import figstyle` (`tools/lecture/figstyle.py`), `figstyle.figure("col")`, `figstyle.save(...)`;
+    keine `fontsize=`-Angaben.
+  - **Feste Bildfläche**, damit die Schrift auf der Folie gleich groß erscheint: jedes Bild endet mit
+    `\figcanvas{half}` (12 × 13,5 cm, für `![bg right fit]`), `{col}` (12 × 8 cm, Bild in einer
+    `.columns`-Spalte), `{full}` (24 × 13,5 cm) oder `{strip}` (24 × 6,75 cm). Zeichnen im Maßstab
+    der Fläche (z. B. Balken ≈ 9 cm), nicht kleiner zeichnen und hochskalieren lassen.
+  - Bilder mit Standardfläche einbinden: `half` nur als `bg right fit` (nicht `bg right:40%`),
+    `col` nur in Spalten. `make figs` warnt, wenn ein Bild größer als seine Fläche ist.
 - **Video = Einzelfolie**: `<!-- _class: video -->`, Überschrift, ein `<iframe src="https://www.youtube.com/embed/ID?start=S">`,
   Quelle. Nichts sonst. Kein `youtu.be`/`watch?v=` im iframe.
 - **QR-Code** auf der Titelfolie zeigt auf `https://cwillberg.github.io/Lectures/<Reihe>/<foliensatz>/`.
