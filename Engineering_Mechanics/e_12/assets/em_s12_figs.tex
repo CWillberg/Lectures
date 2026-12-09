@@ -1,0 +1,159 @@
+% Seminar 12 - Second moment of area. Gemeinsamer Bildstil (figstyle), Fläche half.
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\tikzset{
+  section/.style={fill=lightaccent, draw=mainblue, line width=1.2pt},
+  axisy/.style={-{Stealth[length=2.5mm]}, line width=0.8pt, color=mainblue},
+  centroid/.style={draw=mainblue, fill=white, line width=1pt},
+}
+% Schwerpunkt-Symbol
+\newcommand{\cg}[1]{\draw[centroid] #1 circle (0.14); \fill[mainblue] #1 -- ++(0.14,0) arc (0:90:0.14) -- cycle; \fill[mainblue] #1 -- ++(-0.14,0) arc (180:270:0.14) -- cycle;}
+\begin{document}
+
+%% PNG: em_s12_concept
+\begin{tikzpicture}
+\draw[section] (-1.6,-3) rectangle (1.6,3);
+\fill[accent!80] (-1.6,-1.55) rectangle (1.6,-1.85);
+\draw[mainblue, line width=1.2pt] (-1.6,-3) rectangle (1.6,3);
+\draw[axisy] (-2.6,0) -- (2.8,0) node[right] {$y$};
+\draw[axisy] (0,0) -- (0,-4.0) node[below] {$z$};
+\cg{(0,0)} \node[above left] at (-0.1,0.05) {$S$};
+\draw[guide] (1.6,-1.7) -- (2.4,-1.7);
+\draw[dimline] (2.2,0) -- (2.2,-1.7); \node[right] at (2.25,-0.85) {$z$};
+\draw[accent, line width=0.5pt] (0.9,-1.85) -- (2.6,-3.0) node[right, text=mainblue] {strip $dA$};
+\node at (0,4.0) {$I_y = \displaystyle\int_A z^2\, dA$};
+\node at (0,-5.0) {bending about the $y$-axis};
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_steiner
+\begin{tikzpicture}
+\draw[section] plot[smooth cycle, tension=0.8] coordinates {(-1.8,0.4) (-0.6,1.5) (1.3,1.2) (1.9,-0.2) (0.8,-1.4) (-1.2,-1.1)};
+\cg{(0,0)} \node[above left] at (-0.1,0.05) {$S$};
+\draw[guide] (-3,0) -- (3,0) node[right, text=mainblue] {$y_S$};
+\draw[mainblue, line width=1pt, dashed] (-3,-3) -- (3,-3) node[right] {$y$};
+\draw[dimline] (-2.4,0) -- (-2.4,-3); \node[left] at (-2.45,-1.5) {$a$};
+\node at (1.0,0.45) {$A$, $I_S$};
+\node[align=center] at (0,-4.4) {$I_y = I_S + A\,a^2$};
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_ex1
+\begin{tikzpicture}
+\begin{scope}[scale=0.043]
+% hochkant 40 x 120
+\draw[section] (-20,-60) rectangle (20,60);
+\draw[guide] (-40,0) -- (40,0) node[right, text=mainblue] {$y$};
+\cg{(0,0)}
+\draw[dimline] (-20,-74) -- (20,-74); \node[below] at (0,-75) {$40$};
+\draw[dimline] (-32,-60) -- (-32,60); \node[left] at (-33,0) {$120$};
+\node at (0,80) {(a) upright};
+% flach 120 x 40
+\begin{scope}[shift={(130,0)}]
+\draw[section] (-60,-20) rectangle (60,20);
+\draw[guide] (-72,0) -- (72,0) node[right, text=mainblue] {$y$};
+\cg{(0,0)}
+\draw[dimline] (-60,-34) -- (60,-34); \node[below] at (0,-35) {$120$};
+\draw[dimline] (72,-20) -- (72,20); \node[right] at (73,9) {$40$};
+\node at (0,80) {(b) flat};
+\end{scope}
+\node at (65,-110) {dimensions in mm};
+\end{scope}
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_ex2
+\begin{tikzpicture}
+\begin{scope}[scale=0.055]
+\draw[section] (-50,0) -- (50,0) -- (50,-20) -- (10,-20) -- (10,-100) -- (-10,-100) -- (-10,-20) -- (-50,-20) -- cycle;
+\draw[dimline] (-50,14) -- (50,14); \node[above] at (0,15) {$100$};
+\draw[dimline] (64,0) -- (64,-20); \node[right] at (65,-10) {$20$};
+\draw[dimline] (64,-20) -- (64,-100); \node[right] at (65,-60) {$80$};
+\draw[guide] (50,0) -- (68,0); \draw[guide] (50,-20) -- (68,-20); \draw[guide] (10,-100) -- (68,-100);
+\draw[dimline] (-10,-112) -- (10,-112); \node[below] at (0,-113) {$20$};
+\draw[axisy] (-75,0) -- (-75,-30) node[left] {$z$};
+\node[left] at (-60,6) {top edge};
+\node at (0,-140) {dimensions in mm};
+\end{scope}
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_ex2_sol
+\begin{tikzpicture}
+\begin{scope}[scale=0.055]
+\draw[section] (-50,0) rectangle (50,-20);
+\draw[section] (-10,-20) rectangle (10,-100);
+\node at (-30,-10) {\textcircled{2}};
+\node at (-26,-60) {\textcircled{1}};
+\fill[mainblue] (0,-10) circle (1.2); \fill[mainblue] (0,-60) circle (1.2);
+\draw[guide] (-60,-10) -- (60,-10); \draw[guide] (-60,-60) -- (60,-60);
+\draw[mainblue, line width=1pt] (-70,-32.22) -- (78,-32.22) node[right] {$y_S$};
+\cg{(0,-32.22)} \node[above right] at (1,-31) {$S$};
+% Abstände von der Oberkante
+\draw[guide] (-50,0) -- (-82,0);
+\draw[dimline] (-64,0) -- (-64,-10); \node[left] at (-65,-5) {$10$};
+\draw[dimline] (-78,0) -- (-78,-60); \node[left] at (-79,-45) {$60$};
+% Steiner-Abstände
+\draw[guide] (50,-10) -- (66,-10); \draw[guide] (10,-60) -- (66,-60);
+\draw[dimline] (62,-10) -- (62,-32.22); \node[right] at (63,-21) {$a_2$};
+\draw[dimline] (62,-32.22) -- (62,-60); \node[right] at (63,-46) {$a_1$};
+\node at (0,-118) {$z_S$ measured from the top edge};
+\end{scope}
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_ex3
+\begin{tikzpicture}
+\begin{scope}[scale=0.04]
+\draw[section] (-50,100) -- (50,100) -- (50,90) -- (5,90) -- (5,-90) -- (50,-90) -- (50,-100) -- (-50,-100) -- (-50,-90) -- (-5,-90) -- (-5,90) -- (-50,90) -- cycle;
+\cg{(0,0)} \draw[guide] (-70,0) -- (70,0) node[right, text=mainblue] {$y$};
+\draw[dimline] (-50,116) -- (50,116); \node[above] at (0,117) {$100$};
+\draw[dimline] (-68,-100) -- (-68,100); \node[left] at (-69,0) {$200$};
+\draw[dimline] (66,90) -- (66,100); \node[right] at (67,98) {$10$};
+\draw[guide] (50,90) -- (70,90); \draw[guide] (50,100) -- (70,100);
+\draw[dimline] (-5,-116) -- (5,-116); \node[below] at (0,-117) {$10$};
+\draw[guide] (-5,-100) -- (-5,-120); \draw[guide] (5,-100) -- (5,-120);
+\node at (0,-150) {dimensions in mm};
+\end{scope}
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_ex3_sol
+\begin{tikzpicture}
+\begin{scope}[scale=0.04]
+\draw[section] (-50,-100) rectangle (50,100);
+\fill[white, draw=highlight, line width=1pt, dashed] (-50,-90) rectangle (-5,90);
+\fill[white, draw=highlight, line width=1pt, dashed] (5,-90) rectangle (50,90);
+\node[text=highlight] at (-27.5,0) {$-$}; \node[text=highlight] at (27.5,0) {$-$};
+\cg{(0,0)} \draw[guide] (-70,0) -- (70,0) node[right, text=mainblue] {$y$};
+\draw[dimline] (-50,116) -- (50,116); \node[above] at (0,117) {$100$};
+\draw[dimline] (-68,-100) -- (-68,100); \node[left] at (-69,0) {$200$};
+\draw[dimline] (5,-112) -- (50,-112); \node[below] at (27.5,-113) {$45$};
+\draw[dimline] (64,-90) -- (64,90); \node[right] at (65,40) {$180$};
+\node at (0,-150) {outer rectangle $-$ 2 cut-outs};
+\end{scope}
+\figcanvas{half}
+\end{tikzpicture}
+
+%% PNG: em_s12_ex4
+\begin{tikzpicture}
+\begin{scope}[scale=0.06]
+\draw[section] (0,0) circle (20);
+\cg{(0,0)}
+\draw[dimline] (-20,-32) -- (20,-32); \node[below] at (0,-33) {$d = 40$};
+\draw[guide] (-20,0) -- (-20,-34); \draw[guide] (20,0) -- (20,-34);
+\node at (0,38) {(a) solid};
+\begin{scope}[shift={(85,0)}]
+\draw[section, even odd rule] (0,0) circle (30) (0,0) circle (22.36);
+\cg{(0,0)}
+\draw[dimline] (-30,-44) -- (30,-44); \node[below] at (0,-45) {$D = 60$};
+\draw[guide] (-30,0) -- (-30,-46); \draw[guide] (30,0) -- (30,-46);
+\draw[dimline] (-22.36,0) -- (22.36,0); \node[above] at (8,0.5) {$d_i$};
+\node at (0,38) {(b) tube};
+\end{scope}
+\node at (42,-70) {same area $A$, dimensions in mm};
+\end{scope}
+\figcanvas{half}
+\end{tikzpicture}
+
+\end{document}
