@@ -1,0 +1,39 @@
+% Belüftungselement im Wassertropfen (Evans). Bauen: python3 build.py
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\definecolor{water}{HTML}{d6e9f8}
+\definecolor{rust}{HTML}{a0522d}
+\begin{document}
+\begin{tikzpicture}
+\fill[sample] (-5.6,0) rectangle (5.6,-1.2);
+\node[mainblue] at (3.9,-0.6) {\T{Stahl}{steel}};
+% Tropfen
+\fill[water] (-4.6,0) .. controls (-4.4,2.6) and (4.4,2.6) .. (4.6,0) -- cycle;
+\draw[mainblue, line width=1pt] (-4.6,0) .. controls (-4.4,2.6) and (4.4,2.6) .. (4.6,0);
+\draw[mainblue, line width=1pt] (-5.6,0) -- (5.6,0);
+% Anode Mitte
+\fill[highlight!45] (-1.1,0) rectangle (1.1,-0.3);
+\node[mainblue] at (0,0.55) {$\mathrm{Fe \rightarrow Fe^{2+} + 2e^-}$};
+% Kathoden Rand
+\fill[accent!60] (-4.4,0) rectangle (-3.0,-0.15);
+\fill[accent!60] (3.0,0) rectangle (4.4,-0.15);
+% Rostring
+\fill[rust] (-2.6,0.02) rectangle (-1.6,0.16);
+\fill[rust] (1.6,0.02) rectangle (2.6,0.16);
+% O2 Diffusion
+\foreach \x in {-3.7,3.7} {\draw[force, accent] (\x,2.2) -- (\x,0.9);}
+\node[accent] at (-3.7,2.45) {$\mathrm{O_2}$};
+\node[accent] at (3.7,2.45) {$\mathrm{O_2}$};
+% Elektronen
+\draw[force, highlight] (-1.2,-0.55) -- (-3.6,-0.55);
+\draw[force, highlight] (1.2,-0.55) -- (3.0,-0.55);
+\node[highlight] at (-2.4,-0.85) {$e^-$};
+% Beschriftungen unten
+\node[mainblue, align=center, anchor=north] at (0,-1.35) {\T{Anode: Tropfenmitte, wenig $\mathrm{O_2}$}{anode: centre of drop, little $\mathrm{O_2}$}};
+\node[mainblue, align=center, anchor=north] at (0,-2.0) {\T{Kathode: Tropfenrand, viel $\mathrm{O_2}$}{cathode: edge of drop, plenty of $\mathrm{O_2}$}};
+\node[mainblue, anchor=north] at (0,-2.65) {$\mathrm{O_2 + 2H_2O + 4e^- \rightarrow 4OH^-}$};
+\node[rust, align=center, anchor=north] at (0,-3.3) {\T{Rost (FeOOH) fällt dazwischen aus}{rust (FeOOH) precipitates in between}};
+\figcanvas{col}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,33 @@
+% Galvanisches Element (Daniell). Bauen: python3 build.py
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\definecolor{water}{HTML}{d6e9f8}
+\definecolor{copper}{HTML}{c87533}
+\begin{document}
+\begin{tikzpicture}
+% Becher
+\foreach \x in {-3.2,3.2} {
+  \fill[water] (\x-2,0) rectangle (\x+2,3);
+  \draw[mainblue, line width=1.2pt] (\x-2,3.6) -- (\x-2,0) -- (\x+2,0) -- (\x+2,3.6);}
+% Elektroden
+\fill[accent] (-3.6,0.6) rectangle (-2.8,4.4); \node[mainblue, left] at (-3.65,4.0) {Zn};
+\fill[copper] (2.8,0.6) rectangle (3.6,4.4); \node[mainblue, right] at (3.65,4.0) {Cu};
+% Leitung und Voltmeter
+\draw[mainblue, line width=1pt] (-3.2,4.4) -- (-3.2,5.6) -- (-0.5,5.6);
+\draw[mainblue, line width=1pt] (0.5,5.6) -- (3.2,5.6) -- (3.2,4.4);
+\draw[mainblue, line width=1.2pt, fill=white] (0,5.6) circle (0.5); \node[mainblue] at (0,5.6) {V};
+\draw[force, highlight] (-2.4,6.1) -- (-0.9,6.1); \node[highlight] at (-1.65,6.45) {$e^-$};
+% Salzbrücke
+\draw[accent, line width=7pt] (-1.6,1.6) -- (-1.6,3.9) -- (1.6,3.9) -- (1.6,1.6);
+\node[mainblue, anchor=north] at (0,3.6) {\T{Salzbrücke}{salt bridge}};
+% Lösungen
+\node[mainblue] at (-3.2,0.3) {$\mathrm{ZnSO_4}$};
+\node[mainblue] at (3.2,0.3) {$\mathrm{CuSO_4}$};
+% Reaktionen
+\node[mainblue, align=center, anchor=north] at (-3.2,-0.3) {\T{Anode (Oxidation)}{anode (oxidation)}\\$\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$\\$E^0 = \T{-0{,}76}{-0.76}$ V};
+\node[mainblue, align=center, anchor=north] at (3.2,-0.3) {\T{Kathode (Reduktion)}{cathode (reduction)}\\$\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$\\$E^0 = \T{+0{,}34}{+0.34}$ V};
+\node[highlight, anchor=north] at (0,-2.4) {\T{$U = E^0_\mathrm{Kathode} - E^0_\mathrm{Anode} = 0{,}34 - (-0{,}76) = 1{,}10$ V}{$U = E^0_\mathrm{cathode} - E^0_\mathrm{anode} = 0.34 - (-0.76) = 1.10$ V}};
+\figcanvas{half}
+\end{tikzpicture}
+\end{document}

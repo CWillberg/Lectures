@@ -1,0 +1,36 @@
+% Korrosionselement mit den vier Bedingungen. Bauen: python3 build.py
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\definecolor{water}{HTML}{d6e9f8}
+\tikzset{num/.style={circle, fill=highlight, text=white, inner sep=1.5pt, font=\sffamily\bfseries}}
+\begin{document}
+\begin{tikzpicture}
+% Elektrolyt
+\fill[water] (-5.4,0) rectangle (5.4,2.6);
+\node[mainblue] at (0,2.25) {\T{Elektrolyt (z.\,B. Wasser mit Salz)}{electrolyte (e.g. salt water)}};
+% Metall
+\fill[sample] (-5.4,0) rectangle (5.4,-1.6);
+\draw[mainblue, line width=1pt] (-5.4,0) -- (5.4,0);
+\fill[highlight!35] (-4.2,0) rectangle (-1.6,-0.35);
+\node[mainblue] at (-2.9,-1.0) {\T{Anode (unedel)}{anode (less noble)}};
+\node[mainblue] at (2.9,-1.0) {\T{Kathode (edel)}{cathode (more noble)}};
+% Reaktionen
+\node[mainblue, align=center] at (-2.9,0.75) {$\mathrm{Fe \rightarrow Fe^{2+} + 2\,e^-}$};
+\node[mainblue, align=center] at (2.55,0.75) {$\mathrm{O_2 + 2\,H_2O + 4\,e^- \rightarrow 4\,OH^-}$};
+\draw[force] (-2.9,0.05) -- (-2.9,0.45);
+\draw[force] (2.9,0.45) -- (2.9,0.05);
+% Elektronen im Metall
+\draw[force, highlight] (-1.4,-0.45) -- (1.4,-0.45) node[midway, above] {$e^-$};
+% Ionen im Elektrolyt
+\draw[force, accent] (1.2,1.45) -- (-1.2,1.45) node[midway, above] {$\mathrm{OH^-}$};
+% Nummern
+\node[num] at (-4.9,-0.6) {1};
+\node[num] at (4.9,-0.6) {2};
+\node[num] at (0,-1.25) {3};
+\node[num] at (-4.9,1.45) {4};
+\node[mainblue, align=left, anchor=north west] at (-5.4,-1.9)
+  {\T{1 Anode \quad 2 Kathode \quad 4 Elektrolyt (Ionenleitung)\\3 elektronenleitende Verbindung (Metall)}{1 anode \quad 2 cathode \quad 4 electrolyte (ionic conduction)\\3 electronic connection (metal)}};
+\figcanvas{col}
+\end{tikzpicture}
+\end{document}

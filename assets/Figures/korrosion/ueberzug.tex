@@ -1,0 +1,33 @@
+% Verletzter Überzug: Zink (unedler) vs. Zinn/Nickel (edler) auf Stahl. Bauen: python3 build.py
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\definecolor{water}{HTML}{d6e9f8}
+\definecolor{zinc}{HTML}{9aa7c7}
+\definecolor{tin}{HTML}{e0c070}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\panel}[6]{% x-shift, Überzugfarbe, Titel, Name, was löst sich, Ergebnis
+\begin{scope}[shift={(#1,0)}]
+  \node[mainblue] at (0,3.0) {#3};
+  \fill[water] (-5,0) rectangle (5,2.4);
+  \node[mainblue] at (-3.2,2.0) {\T{Feuchtigkeit}{moisture}};
+  \fill[sample] (-5,-1.8) rectangle (5,0);
+  \node[mainblue] at (3.6,-1.3) {\T{Stahl}{steel}};
+  \fill[#2] (-5,0) rectangle (-0.6,0.5); \fill[#2] (0.6,0) rectangle (5,0.5);
+  \node[mainblue] at (-3.0,0.25) {#4}; \node[mainblue] at (3.0,0.25) {#4};
+  \node[mainblue, align=center, anchor=north] at (0,-2.1) {#5\\#6};
+\end{scope}}
+% links: Zink
+\panel{-5.6}{zinc}{\T{Zink auf Stahl (Zn unedler)}{zinc on steel (Zn less noble)}}{Zn}{\T{Zink löst sich an den Kanten auf,}{zinc dissolves at the edges,}}{\T{der Stahl im Riss bleibt geschützt}{the steel in the scratch stays protected}}
+\fill[highlight!60] (-6.6,0.5) rectangle (-6.2,0.15); \fill[highlight!60] (-5.0,0.5) rectangle (-4.6,0.15);
+\draw[force, highlight] (-6.4,0.6) -- (-6.4,1.4); \draw[force, highlight] (-4.8,0.6) -- (-4.8,1.4);
+\node[highlight] at (-5.6,1.65) {$\mathrm{Zn \rightarrow Zn^{2+}}$};
+% rechts: Zinn
+\panel{5.6}{tin}{\T{Zinn oder Nickel auf Stahl (edler)}{tin or nickel on steel (more noble)}}{Sn, Ni}{\T{Stahl im Riss wird Anode:}{steel in the scratch becomes the anode:}}{\T{kleine Anode, große Kathode $\Rightarrow$ Lochfraß}{small anode, large cathode $\Rightarrow$ pitting}}
+\fill[highlight!60] (5.0,0) .. controls (5.0,-0.9) and (6.2,-0.9) .. (6.2,0) -- cycle;
+\draw[force, highlight] (5.6,-0.2) -- (5.6,1.4);
+\node[highlight] at (5.6,1.65) {$\mathrm{Fe \rightarrow Fe^{2+}}$};
+\figcanvas{strip}
+\end{tikzpicture}
+\end{document}
