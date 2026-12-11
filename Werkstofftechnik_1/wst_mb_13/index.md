@@ -2,506 +2,304 @@
 marp: true
 
 theme: h2
-header: 'Faserverbundwerkstoffe'
+header: 'Nachhaltigkeit'
 footer: ''
 
-title: Vorlesung Faserverbundwerkstoffe
+title: Vorlesung Nachhaltigkeit
 author: Christian Willberg
 ---
 
-
-
-
 <style>
-.container{
-  display: flex;
-  }
-.col{
-  flex: 1;
-  }
+footer { font-size: 14px; color: #888; text-align: right; }
+img[alt="ORCID"] { height: 15px !important; width: auto !important; vertical-align: top !important; display: inline !important; margin: 0 !important; }
 </style>
 
-<style scoped>
-.column-container {
-    display: flex;
-    flex-direction: row;
-}
+## Vorlesung Werkstofftechnik - Nachhaltigkeit
 
-.column {
-    flex: 1;
-    padding: 0 20px; /* Platzierung der Spalten */
-}
+<!-- _class: cols-2 -->
 
-.centered-image {
-    display: block;
-    margin: 0 auto;
-}
-</style>
+<div class="ldiv">
 
-<style>
-footer {
-    font-size: 14px; /* Ändere die Schriftgröße des Footers */
-    color: #888; /* Ändere die Farbe des Footers */
-    text-align: right; /* Ändere die Ausrichtung des Footers */
-}
-img[alt="ORCID"] {
-    height: 15px !important;
-    width: auto !important;
-    vertical-align: top !important;
-    display: inline !important;
-    margin: 0 !important;
-}
-</style>
-
-
-## Vorlesung Werkstofftechnik - Faserverbundwerkstoffe
-Prof. Dr.-Ing.  Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
-
-![bg right](../../assets/Figures/FKV_struktur.png)
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 
 Kontakt: christian.willberg@h2.de
 
+</div>
+<div class="rimg">
+
+<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Werkstofftechnik_1/wst_mb_13/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
+     style="height:300px;width:auto;background-color:transparent;">
+
+</div>
 
 ---
-
-![bg fit](../../assets/Figures/FKV_Beispiele.png)
 
 <!--paginate: true-->
 
----
+# Lernziele
 
+<div class="kasten">
 
-## Was ist ein Faserkunstoffverbund (FKV)
+- den Lebenszyklus eines Bauteils beschreiben und die Phasen einer Ökobilanz nennen
+- CO₂-Fußabdruck und Recyclingfähigkeit wichtiger Werkstoffe einordnen
+- Werkstoffe nach CO₂ **pro Funktion** statt pro Kilogramm vergleichen
+- abschätzen, wann sich Leichtbau über die Nutzungsphase lohnt
+- Regeln für recyclinggerechtes Konstruieren anwenden
 
-- Mehrphasen- oder Mischwerkstoff im Allgemeinen bestehend aus zwei Hauptkomponenten (Faser und Matrix)
-- Der Gesamtwerkstoff hat höherwertige Eigenschaften als jede der beiden beteiligten Komponenten alleine
-- Material und seine Eigenschaften entstehen in der Fertigung 
-![bg right 70%](https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Werkstofftechnik_1/wst_mb_13/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png)
-
----
-
-## Fokus von Industrien
-
-- Luft- und Raumfahrt
-  - Gutes Festigkeits/Steifigkeits – Gewichtsverhältnis
-  - Schaden-, Korrosionsstoleranz 
-  - Wartbarkeit / Reparierbarkeit
-- Bauwesen
-  - Widerstand gegen Umwelteinflüsse und Korrosion
-  - Langlebigkeit
+</div>
 
 ---
 
-- Schifffahrt
-  - Salzwasser
-  - Schlagschäden
-  - Lange Lebendauer
-- Landtransportsysteme
-  - Kosten
-  - Einfache Fertigbarkeit
-- Weitere Anwendungen
-  - Dichtheit
-  - …
+## Warum Nachhaltigkeit ein Werkstoffthema ist
 
+- Die Herstellung von Werkstoffen verursacht einen großen Teil der weltweiten Treibhausgasemissionen:
+  - **Stahl** rund 7 … 9 %
+  - **Zement** rund 7 … 8 %
+  - **Aluminium** rund 2 %
+- Rohstoffe sind begrenzt, manche sind **kritisch** (Versorgungsrisiko)
+- Gesetze und Kunden verlangen Nachweise: Ökobilanz, CO₂-Bilanz, Recyclingquote
 
+<div class="merke">
 
+Die Werkstoffwahl in der Konstruktion legt einen großen Teil der Umweltwirkung eines Produkts fest - später ist sie kaum noch zu ändern.
 
----
+</div>
 
-## Komponenten von Faserkunstoffverbunde 
-
-**Matrix – bindende Komponente**
-Formgebend
-Schutz und Stabilisierung der Fasern
-Spannungen an die Fasern übertragen
-![bg right 75%](../../assets/Figures/FKV_struktur.png)
+<div class="quelle">Quellen: worldsteel association; International Energy Agency (IEA); International Aluminium Institute (IAI) - Anteile gerundet</div>
 
 ---
 
-## Komponenten von Faserkunstoffverbunde 
+## Lebenszyklus eines Bauteils
 
-**Faser – verstärkende Komponente**
-Lasttragend da hohe Steifigkeit und/oder Festigkeit bei geringem Gewicht
-Begrenzte thermische Dehnung
-Weitere Bestandteile (optional)
-Faserbeschichtungen
-Füllstoffe
-Beimischung anderer Fasertypen
+![bg right fit](../../assets/Figures/nachhaltigkeit/lebenszyklus_de.png)
 
-![bg right 75%](../../assets/Figures/FKV_struktur.png)
-
----
-
-## Ausgangswerkstoffe - Faser
-
-- Kurzfasern
-  - Wirre Anordnung (geringe Anistropie)
-  - Oft recyclete Fasern
-- Langfasern
-  - Mehrere Millimeter - einige Centimeter Länge
-  - Geringere Anforderung bei Verarbeitung und Lagerung
-
-
-
-![bg right 35%](https://balticcarbon.de/wp-content/uploads/1-4.jpg)
-![bg vertical 35%](https://shop.flachs.de/wp-content/uploads/sites/2/2013/05/LangflachsGebleichZopfShop.jpg)
-![bg vertical 35%](https://img.directindustry.de/images_di/photo-mg/193131-12102231.jpg)
+- **Rohstoff → Werkstoff → Fertigung → Nutzung → Lebensende**
+- jede Phase verbraucht Energie und verursacht Emissionen
+- es dominiert je nach Produkt:
+  - Brücke, Gebäude: **Herstellung**
+  - Auto, Flugzeug: **Nutzung**
+- Kreisläufe: wiederverwenden, aufarbeiten, recyceln
 
 ---
 
+## Ökobilanz (LCA) nach DIN EN ISO 14040/14044
 
+1. **Ziel und Untersuchungsrahmen** - funktionelle Einheit, Systemgrenzen (z. B. „cradle to gate“ oder „cradle to grave“)
+2. **Sachbilanz** - alle Stoff- und Energieflüsse aufnehmen
+3. **Wirkungsabschätzung** - Wirkungskategorien, z. B.
+   - Treibhauspotenzial (GWP) in kg CO₂-Äquivalent
+   - Primärenergiebedarf, Wasserverbrauch, Versauerung
+4. **Auswertung** - Schwachstellen, Vergleich von Varianten
 
-## Ausgangswerkstoffe - Faser
+<div class="hinweis">
 
+**Funktionelle Einheit:** verglichen wird immer dieselbe **Funktion** (z. B. „ein Träger, der 10 kN trägt“), nicht dieselbe Masse.
 
-- Endlosfasern
-  - Hohe Festigkeiten und Steifigkeiten
-  - Höhere Anforderung bei Verarbeitung und Lagerung
-
-
-![bg right 35%](https://balticcarbon.de/wp-content/uploads/1-4.jpg)
-![bg vertical 35%](https://shop.flachs.de/wp-content/uploads/sites/2/2013/05/LangflachsGebleichZopfShop.jpg)
-![bg vertical 35%](https://img.directindustry.de/images_di/photo-mg/193131-12102231.jpg)
-
----
-
-## Ausgangswerkstoffe - Faser
-
-- Naturfasern: Haare, Wolle, Seide, Baumwolle, Flachs, Sisal, Hanf, Jute, Ramie, Bananenfasern ...
-- Organische Fasern: Polyethylen (PE), Polypropylen (PP), Polyamid (PA), Polyester (PES), Polyacrylnitril (PAN), Aramid, Kohlenstoff ...
-- Anorganische Fasern: Glas, Basalt, Quarz, SiC, Al2O3, Bor, ...
-- Metallfasern aus: Stahl, Aluminium, Kupfer, Nickel, Beryllium, Wolfram ...
-![h:230](../../assets/Figures/faservergleich.png)
+</div>
 
 ---
 
-## Glasfaser
+## CO₂-Fußabdruck von Werkstoffen
 
-**Vorteile**
-hohe Längs-Zug- sowie die hohe Längs-Druckfestigkeit
-Eine hohe Bruchdehnung
-aufgrund der niedrigen Fasersteifigkeit gute Drapierbarkeit, auch um enge Radien
-die vollkommene Unbrennbarkeit
-die sehr geringe Feuchtigkeitsaufnahme
+![bg right fit](../../assets/Figures/nachhaltigkeit/co2_werkstoffe_de.png)
 
+- Werte gelten **bis zum Werkstor** (Herstellung, ohne Nutzung)
+- große Bandbreite: Strommix, Verfahren, Recyclinganteil
+- **Recycling** senkt ihn stark: Aluminium rund 95 % weniger Energie, Stahl aus Schrott etwa ein Viertel der Emissionen
 
-![bg right fit](https://plasticker.de/images/news/11441_f.03.jpg)
+<div class="quelle">Richtwerte nach M. F. Ashby: Materials and the Environment, 3. Aufl. 2021; worldsteel; IAI</div>
 
 ---
 
-## Glasfaser
+## Recycling der Werkstoffgruppen
 
-**Vorteile**
-
-die gute chemische und mikrobiologische Widerstandsfähigkeit. 
-Kosten
-**Nachteile**
-der für viele Strukturbauteile zu niedrige Elastizitätsmodul der Glasfaser
-Glasfasern sind unverrottbar (Vor- und Nachteil)
-
-![bg right fit](https://plasticker.de/images/news/11441_f.03.jpg)
+| Werkstoff | Recycling | Grenzen |
+|---|---|---|
+| Stahl, Aluminium, Kupfer | nahezu beliebig oft, ohne Eigenschaftsverlust | Begleitelemente (z. B. Cu im Stahlschrott), Legierungsvielfalt |
+| Thermoplaste | einschmelzen und neu formen | Abbau der Ketten, Vermischung → oft **Downcycling** |
+| Duroplaste, Elastomere | nicht schmelzbar | meist nur zerkleinern oder energetisch nutzen |
+| Faserverbunde (CFK, GFK) | Fasern zurückgewinnen (Pyrolyse, Solvolyse) | Fasern werden kürzer, aufwendig |
+| Keramik, Glas | Glas gut, technische Keramik kaum | Sortenreinheit |
 
 ---
 
-## Kohlefaser (C-Faser)
+## Kreislaufwirtschaft
 
-**Vorteil**
-C-Fasern sind sehr leicht, ihre Dichte ($\rho_𝑓 \approx 1.8 g/cm^3$) liegt deutlich unter derjenigen von Glasfasern ($\rho_𝑓 \approx 2.54 g/cm^3$). 
-extrem hohe Festigkeiten und sehr hohe Elastizitätsmoduln
-beide mechanischen Größen sind zudem in weiten Bereichen bei der Herstellung der Fasern einstellbar
-Exzellente Ermüdungsfestigkeit
+**Abfallhierarchie** (Kreislaufwirtschaftsgesetz, § 6 KrWG) - in dieser Rangfolge:
 
-![bg right fit](https://airbus-h.assetsadobe2.com/is/image/content/dam/products-and-solutions/structure/A350_forward_fuselage.jpg?wid=1920&fit=fit,1&qlt=85,0)
+1. **Vermeidung**
+2. Vorbereitung zur **Wiederverwendung**
+3. **Recycling**
+4. sonstige Verwertung, z. B. energetisch
+5. **Beseitigung**
 
----
+<div class="merke">
 
-**Nachteile**
-Geringere Druckfestigkeit in Faserrichtung
-Schlechtere Drapierbarkeit
-Kosten
-Elastizitätsmoduln in Faserlängs- und Querrichtung unterscheiden sich um eine Größenordnung (Vor- und Nachteil)
+Recycling ist nicht die beste Lösung, sondern erst Stufe 3. Ein Bauteil, das länger hält oder wiederverwendet wird, spart mehr als jedes Recycling.
 
-![bg right fit](https://airbus-h.assetsadobe2.com/is/image/content/dam/products-and-solutions/structure/A350_forward_fuselage.jpg?wid=1920&fit=fit,1&qlt=85,0)
+</div>
 
 ---
 
-![bg fit](https://cdn1.vogel.de/unsafe/fit-in/1000x0/images.vogel.de/vogelonline/bdb/320000/320032/original.jpg)
+## Werkstoffwahl: CO₂ pro Funktion
+
+Beispiel: Zugstab mit vorgegebener **Steifigkeit** (Kraft $F$, Länge $L$, zulässige Verlängerung $\Delta L$)
+
+$$A = \frac{F\,L}{E\,\Delta L} \qquad m = \rho\,A\,L \qquad m_{CO_2} = c\cdot m$$
+
+Damit ist der CO₂-Fußabdruck des Stabs
+
+$$m_{CO_2} = \frac{F\,L^2}{\Delta L}\cdot\frac{\rho\, c}{E}$$
+
+<div class="merke">
+
+Der **Werkstoffkennwert** $\rho\,c/E$ entscheidet - nicht $c$ allein. Ein Werkstoff mit hohem CO₂ pro kg kann pro Funktion gut abschneiden, wenn er sehr steif und leicht ist.
+
+</div>
 
 ---
 
-## Matrixmaterialien
-- Faserverbundwerkstoffe können als Matrix auch Metalle, Beton, usw. haben
-![](https://www.bau-linke.de/wp-content/uploads/2019/02/AdobeStock_195047858-870x436.jpeg)
----
+## Aufgabe 1: Zugstab
 
+<div class="aufgabe">
 
-## Ausgangswerkstoffe FKV - Matrix
+Ein Zugstab ($L = 2\ \text{m}$) überträgt $F = 10\ \text{kN}$ und darf sich höchstens um $\Delta L = 1\ \text{mm}$ verlängern.
 
-**Duroplastische Reaktionsharze**
-- Epoxidharze, Phenolharze, Polyesterharze, Vinylesterharze, …
-- Werden mit Reaktionsmittel für die Aushärtung gemischt
-- Vorimprägnierte Fasern -> Prepregs
-- Exotherm und volumenändernd beim Aushärten
-**Thermoplaste**
-- Polypropylen, Polyamid, Polyarylensulfide, …
-- Schmelzen bei einer bestimmten Temperatur (55 °C – 155 °C)
-- Teuer aber Recyclebar
-- Schwieriger zu handhaben
+| Werkstoff | $E$ in GPa | $\rho$ in kg/m³ | $c$ in kg CO₂/kg |
+|---|---|---|---|
+| Stahl (Hochofenroute) | 210 | 7850 | 2,0 |
+| Aluminium primär / recycelt | 70 | 2700 | 12 / 0,8 |
+| CFK | 120 | 1550 | 25 |
+| Bauholz (in Faserrichtung) | 11 | 500 | 0,4 |
+
+Berechne für jeden Werkstoff Querschnitt, Masse und CO₂-Fußabdruck. Welcher Werkstoff ist am günstigsten?
+
+</div>
 
 ---
 
-## Verbund schematisch
-**Symmetrien**
-- Transversale Isotropie (Eigenschaften in 2 und 3 Richtung sind gleich)
-- Orthotropie
-- Anisotropie
-**Faservolumenanteil $𝜑$**
-Errechnet sich aus Mischungsregel
-$𝜌= 𝜑𝜌_𝑓+(1- 𝜑) 𝜌_𝑚$
-Steifigkeiten und Festigkeiten
+## Lösung Aufgabe 1
 
-![bg right fit](../../assets/Figures/FKV_eigenschaften.png)
+<div class="loesung">
 
----
+$A = F L / (E\,\Delta L)$, $\ m = \rho A L$, $\ m_{CO_2} = c\,m$
 
-![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
+| Werkstoff | $A$ in mm² | $m$ in kg | $m_{CO_2}$ in kg |
+|---|---|---|---|
+| Stahl | 95 | 1,50 | 3,0 |
+| Aluminium primär | 286 | 1,54 | 18,5 |
+| Aluminium recycelt | 286 | 1,54 | 1,2 |
+| CFK | 167 | 0,52 | 12,9 |
+| Bauholz | 1818 | 1,82 | 0,7 |
 
----
+</div>
 
-## Fertigung
-Wahl des Verfahrens hängt ab von
-- Der konkreten Anwendung
-- Einsatzbedingungen
-- Grundmaterial (Faser, Matrix)
-- Stückzahl
-- Kosten
-- Betriebsicherheit
-- …
+Am leichtesten ist CFK, am klimafreundlichsten Holz und recyceltes Aluminium. Primäraluminium ist **15-mal** schlechter als recyceltes.
 
 ---
 
-## Fertigung - Verfahrensschritte
-- Erstellen von Formwerkzeugen
-- Zuschnitt und Ablage von Vorprodukten
-- Aushärtung des Harzsystems
-- Nachbearbeitung des Bauteils
+## Leichtbau und Nutzungsphase
+
+- In Fahrzeugen spart jedes Kilogramm weniger **Kraftstoff bzw. Strom** - über die ganze Laufleistung
+- Faustwert Pkw mit Verbrennungsmotor: **etwa 0,3 … 0,5 l pro 100 km je 100 kg** Masse
+- 1 l Benzin verursacht beim Verbrennen etwa **2,4 kg CO₂**
+- Leichtbau mit „CO₂-teuren“ Werkstoffen (Primäraluminium, CFK) lohnt sich erst nach einer **Amortisationsstrecke**
+
+<div class="hinweis">
+
+Beim Elektroauto hängt die Einsparung stark vom Strommix ab - die Herstellungsphase wird dadurch **wichtiger**.
+
+</div>
 
 ---
 
-## Formwerkzeug / Faserablage
+## Aufgabe 2: Motorhaube aus Aluminium?
 
-- Gips
-- Kunststoff
-- Metallen
-- Faserverbunden
-- Thermaldehnung sollte kompatibel
+<div class="aufgabe">
 
-![bg  right fit](../../assets/Figures/formwerkzeug.png)
-![bg  vertical fit](https://leichtbau.dlr.de/wp-content/uploads/2023/06/Instrumentierung-1-1072x536.jpg)
+Eine Motorhaube aus Stahl (15 kg) soll durch eine aus Aluminium (8 kg) ersetzt werden.
 
----
-## Halbzeuge
+- CO₂ der Werkstoffe: Stahl 2,0 kg/kg, Aluminium primär 12 kg/kg, recycelt 0,8 kg/kg
+- Kraftstoffeinsparung: 0,35 l pro 100 km je 100 kg, 2,4 kg CO₂ je Liter
+- Laufleistung des Fahrzeugs: 200 000 km
 
-- Handhabbarkeit
-- Verringerung der Fertigungstiefe
-- Erhöhung der Qualität
-- Beispiele:
-  - Gewebe
-  - Gelege
-  - Fliese, Matten
-  - Kernmaterialien
-  - Flechtschläuche
-  - …
+a) Mehr- oder Minderemission bei der Herstellung?
+b) Nach welcher Strecke ist die Aluminiumhaube (primär) im Vorteil?
+c) Wie sieht es mit recyceltem Aluminium aus?
 
-![bg right 90%](../../assets/Figures/gewebearten.png)
-![bg  80%](../../assets/Figures/honeycomb.png)
+</div>
 
 ---
 
-## Fertigung
-Manuell
-Faserablage
-Handlaminieren
-…
-Wickeln
-Spritzverfahren
-Pultrusion
-Pressen
-RTM (Resin Transfer Moulding) Verfahren
-Automatisierte Faserablageverfahren
-…
+## Lösung Aufgabe 2
 
-![bg right 90%](../../assets/Figures/manuell_ablage.png)
+<div class="loesung">
 
----
+a) Stahl: $15 \cdot 2{,}0 = 30\ \text{kg}$ CO₂, Aluminium primär: $8 \cdot 12 = 96\ \text{kg}$ → **66 kg mehr**
 
+b) Einsparung: $7\ \text{kg} \to 0{,}35 \cdot \tfrac{7}{100} = 0{,}0245\ \text{l}/100\ \text{km}$, also $0{,}059\ \text{kg CO}_2$ je 100 km
 
-## Fertigung
-Manuell
-Faserablage
-Handlaminieren
-…
+$$s = \frac{66\ \text{kg}}{0{,}059\ \text{kg}/100\ \text{km}} \approx 112\,000\ \text{km}$$
 
+über 200 000 km: Vorteil rund 52 kg CO₂
 
-![bg right 90%](../../assets/Figures/manuell_ablage.png)
+c) recycelt: $8 \cdot 0{,}8 = 6{,}4\ \text{kg}$ - schon bei der Herstellung **besser** als Stahl
+
+</div>
 
 ---
 
+## Kritische Rohstoffe
 
-## Fertigung
-Manuell
-Faserablage
-Handlaminieren
-Wickeln
-Spritzverfahren
-Pultrusion
-Pressen
-...
+- Die EU führt eine Liste **kritischer Rohstoffe**: hohe wirtschaftliche Bedeutung, hohes Versorgungsrisiko
+- Beispiele aus der Werkstofftechnik:
+  - **Magnesium** (Leichtbau, Legierungselement im Aluminium)
+  - **Kobalt, Wolfram** (Hartmetalle, Superlegierungen)
+  - **Seltene Erden** (Permanentmagnete)
+  - **Lithium, Naturgraphit** (Batterien)
+- Gegenmaßnahmen: sparsamer Einsatz, Substitution, Recycling, Rückgewinnung aus Altprodukten
 
-![bg right 90%](../../assets/Figures/wickeln.png)
-
----
-
-
-## Fertigung
-
-Manuell
-Faserablage
-Handlaminieren
-Wickeln
-Spritzverfahren
-Pultrusion
-Pressen
-RTM (Resin Transfer Moulding) Verfahren
-...
-
-
-![bg right 90%](../../assets/Figures/autoklav.png)
+<div class="quelle">Quelle: Europäische Kommission, Liste kritischer Rohstoffe (Critical Raw Materials Act, 2024)</div>
 
 ---
 
+## Recyclinggerecht konstruieren
 
-## Fertigung
-Manuell
-Faserablage
-Handlaminieren
-Wickeln
-Spritzverfahren
-Pultrusion
-Pressen
-RTM (Resin Transfer Moulding) Verfahren
-Automatisierte Faserablageverfahren
-…
-
-![bg right 90%](../../assets/Figures/afp.png)
+- **wenige, sortenreine Werkstoffe** - Werkstoffvielfalt vermeiden
+- **lösbare Verbindungen** (Schrauben, Clips) statt Kleben und Verbundbauweise, wo möglich
+- Kunststoffe **kennzeichnen** (z. B. `>PP<` nach DIN EN ISO 11469)
+- unverträgliche Paarungen vermeiden, z. B. Kupfer in Stahlbauteilen, Stahleinleger in Aluminiumguss
+- Demontage mitdenken: Zugänglichkeit, Standardwerkzeug
+- **Lebensdauer** verlängern: Korrosionsschutz, Verschleißteile austauschbar, reparierbar
 
 ---
 
-## Schäden in Faserverbunden
-Nach Heslehurst können 52 Fehlertypen kategorisiert werden 
-  - Einteilung nach Auftreten im Lebenszyklus
-        - Materialprozess – Fehler die bei der Bereitstellung der Teilbestandteile auftreten
-        - Komponentenfertigung – Fehler während der Kompositfertigung, welche während der Ablage, Aushärtung, Bearbeitung oder der Assemblierung auftreten
-        - In-service Nutzung – im Betrieb auftretende Schäden
-  - Einteilung nach Größe
-      - Mikroskopisch 
-      - Makroskopisch
+## Aktuelle Entwicklungen
+
+- **Grüner Stahl:** Direktreduktion mit Wasserstoff statt Hochofen, danach Elektrolichtbogenofen
+- **Aluminium** mit Strom aus erneuerbaren Quellen und hohem Recyclinganteil
+- **Naturfasern und biobasierte Kunststoffe** (z. B. Flachs, PLA) - nicht automatisch besser, Ökobilanz nötig
+- **CFK-Recycling** und Wiederverwendung von Fasern
+- **Regulierung:** EU-Ökodesign-Verordnung mit digitalem Produktpass, CO₂-Grenzausgleich (CBAM) für Stahl und Aluminium
 
 ---
 
-## Delaminationen
-- eine der häufigsten Schädigungen
-- hohe interlaminare Spannungen durch 
-- Querkontraktionseffekte
-- Unterschiedliche Wärmedehnungen
-- Kanten (Geometrie, Mikrorisse, Poren)
-- Trennfolien
+## Zusammenfassung
 
-
-![bg right fit](../../assets/Figures/delamination.png)
+- Werkstoffherstellung ist ein großer Emissionstreiber - Stahl, Zement, Aluminium
+- Ökobilanz nach ISO 14040/14044: immer auf eine **funktionelle Einheit** beziehen
+- Recycling spart viel, steht aber erst an Stelle 3 der Abfallhierarchie
+- Werkstoffe nach CO₂ **pro Funktion** vergleichen, z. B. $\rho\,c/E$ für steife Zugstäbe
+- Leichtbau lohnt sich über die Nutzungsphase - mit Amortisationsstrecke
+- Konstruktion entscheidet über Recyclingfähigkeit und Lebensdauer
 
 ---
 
-## Delaminationen
+## Kontrollfragen
 
-- Verschmutzungen
-- Trennung zwischen zwei Lagen – interlaminarer Riss
-- Feuchteeintritt
-- Lebensdauerreduktion
-- Stabilität
-
-![bg right fit](../../assets/Figures/delamination.png)
-
----
-
-## Ablösungen
-
-- Schlechte Prozesskontrolle
-- Schlechte Passung
-- Durch eintretenden Trennfilm
-- Schlechte Oberflächenbehandlung (Verschmutzung, etc.)
-- Relevant bei Kernanbindung und Verklebung von Komponenten
-
-![bg right fit](../../assets/Figures/abloesung_klebung.png)
-
----
-
-
-## Fehler an Verbindungsbohrungen
-
-- Zu starkes Anziehen von Schrauben 
-Oberflächenschädigung
-- Lokale Beschädigung der ersten Lage
-- Austrittsschäden bei Bohrungen
-- Meist Splitterungen und lokale Delaminationen
-- Splitter können bei Bohrungen zwischen zwei Komponenten verbleiben
-
-![bg right fit](../../assets/Figures/Bohrungen.png)
-
----
-
-## Porosität
-
-
-- Schlechte Material- und Prozesskontrolle
-- Überaltertes Material
-- Feuchtigkeit im Prepreg 
-- Fehlfunktion im Autoklav
-
-
-
-![bg right fit](../../assets/Figures/Poren.png)
-
----
-
-## Porosität
-
-
-
-- Verschlechtert die Lageneigenschaften
-- Auswirkung auf die Ermüdungslebens-dauer
-- Konzentrationen von Poren wichtiger als Größe
-- Wirkt sich auf die Dichtheit aus
-
-
-![bg right fit](../../assets/Figures/Poren.png)
-
----
-
-## Vor- und Nachteile 
-**Vorteile**
-- Spezifische Materialeigenschaften
-- Weitgehend elastisches Verhalten
-- Hohe Festigkeiten und Steifigkeiten in Faserrichtung
-- „maßgeschneidertes“ Material
-- Alterung- und Korrosionsbeständigkeit
-
----
-## Vor- und Nachteile
-**Nachteile**
-- Variantenreichtum
-- Geringe Zugfestigkeit senkrecht zur Faser
-- Schwierige Prüfung
-- Recyclebarkeit
-- Spezifische Materialeigenschaften und Verarbeitungsverfahren
-
+1. Nenne die vier Phasen einer Ökobilanz.
+2. Warum vergleicht man Werkstoffe nicht pro Kilogramm, sondern pro Funktion?
+3. Warum ist recyceltes Aluminium so viel günstiger als Primäraluminium?
+4. Welche Stufen hat die Abfallhierarchie des Kreislaufwirtschaftsgesetzes?
+5. Wann lohnt sich Leichtbau mit CFK in einem Fahrzeug?
+6. Nenne drei Regeln für recyclinggerechtes Konstruieren.

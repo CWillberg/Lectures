@@ -25,6 +25,9 @@ Werkstoff-Teile weitgehend identisch mit `Werkstofftechnik_1/` – Korrekturen d
 | 15 | `mti_ft_15` | Wiederholung (*Doppel zu 14?*) | – |
 | 16 | `mti_ft_16` | Beschichten | 9 × Bildauflösung |
 | 17 | `mti_ft_17` | Seminar Schadensfall Aloha 243 | – |
+| 18 | `mti_ft_18` | Nachhaltigkeit (neu 2026-12-11, gleicher Inhalt wie `Werkstofftechnik_1/wst_mb_13`) | – |
+
+ZfP ist in MTI keine eigene Vorlesung (Teil von `mti_ft_11`) – dort war keine Änderung nötig.
 
 ## Offene Punkte
 

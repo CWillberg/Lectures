@@ -1,4 +1,4 @@
-# Erzeugt die Diagramme fuer MTI 11 - Werkstoffpruefung
+# Erzeugt die Diagramme fuer Werkstoffpruefung (MTI 11, WST 09)
 # Aufruf: python3 gen_figs.py (im Ordner assets)
 import numpy as np, matplotlib
 matplotlib.use("Agg")

@@ -1,0 +1,27 @@
+% Lebenszyklus eines Bauteils mit Kreislauf-Schleifen. Bauen: python3 build.py
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\ifdefined\EN \newcommand{\T}[2]{#2} \else \newcommand{\T}[2]{#1} \fi
+\tikzset{stage/.style={fill=lightaccent, draw=mainblue, line width=1pt, rounded corners=3pt,
+  minimum width=4.2cm, minimum height=1.05cm, align=center},
+  flow/.style={-{Stealth[length=3mm]}, line width=1.3pt, mainblue},
+  loop/.style={-{Stealth[length=2.6mm]}, line width=1.1pt, highlight, dashed}}
+\begin{document}
+\begin{tikzpicture}
+\node[stage] (r) at (0,5.2) {\T{Rohstoffgewinnung}{raw material extraction}};
+\node[stage] (w) at (0,3.2) {\T{Werkstoffherstellung}{material production}};
+\node[stage] (f) at (0,1.2) {\T{Fertigung}{manufacturing}};
+\node[stage] (n) at (0,-0.8) {\T{Nutzung}{use phase}};
+\node[stage] (e) at (0,-2.8) {\T{Lebensende}{end of life}};
+\foreach \a/\b in {r/w,w/f,f/n,n/e} \draw[flow] (\a) -- (\b);
+\draw[loop] ($(e.east)+(0,0.15)$) -- ++(0.5,0) |- (n.east);
+\draw[loop] (e.east) -- ++(1.0,0) |- (f.east);
+\draw[loop] ($(e.east)+(0,-0.15)$) -- ++(1.5,0) |- (w.east);
+\node[right, text=highlight] at ($(n.east)+(1.65,0)$) {\T{wiederverwenden}{reuse}};
+\node[right, text=highlight] at ($(f.east)+(1.65,0)$) {\T{aufarbeiten}{remanufacture}};
+\node[right, text=highlight] at ($(w.east)+(1.65,0)$) {\T{recyceln}{recycle}};
+\draw[flow, accent] (e.south) -- ++(0,-0.9) node[below, text=accent] {\T{Verbrennung, Deponie}{incineration, landfill}};
+\node[accent, align=center] at (0,7.0) {\T{Energie und Emissionen in jeder Phase}{energy and emissions in every phase}};
+\figcanvas{half}
+\end{tikzpicture}
+\end{document}

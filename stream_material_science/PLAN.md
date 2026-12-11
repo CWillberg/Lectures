@@ -16,10 +16,13 @@ Englische Fassung von `Werkstofftechnik_1/` – Korrekturen dort mitziehen. Foli
 | 6 | `stream_wst_06` | Iron-carbon system | 1 × Bildauflösung |
 | 7 | `stream_wst_07` | Heat treatment | – |
 | 8 | `stream_wst_08` | Fatigue and wear | – |
-| 9 | `stream_wst_09` | Materials testing | – |
+| 9 | `stream_wst_09` | Materials testing | English version of MTI `mti_ft_11` (since 2026-12-11); figures from `assets/gen_figs.py` |
 | 10 | `stream_wst_10` | Corrosion | 2 × Bildauflösung (`whitespace.png`) |
 | 11 | `stream_wst_11` | Non-iron materials | – |
-| 12 | `stream_wst_12` | Non-destructive testing | – |
+| 12 | `stream_wst_12` | Sustainability (new 2026-12-11; replaces the separate NDT lecture) | – |
+
+2026-12-11: separate lecture "Non-destructive testing" (old `stream_wst_12`) removed – content is part of `stream_wst_09`
+(eddy current slide moved there).
 
 ## Offene Punkte
 

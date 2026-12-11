@@ -2,57 +2,27 @@
 marp: true
 
 theme: h2
-header: 'Non-destructive Testing'
+header: 'Sustainability'
 footer: ''
 
-title: Materials-and-Production-Engineering-Lecture  Non-destructive Testing
+title: Materials-and-Production-Engineering-Lecture  Sustainability
 author: Christian Willberg
 ---
 
-
 <style>
-.container{
-  display: flex;
-  }
-.col{
-  flex: 1;
-  }
+footer { font-size: 14px; color: #888; text-align: right; }
+img[alt="ORCID"] { height: 15px !important; width: auto !important; vertical-align: top !important; display: inline !important; margin: 0 !important; }
 </style>
 
-<style scoped>
-.column-container {
-    display: flex;
-    flex-direction: row;
-}
-
-.column {
-    flex: 1;
-    padding: 0 20px; /* Placement of the columns */
-}
-
-.centered-image {
-    display: block;
-    margin: 0 auto;
-}
-</style>
-
-<style>
-footer {
-    font-size: 14px; /* Change footer font size */
-    color: #888; /* Change footer color */
-    text-align: right; /* Change footer alignment */
-}
-</style>
-
-
-##  Non-destructive Testing
+## Materials and Production Engineering - Sustainability
 
 <!-- _class: cols-2 -->
 
 <div class="ldiv">
 
-Prof. Dr.-Ing. Christian Willberg<a href="https://orcid.org/0000-0003-2433-9183"><img src="../../assets/styles/ORCIDiD_iconvector.png" alt="ORCID symbol" style="height:15px;width:auto;vertical-align: top;background-color:transparent;"></a>
-Magdeburg-Stendal University of Applied Sciences
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
+
+Contact: christian.willberg@h2.de
 
 </div>
 <div class="rimg">
@@ -62,534 +32,274 @@ Magdeburg-Stendal University of Applied Sciences
 
 </div>
 
-
-
-
 ---
 
 <!--paginate: true-->
 
+# Learning Objectives
 
-# Non-Destructive Testing
+<div class="kasten">
 
-What are objectives of Non-Destructive Testing (NDT)?
-
-
----
-
-## Development Stages
-
-NDT 1.0 – Tools (to sharpen the senses)  
-NDT 2.0 – Analog systems (for inspection within components)  
-NDT 3.0 – Digital processing and automation  
-NDT 4.0 – Transparency of information, technical & digital tools, autonomous and decentralized decision-making  
-
----
-
-## Methods
-
-- Any measurable physical property can, in principle, be used:  
-  - mechanical  
-  - optical  
-  - electromagnetic  
-  - electrical  
-  - thermal  
-  - magnetic  
-
----
-
-## Probability of Detection (PoD)
-
-- A metric that indicates the probability of detecting a defect of a specific size  
-
-![bg right 80%](https://sentin.ai/wp-content/uploads/2020/08/POD-Curve-768x768.jpg)
-
-- The permissible defect size is known.  
-- With 95% confidence, 90% of the defects are detected.  
-
----
-
-## Damage Size
-
-- The detectable defect size varies depending on the method.  
-- Smaller damage size does not always mean better:  
-  - Minimum damage size: $l = \frac{\lambda}{2}$ → Sampling theorem  
-  - $c = \lambda f$  
-  - $c$ is the speed of light or sound  
-
-$$
-\lambda = \frac{c}{f} = \frac{6000 \, \text{m/s}}{10^6 \, \text{s}^{-1}} = 6 \, \text{mm}
-$$  
-
-![bg right fit](../../assets/Figures/sandwichvarianten.png)  
-![bg vertical fit](https://upload.wikimedia.org/wikipedia/commons/4/44/Kohlenstofffasermatte.jpg)  
-
----
-
-## Trade-Off
-
-- Small wavelength = higher resolution = greater interaction = smaller range  
-- Large wavelength = lower resolution = less interaction = greater range  
-
-Examples: 5G vs. 4G, FM radio vs. longwave radio, etc.  
-
----
-
-## Visual Inspection
-
-- Can be conducted with various tools and is widely used:  
-
-**Direct visual inspection**  
-- Eye  
-- Boroscopes (e.g., elastoscopes, endoscopes, mirror tubes)  
-
-**Indirect visual inspection**  
-- Cameras  
-- Drones  
-
----
-
-## Penetrant Testing  
-
-<div class="columns">
-<div>
-
-1. Cleaning
-2. Applying penetrant and allowing it to penetrate
-3. Surface cleaning
-4. Applying developer
-
-- Can be performed in daylight or darkness
+- describe the life cycle of a component and name the phases of a life cycle assessment
+- classify the carbon footprint and recyclability of important materials
+- compare materials by CO₂ **per function** instead of per kilogram
+- estimate when lightweight design pays off over the use phase
+- apply rules of design for recycling
 
 </div>
-<div>
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ressuage_principe_2.svg/330px-Ressuage_principe_2.svg.png)
+---
+
+## Why Sustainability Is a Materials Topic
+
+- Producing materials causes a large share of global greenhouse gas emissions:
+  - **steel** about 7 … 9 %
+  - **cement** about 7 … 8 %
+  - **aluminium** about 2 %
+- Raw materials are limited, some are **critical** (supply risk)
+- Legislation and customers ask for evidence: LCA, carbon footprint, recycling rate
+
+<div class="merke">
+
+Material selection during design fixes a large part of a product's environmental impact - later it can hardly be changed.
 
 </div>
-</div>
 
-<div class="quelle">Image: Wikimedia Commons, Ressuage_principe_2.svg</div>
-
----
-
-## Radiographic Testing
-
-- X-rays, microwaves, gamma rays  
-- Synchrotron radiation (special cases, less common)  
-- Also usable for computed tomography (CT)  
-
-![bg right fit](https://www.researchgate.net/profile/Christian-Willberg/publication/258207141/figure/fig1/AS:297342013067264@1447903268377/Plate-and-actuator_W640.jpg)  
-![bg vertical fit](https://www.researchgate.net/profile/Christian-Willberg/publication/258207141/figure/fig3/AS:297342013067266@1447903268956/The-continues-debonding-region-A-shown-by-C-T-images-in-several-frames-see-Fig-2_W640.jpg)  
+<div class="quelle">Sources: worldsteel association; International Energy Agency (IEA); International Aluminium Institute (IAI) - shares rounded</div>
 
 ---
 
-## Thermography
+## Life Cycle of a Component
 
-**Active**  
-- The component is warm and measured.  
-- Temperature distribution differences can identify defects.  
-- Process adjustments are possible.  
+![bg right fit](../../assets/Figures/nachhaltigkeit/lebenszyklus_en.png)
 
-**Passive**  
-- The component is stimulated, and its response is measured.  
-- Example: Inductive heating in carbon-fiber-reinforced components.  
-
----
-
-## Modal Analysis
-
-$\mathbf{M}\ddot{\mathbf{u}}+\mathbf{Ku}=\mathbf{0}$
-
-- Eigenmodes
-- Eigenfrequencies
-
-$(\mathbf{K}-\omega^2\mathbf{M})\hat{\mathbf{x}}=\mathbf{0}$
-
-**Spring-Mass System**  
-$m\ddot{u}+cu=0$
-
-$c-\omega^2 m = 0$
-
-$\omega = 2\pi f = \sqrt{\frac{c}{m}}$
+- **raw material → material → manufacturing → use → end of life**
+- every phase consumes energy and causes emissions
+- which phase dominates depends on the product:
+  - bridge, building: **production**
+  - car, aircraft: **use**
+- loops: reuse, remanufacture, recycle
 
 ---
 
-## Modal Analysis
+## Life Cycle Assessment (ISO 14040/14044)
 
-- Excitation using a shaker or impulse hammer  
-- Measurement points with accelerometers or lasers  
-- One excitation point → multiple measurement points  
-- Multiple excitation points → one measurement point  
+1. **Goal and scope** - functional unit, system boundaries (e.g. "cradle to gate" or "cradle to grave")
+2. **Inventory analysis** - record all material and energy flows
+3. **Impact assessment** - impact categories, e.g.
+   - global warming potential (GWP) in kg CO₂ equivalent
+   - primary energy, water use, acidification
+4. **Interpretation** - hot spots, comparison of variants
 
-![bg right 50%](https://www.researchgate.net/profile/Andrzej-Rysak/publication/291827506/figure/fig4/AS:322054793515011@1453795254691/Modal-analysis-of-the-vibrating-beam-in-the-fixed-mass-case-The-corresponding-bending_W640.jpg)
+<div class="hinweis">
 
-![bg vertical 50%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Modal_testing-detail.tif/lossy-page1-489px-Modal_testing-detail.tif.jpg)
+**Functional unit:** always compare the same **function** (e.g. "a tie that carries 10 kN"), not the same mass.
 
----
-
-## Ultrasonic Testing
-
-**Wave Types**  
-- Longitudinal waves (P-waves)  
-- Transverse waves (S-waves)  
-- Love waves  
-- Rayleigh waves  
-- Lamb waves, or guided ultrasonic waves  
-  - Symmetric, asymmetric, and shear modes  
-- Torsional waves  
-- Shear waves  
-
----
-
-![](https://upload.wikimedia.org/wikipedia/commons/0/07/Overview_Seismic_Waves.jpg)
-
----
-
-<!-- _class: video -->
-
-## Symmetric Modes (Longitudinal Waves)
-
-<video controls src="../../assets/Videos/sym.avi"></video>
-
----
-
-<!-- _class: video -->
-
-## Asymmetric Modes (Transverse Waves)
-
-<video controls src="../../assets/Videos/asym.avi"></video>
-
----
-
-## Sound Velocities
-
-$c_{l}=\sqrt{\frac{E(1-\nu)}{\rho(1-\nu-\nu^2)}}$
-
-$c_{t}=\sqrt{\frac{G}{\rho}}$
-
-![bg right 70%](https://upload.wikimedia.org/wikipedia/commons/e/e7/Sym_asym_sigma0.27_und_0.34_edited2.svg)
-
-Guided ultrasonic waves are dispersive, having both group and phase velocities.  
-
----
-
-## Dispersion
-
-- **Group velocity**: The speed of the wave envelope's propagation  
-- **Phase velocity**: The speed of the phase (individual frequency) propagation  
-
-For a single frequency, group and phase velocities are identical.  
-
-![](https://upload.wikimedia.org/wikipedia/commons/b/bd/Wave_group.gif)
-
-- For frequency-dependent phase velocities, the wave envelope broadens → Dispersion  
-
----
-
-## Piezoelectric Effect
-
-- Actuator effect  
-- Sensor effect  
-
-- $d_{31}$: Electrical voltage in the 3-direction and deformation in the 1 or 2 direction  
-- $d_{33}$: Electrical voltage in the 3-direction and deformation in the 3 direction  
-
-![bg right 70%](../../assets/Figures/piezo.png)
-
-![bg vertical 100%](../../assets/Figures/Polarization_2.png)
-
----
-
-## Reflections at Interfaces
-
-- Acoustic impedance $W = c_L\rho$
-
-**Reflected Sound**  
-$\frac{p_{a,r}}{p_{a,e}}=\frac{W_2-W_1}{W_2+W_1}$  
-
-**Transmitted Sound**  
-$\frac{p_{a,d}}{p_{a,e}}=\frac{2W_2}{W_2+W_1}$  
-
-![bg right fit](../../assets/Figures/reflexion.png)
-
----
-
-
-## Signal-to-Noise Ratio
-
-$SNR = \frac{P_{\text{Signal}}}{P_{\text{Noise}}}$
-
-- Multiple measurements reduce the noise component.
-
----
-
-## Experimental Setup
-
-- 1–2 transducers
-- Amplifier
-- Sensor
-
-![bg right 95%](../../assets/Figures/csm_STD_HP_Ultraschall_03_18_07ef793d11.jpg)
-
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
-    <a href="http://std-partners.de/fileadmin/_processed_/csm_STD_HP_Ultraschall_03_18_07ef793d11.jpg)" style="color: blue;">Image Reference</a>
 </div>
 
 ---
 
-## Coupling of the Probe to the Surface
+## Carbon Footprint of Materials
 
-<div class="columns">
-<div>
+![bg right fit](../../assets/Figures/nachhaltigkeit/co2_werkstoffe_en.png)
 
-**Water**  
-- Low cost  
-- Easily automated  
+- values **cradle to gate** (production only, no use phase)
+- wide range: electricity mix, process, recycled content
+- **recycling** reduces it strongly: aluminium about 95 % less energy, steel from scrap about a quarter of the emissions
 
-**Motor oil, grease**  
-- Already present in the component  
-- Not optimized for testing  
+<div class="quelle">Typical values after M. F. Ashby: Materials and the Environment, 3rd ed. 2021; worldsteel; IAI</div>
+
+---
+
+## Recycling of the Material Groups
+
+| Material | Recycling | Limits |
+|---|---|---|
+| steel, aluminium, copper | almost any number of times, no loss of properties | tramp elements (e.g. Cu in steel scrap), many alloys |
+| thermoplastics | remelt and reshape | chain degradation, mixing → often **downcycling** |
+| thermosets, elastomers | cannot be melted | mostly shredding or energy recovery |
+| fibre composites (CFRP, GFRP) | recover fibres (pyrolysis, solvolysis) | shorter fibres, costly |
+| ceramics, glass | glass well, technical ceramics hardly | sorting purity |
+
+---
+
+## Circular Economy
+
+**Waste hierarchy** (EU Waste Framework Directive) - in this order:
+
+1. **prevention**
+2. preparing for **re-use**
+3. **recycling**
+4. other recovery, e.g. energy recovery
+5. **disposal**
+
+<div class="merke">
+
+Recycling is not the best option, only level 3. A component that lasts longer or is reused saves more than any recycling.
 
 </div>
-<div>
 
-**Glycerin, gel**  
-- High viscosity and acoustic impedance advantageous  
-- Suitable for rough surfaces and highly damping materials (e.g., weld seam inspection)  
+---
 
-**Air**  
-- No coupling medium required  
-- High noise level  
+## Material Selection: CO₂ per Function
+
+Example: tie with a required **stiffness** (force $F$, length $L$, allowed elongation $\Delta L$)
+
+$$A = \frac{F\,L}{E\,\Delta L} \qquad m = \rho\,A\,L \qquad m_{CO_2} = c\cdot m$$
+
+The carbon footprint of the tie is therefore
+
+$$m_{CO_2} = \frac{F\,L^2}{\Delta L}\cdot\frac{\rho\, c}{E}$$
+
+<div class="merke">
+
+The **material index** $\rho\,c/E$ decides - not $c$ alone. A material with a high CO₂ per kg can do well per function if it is very stiff and light.
 
 </div>
+
+---
+
+## Exercise 1: Tie
+
+<div class="aufgabe">
+
+A tie ($L = 2\ \text{m}$) carries $F = 10\ \text{kN}$ and may elongate by at most $\Delta L = 1\ \text{mm}$.
+
+| Material | $E$ in GPa | $\rho$ in kg/m³ | $c$ in kg CO₂/kg |
+|---|---|---|---|
+| steel (blast furnace) | 210 | 7850 | 2.0 |
+| aluminium primary / recycled | 70 | 2700 | 12 / 0.8 |
+| CFRP | 120 | 1550 | 25 |
+| timber (along the grain) | 11 | 500 | 0.4 |
+
+Calculate cross-section, mass and carbon footprint for each material. Which one is best?
+
 </div>
 
 ---
 
-## Pulse-Echo Method
+## Solution Exercise 1
 
-- **Dead zone**  
-  - Transition time from transmitter to receiver.  
+<div class="loesung">
 
-- **Dual-sensor system**  
-  - Measurements on both sides of the material.  
-  - Challenges in accessibility and effort.  
+$A = F L / (E\,\Delta L)$, $\ m = \rho A L$, $\ m_{CO_2} = c\,m$
 
-![bg right fit](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/UT_principe.svg/660px-UT_principe.svg.png)
+| Material | $A$ in mm² | $m$ in kg | $m_{CO_2}$ in kg |
+|---|---|---|---|
+| steel | 95 | 1.50 | 3.0 |
+| aluminium primary | 286 | 1.54 | 18.5 |
+| aluminium recycled | 286 | 1.54 | 1.2 |
+| CFRP | 167 | 0.52 | 12.9 |
+| timber | 1818 | 1.82 | 0.7 |
 
----
+</div>
 
-## Measurement Image
-
-![](https://upload.wikimedia.org/wikipedia/commons/0/08/Swing_shaft_spline_cracking.png)
-
----
-
-## Weld Seam Inspection
-
-- Angled ultrasound due to challenging coupling conditions.  
-
-![bg right fit](https://www.karldeutsch.de/wp-content/uploads/2018/12/UT-2-2-DE.png)
+CFRP is the lightest, timber and recycled aluminium have the lowest footprint. Primary aluminium is **15 times** worse than recycled.
 
 ---
 
-## Adhesive Layers
+## Lightweight Design and the Use Phase
 
-- Tested similarly to other materials.  
-- Potential presence of "kissing bonds."
+- In vehicles every kilogram less saves **fuel or electricity** - over the whole mileage
+- Rule of thumb, car with combustion engine: **about 0.3 … 0.5 l per 100 km per 100 kg** of mass
+- Burning 1 l of petrol emits about **2.4 kg CO₂**
+- Lightweight design with "CO₂-expensive" materials (primary aluminium, CFRP) pays off only after a **break-even distance**
 
----
+<div class="hinweis">
 
-## Wall Thickness Measurement
+For an electric car the saving depends strongly on the electricity mix - the production phase becomes **more important**.
 
-![](https://www.karldeutsch.de/wp-content/uploads/2018/12/UT-2-1-DE.png)
-
----
-
-## Imaging Techniques
-
-- Measurement data can be visualized in various ways.  
+</div>
 
 ---
 
-## A-Scan (Amplitude)
+## Exercise 2: Aluminium Bonnet?
 
-- Time vs. Amplitude  
-- For a constant velocity, flaws in the signal can be detected at a specific point.  
+<div class="aufgabe">
 
-![bg right fit](https://wiki.polymerservice-merseburg.de/images/4/40/A_bild.JPG)
+A steel bonnet (15 kg) is to be replaced by an aluminium one (8 kg).
 
----
+- CO₂ of the materials: steel 2.0 kg/kg, aluminium primary 12 kg/kg, recycled 0.8 kg/kg
+- fuel saving: 0.35 l per 100 km per 100 kg, 2.4 kg CO₂ per litre
+- vehicle mileage: 200,000 km
 
-## B-Scan (Brightness)
+a) additional or reduced emissions in production?
+b) after which distance does the (primary) aluminium bonnet break even?
+c) what about recycled aluminium?
 
-- A single point is another representation of the A-scan (echo intensity shown by brightness).  
-- Using sound direction, 2D or 3D images can be created.  
-
-![bg right 70%](https://www.spektrum.de/lexika/images/physik/fff925_w.jpg)
-
----
-
-## C-Scan
-
-- A projection of the sizes of detected flaws.  
-
-![](https://upload.wikimedia.org/wikipedia/de/1/1f/C-bild-2.jpg)
+</div>
 
 ---
 
-## D-Scan
+## Solution Exercise 2
 
-- Area scan for larger regions.  
+<div class="loesung">
 
-![bg right 80%](https://wiki.polymerservice-merseburg.de/images/a/a7/D_Bild_Technik-4.JPG)
+a) steel: $15 \cdot 2.0 = 30\ \text{kg}$ CO₂, aluminium primary: $8 \cdot 12 = 96\ \text{kg}$ → **66 kg more**
 
-![](https://wiki.polymerservice-merseburg.de/images/a/af/D_Bild_Technik-1.JPG)
+b) saving: $7\ \text{kg} \to 0.35 \cdot \tfrac{7}{100} = 0.0245\ \text{l}/100\ \text{km}$, i.e. $0.059\ \text{kg CO}_2$ per 100 km
 
----
+$$s = \frac{66\ \text{kg}}{0.059\ \text{kg}/100\ \text{km}} \approx 112{,}000\ \text{km}$$
 
-## Thickness Measurement Using Guided Ultrasonic Waves
+over 200,000 km: advantage about 52 kg CO₂
 
-![bg right 70%](https://upload.wikimedia.org/wikipedia/commons/e/e7/Sym_asym_sigma0.27_und_0.34_edited2.svg)
+c) recycled: $8 \cdot 0.8 = 6.4\ \text{kg}$ - already **better** than steel in production
 
----
-
-## Eddy Current Testing
-- surface inspection of cracks
-  - aerospace industry
-  - petrochemical industry
-
-![bg fit right](https://upload.wikimedia.org/wikipedia/commons/c/c6/Eddy_currents_due_to_magnet.svg)
-
-![bg fit vertical](https://upload.wikimedia.org/wikipedia/commons/5/52/LET.png)
+</div>
 
 ---
 
-## Structural Health Monitoring
+## Critical Raw Materials
 
-- Monitoring a structure during operation.  
-- Related to condition monitoring (e.g., gearbox monitoring to detect bearing damage).  
+- The EU keeps a list of **critical raw materials**: high economic importance, high supply risk
+- Examples from materials engineering:
+  - **magnesium** (lightweight design, alloying element in aluminium)
+  - **cobalt, tungsten** (hard metals, superalloys)
+  - **rare earth elements** (permanent magnets)
+  - **lithium, natural graphite** (batteries)
+- Countermeasures: economical use, substitution, recycling, recovery from end-of-life products
 
----
-### Objectives:
-- Reduce maintenance costs:
-  - Fewer repairs.  
-  - Easier inspections.  
-  - Timely maintenance.  
-- Load adaptation in case of damage.  
-- Extend service life.  
-- Increase safety.  
+<div class="quelle">Source: European Commission, list of critical raw materials (Critical Raw Materials Act, 2024)</div>
 
 ---
 
-### Four Levels of SHM:
+## Design for Recycling
 
-1. Detect an event.  
-2. Detect and localize the event.  
-3. Detect, localize, and identify the event.  
-4. Assess damage severity and its impact on the structure.
-
----
-
-## Methods
-
-- Modal analysis  
-- Guided ultrasonic waves  
-- Acoustic emissions  
-- Load path analyses (e.g., parallel springs)  
-- Strain measurements  
-- Model-based approaches  
+- **few, pure materials** - avoid material diversity
+- **detachable joints** (screws, clips) instead of bonding and hybrid construction where possible
+- **mark** plastics (e.g. `>PP<` according to ISO 11469)
+- avoid incompatible pairs, e.g. copper in steel parts, steel inserts in cast aluminium
+- plan for disassembly: accessibility, standard tools
+- extend the **service life**: corrosion protection, replaceable wear parts, repairable
 
 ---
 
-## Technical Applications
+## Current Developments
 
-### Bridges
-- Example: Second Penang Bridge, Penang, Malaysia  
-
-![](https://www.geosig.com/images/page_image_111.png)
-
----
-
-### Pipelines
-
-![](https://journals.sagepub.com/cms/10.1177/1475921719837718/asset/images/large/10.1177_1475921719837718-fig17.jpeg)
+- **Green steel:** direct reduction with hydrogen instead of the blast furnace, then electric arc furnace
+- **Aluminium** with renewable electricity and a high recycled content
+- **Natural fibres and bio-based plastics** (e.g. flax, PLA) - not automatically better, an LCA is needed
+- **CFRP recycling** and re-use of fibres
+- **Regulation:** EU Ecodesign Regulation with digital product passport, Carbon Border Adjustment Mechanism (CBAM) for steel and aluminium
 
 ---
 
-### Aircraft
-- Load path analysis  
-- Monitoring of connections  
-- Focus on efficiency rather than safety  
+## Summary
 
-![bg right fit](https://journals.sagepub.com/cms/10.1177/1475921720919678/asset/images/large/10.1177_1475921720919678-fig5.jpeg)
-
----
-
-### Wind Energy
-
-![](https://onlinelibrary.wiley.com/cms/asset/7f3901c5-5735-4b5f-8ce1-655b4e3fcfe7/mfig001.jpg)
+- Material production is a major source of emissions - steel, cement, aluminium
+- LCA according to ISO 14040/14044: always refer to a **functional unit**
+- Recycling saves a lot, but is only level 3 of the waste hierarchy
+- Compare materials by CO₂ **per function**, e.g. $\rho\,c/E$ for stiff ties
+- Lightweight design pays off over the use phase - after a break-even distance
+- Design decides on recyclability and service life
 
 ---
 
-## Challenges
+## Review Questions
 
-- Temperature effects  
-- Humidity  
-- Material internal structure  
-- Mode conversion  
-- Stresses in the structure  
-- Aging  
-
----
-
-## Potentials
-
-**Example: Aircraft**  
-- Barely visible impact (BVI): damage size defined by visibility.  
-- SHM systems allow for smaller damage considerations during design.  
-- Estimated **1–5% reduction** in structural mass ([Source](https://elib.dlr.de/123946/1/1475921718813279.pdf)).  
-
----
-
-## Microscopy
-
-- Analysis of material microstructure.  
-- Local analysis of composition or grain structure.  
-- Sample preparation (e.g., grinding, surface treatment).  
-- Light sources significantly influence contrast.  
-
-![bg right fit](https://www.ikts.fraunhofer.de/de/abteilungen/werkstoff_prozesscharakterisierung/korrelative_mikroskopie_und_materialdaten/fa_multiskalige-3D-analytik_datenkorrelation_und_praeparation_in_der_halbleiterentwicklung/jcr:content/contentPar/sectioncomponent_cop/sectionParsys/imagerow/imageComponent1/image.img.4col.jpg/1683533051397/39-4-3d-detailansicht-eines-cpu-chips.jpg)
-
----
-
-## Light Microscopy
-
-- Grain size analysis for metals and alloys.  
-- Area counting and line intercept methods.  
-
-![bg right fit](https://static1.olympus-ims.com/data/Image/appnotes/GrainSizeAnalysis_AppNote_img4_rev.jpg?rev=9463)
-
----
-
-## Scanning Electron Microscopy
-
-- Uses electron beams for scanning.  
-- Significantly higher resolution ($1nm - 2nm$).  
-- ~500x better magnification compared to light microscopy.  
-
-![bg right fit](https://upload.wikimedia.org/wikipedia/commons/e/ef/Funktionsprinzip_REM.gif)
-
----
-
-## Scanning Probe Microscopy
-
-- Structures scanned using a needle.  
-- Interaction varies based on the microscope type:
-  - Tunneling current.  
-  - Van der Waals forces.  
-  - Magnetic forces.  
-
-![bg right fit](https://upload.wikimedia.org/wikipedia/commons/0/0f/AFM_%28used%29_cantilever_in_Scanning_Electron_Microscope%2C_magnification_1000x.GIF)
-
+1. Name the four phases of a life cycle assessment.
+2. Why are materials compared per function and not per kilogram?
+3. Why is recycled aluminium so much better than primary aluminium?
+4. Which levels does the waste hierarchy have?
+5. When does lightweight design with CFRP pay off in a vehicle?
+6. Name three rules of design for recycling.

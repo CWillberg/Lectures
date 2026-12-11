@@ -16,17 +16,20 @@ Inhalte weitgehend identisch mit `MTI/` (deutsch) und `stream_material_science/`
 | 6 | `wst_mb_06` | Eisen-Kohlenstoff-Diagramm | 1 × Bildauflösung |
 | 7 | `wst_mb_07` | Wärmebehandlung | – |
 | 8 | `wst_mb_08` | Ermüdung und Verschleiß | – |
-| 9 | `wst_mb_09` | Werkstoffprüfung | Video-Folien mit Zusatzinhalt |
+| 9 | `wst_mb_09` | Werkstoffprüfung | identisch mit MTI `mti_ft_11` (seit 2026-12-11), Änderungen dort und hier gleich halten |
 | 10 | `wst_mb_10` | Korrosion | 2 × Bildauflösung |
-| 11 | `wst_mb_11` | Zerstörungsfreie Prüfung | Video-Folien mit Zusatzinhalt |
-| 12 | `wst_mb_12` | Nichteisenwerkstoffe | 7 × Bildauflösung |
-| 13 | `wst_mb_13` | Faserverbundwerkstoffe (bis 2026-12-04 Ordner `wst_mb_13 copy`) | 9 × Bildauflösung |
+| 11 | `wst_mb_11` | Nichteisenwerkstoffe (bis 2026-12-11 `wst_mb_12`) | 7 × Bildauflösung |
+| 12 | `wst_mb_12` | Faserverbundwerkstoffe (bis 2026-12-11 `wst_mb_13`) | 9 × Bildauflösung |
+| 13 | `wst_mb_13` | Nachhaltigkeit (neu 2026-12-11) | – |
+
+2026-12-11: Einzelvorlesung „Zerstörungsfreie Prüfung“ (alt `wst_mb_11`) gestrichen – Inhalt steckt in `wst_mb_09`
+(Rechenaufgabe Reflexion und Wirbelstromprüfung dorthin übernommen); danach alles eins nach vorne gezogen.
 
 ## Offene Punkte
 
-- [ ] Bilder < 600 px ersetzen oder als TikZ neu zeichnen (v. a. `wst_mb_04`, `wst_mb_05`, `wst_mb_12`, `wst_mb_13`)
+- [ ] Bilder < 600 px ersetzen oder als TikZ neu zeichnen (v. a. `wst_mb_04`, `wst_mb_05`, `wst_mb_11`, `wst_mb_12`)
 - [ ] Videos `assets/Videos/sym.avi`, `asym.avi` als MP4 umwandeln (AVI spielt im Browser meist nicht)
 - [ ] Bildquellen ergänzen: viele Fremdbilder ohne `<div class="quelle">`
-- [ ] Hintergrundbilder (`bg right`) überdecken teils das Hochschul-Logo (z. B. `wst_mb_12` Kupfer, Keramiken; `wst_mb_13` Fasern)
+- [ ] Hintergrundbilder (`bg right`) überdecken teils das Hochschul-Logo (z. B. `wst_mb_11` Kupfer, Keramiken; `wst_mb_12` Fasern)
 - [ ] Rechtschreibung je Foliensatz durchsehen
 - [ ] Titelfolien vereinheitlichen (Überschrift „Werkstofftechnik I – Thema“, QR-Code auf der Titelfolie wie in der Vorlage)
