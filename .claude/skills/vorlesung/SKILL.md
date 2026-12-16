@@ -79,6 +79,24 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
   Lösungsbild = Freikörperbild passend zu den Gleichungen.
 - Häberle-Hinweise nicht anfassen. Altlasten im Root-Verzeichnis nicht verschieben/löschen.
 
+## Vorlesung und Seminar trennen (seit 2026-12-16)
+
+- **Ordner:** `<präfix>_vNN_<thema>` = Vorlesung, `<präfix>_sNN_<thema>` = Seminar zur Vorlesung `NN`
+  (gleiche Nummer, zweistellig; `<thema>` kurz, klein, ASCII, `_` statt Leerzeichen, z. B. `ud_elastizitaet`).
+  Muster: `Faserverbundwerkstoffe/` (`composites_v06_ud_elastizitaet` ↔ `composites_s06a_ud_elastizitaet`).
+- **Praxis-Seminare ohne eigene Vorlesung** (Labor, CAD, 3D-Druck, Vortrag …): `<präfix>_pNN_<thema>`,
+  Kopfzeile `'<Reihe> – Praxis-Seminar PNN: <Thema>'`. Muster: `Werkstofftechnik_2/` (`wst2_mb_p01_normen`).
+- Vorlesungen fortlaufend nummerieren (`v00` = Kursübersicht erlaubt); die Woche steht nur in `PLAN.md`.
+- **Kopfzeile:** `header: '<Reihe> – Vorlesung NN: <Thema>'` bzw. `'<Reihe> – Seminar NN: <Thema>'`.
+- **Vorlesung:** Theorie, Herleitungen, Anschauungsbeispiele. **Keine Übungsaufgaben mit Lösung** –
+  Rechenbeispiele gehören ins Seminar.
+- **Seminar:** nur Aufgaben mit Lösungen (`.aufgabe`/`.loesung`); Theorie höchstens 1–2 Folien
+  Formelübersicht (`.eq`/`.merke`) mit Verweis auf die Vorlesung.
+- **Höchstens ein Seminar pro Vorlesung.** Übergangsweise `sNNa`/`sNNb`, bis zusammengeführt.
+- **Umbenennen** immer mit `git mv`; danach QR-URL im Foliensatz, Eintrag im Pages-Workflow,
+  `PLAN.md` (Tabelle + Zuordnung alt → neu) und ggf. `pdf/<alt>.pdf` mitziehen. Alte URLs und gedruckte
+  QR-Codes werden ungültig – im Status-Log vermerken.
+
 ## Fragenkatalog (Theoriefragen zur Klausur)
 
 Muster: `Engineering_Mechanics/question_catalogue/` (Stand 2026-12-16).

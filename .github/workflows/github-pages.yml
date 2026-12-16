@@ -76,22 +76,22 @@ jobs:
           - Peridynamics/pd_02
           - Peridynamics/pd_03
           - fracture_and_fatigue_01
-          - Werkstofftechnik_2/wst2_mb_w0_Kurs
-          - Werkstofftechnik_2/wst2_mb_w1_bindungen
-          - Werkstofftechnik_2/wst2_mb_w4_EKD_II
-          - Werkstofftechnik_2/wst2_mb_w1_bindungen_seminar
-          - Werkstofftechnik_2/wst2_mb_w2_festigkeit_plastizitaet
-          - Werkstofftechnik_2/wst2_mb_w2_festigkeit_plastizitaet_seminar
-          - Werkstofftechnik_2/wst2_mb_w3_Spannungen_Dehnungen
-          - Werkstofftechnik_2/wst2_mb_w3_Spannungen_Dehnungen_Seminar
-          - Werkstofftechnik_2/wst2_mb_w3_thermisch_elektrisch
-          - Werkstofftechnik_2/wst2_mb_w3_thermisch_elektrisch_seminar
-          - Werkstofftechnik_2/wst2_mb_w5_DOE
-          - Werkstofftechnik_2/wst2_mb_w5_DOE_Seminar
-          - Werkstofftechnik_2/wst2_mb_w6_Seminar_Normen
-          - Werkstofftechnik_2/wst2_mb_w7_Ermuedung_und_Rissbildung
-          - Werkstofftechnik_2/wst2_mb_w9_Faserverbundwerkstoffe
-          - Werkstofftechnik_2/wst2_mb_ZfP
+          - Werkstofftechnik_2/wst2_mb_v00_kurs
+          - Werkstofftechnik_2/wst2_mb_v01_bindungen
+          - Werkstofftechnik_2/wst2_mb_v08_ekd_2
+          - Werkstofftechnik_2/wst2_mb_s01_bindungen
+          - Werkstofftechnik_2/wst2_mb_v02_festigkeit_plastizitaet
+          - Werkstofftechnik_2/wst2_mb_s02_festigkeit_plastizitaet
+          - Werkstofftechnik_2/wst2_mb_v03_spannungen_dehnungen
+          - Werkstofftechnik_2/wst2_mb_s03_spannungen_dehnungen
+          - Werkstofftechnik_2/wst2_mb_v04_thermisch_elektrisch
+          - Werkstofftechnik_2/wst2_mb_s04a_thermisch_elektrisch
+          - Werkstofftechnik_2/wst2_mb_v09_doe
+          - Werkstofftechnik_2/wst2_mb_s09_doe
+          - Werkstofftechnik_2/wst2_mb_p01_normen
+          - Werkstofftechnik_2/wst2_mb_v10_ermuedung_rissbildung
+          - Werkstofftechnik_2/wst2_mb_v11_faserverbund
+          - Werkstofftechnik_2/wst2_mb_v13_zfp
           - Werkstofftechnik_1/wst_mb_01
           - Werkstofftechnik_1/wst_mb_02
           - Werkstofftechnik_1/wst_mb_03
@@ -136,26 +136,27 @@ jobs:
           - stream_material_science/stream_wst_10
           - stream_material_science/stream_wst_11
           - stream_material_science/stream_wst_12
-          - Faserverbundwerkstoffe/composites_01
-          - Faserverbundwerkstoffe/composites_02
-          - Faserverbundwerkstoffe/composites_02_seminar
-          - Faserverbundwerkstoffe/composites_03
-          - Faserverbundwerkstoffe/composites_04
-          - Faserverbundwerkstoffe/composites_05
-          - Faserverbundwerkstoffe/composites_06
-          - Faserverbundwerkstoffe/composites_06_seminar
-          - Faserverbundwerkstoffe/composites_07_Seminar
-          - Faserverbundwerkstoffe/composites_07
-          - Faserverbundwerkstoffe/composites_08
-          - Faserverbundwerkstoffe/composites_09
-          - Faserverbundwerkstoffe/composites_10
-          - Faserverbundwerkstoffe/composites_11
-          - Faserverbundwerkstoffe/composites_12
-          - Faserverbundwerkstoffe/composites_13
-          - Faserverbundwerkstoffe/composites_14
-          - Faserverbundwerkstoffe/composites_14_seminar
-          - Faserverbundwerkstoffe/composites_15_seminar
-          - Faserverbundwerkstoffe/composites_s01
+          - Faserverbundwerkstoffe/composites_v01_einfuehrung
+          - Faserverbundwerkstoffe/composites_v02_fasern
+          - Faserverbundwerkstoffe/composites_v03_matrix
+          - Faserverbundwerkstoffe/composites_v04_halbzeuge
+          - Faserverbundwerkstoffe/composites_v05_fertigung
+          - Faserverbundwerkstoffe/composites_v06_ud_elastizitaet
+          - Faserverbundwerkstoffe/composites_v07_ud_festigkeit
+          - Faserverbundwerkstoffe/composites_v08_mikromechanik
+          - Faserverbundwerkstoffe/composites_v09_laminattheorie
+          - Faserverbundwerkstoffe/composites_v10_auslegung
+          - Faserverbundwerkstoffe/composites_v11_schaeden
+          - Faserverbundwerkstoffe/composites_v12_fuegen_1
+          - Faserverbundwerkstoffe/composites_v13_fuegen_2
+          - Faserverbundwerkstoffe/composites_s02_fasern
+          - Faserverbundwerkstoffe/composites_s06a_ud_elastizitaet
+          - Faserverbundwerkstoffe/composites_s06b_ud_elastizitaet
+          - Faserverbundwerkstoffe/composites_s07a_ud_festigkeit
+          - Faserverbundwerkstoffe/composites_s07b_ud_festigkeit
+          - Faserverbundwerkstoffe/composites_s09a_laminattheorie
+          - Faserverbundwerkstoffe/composites_s09b_laminattheorie
+          - Faserverbundwerkstoffe/composites_s13_fuegen
           - Berufsschule
           - gju_01
           - gju_mech
