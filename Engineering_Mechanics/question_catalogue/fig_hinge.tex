@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.8]
+  \begin{scope}[shift={(0,0)}]
+    \node at (-1.1,0.8) {a)}; \einspannung{(0,0)}; \draw[beam] (0,0) -- (5,0);
+    \hinge{(3,0)}; \node[above] at (3,0.1) {$G$}; \loslager{(5,0)};
+  \end{scope}
+  \begin{scope}[shift={(7.2,0)}]
+    \node at (-0.7,0.8) {b)}; \draw[beam] (0,0) -- (5,0); \festlager{(0,0)};
+    \hinge{(3,0)}; \node[above] at (3,0.1) {$G$}; \loslager{(5,0)};
+  \end{scope}
+  \begin{scope}[shift={(3.6,-2.3)}]
+    \node at (-0.7,0.8) {c)}; \draw[beam] (0,0) -- (7,0); \festlager{(0,0)}; \loslager{(3,0)};
+    \hinge{(4.5,0)}; \node[above] at (4.5,0.1) {$G$}; \loslager{(7,0)};
+  \end{scope}
+\end{tikzpicture}

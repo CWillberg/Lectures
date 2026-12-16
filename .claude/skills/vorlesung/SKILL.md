@@ -1,6 +1,6 @@
 ---
 name: vorlesung
-description: Foliensätze (Marp) einer Vorlesungsreihe in diesem Repo erstellen, überarbeiten, prüfen und als PDF bauen – Ordnerstruktur, 2 Spalten, Farbboxen, Quellen unten, TikZ-Skizzen, Video als Einzelfolie, QR-Codes, kein Überlauf, Rechtschreibung. Nutzen, wenn eine Vorlesung/ein Seminar/ein Foliensatz angelegt, geprüft, verbessert oder gebaut werden soll.
+description: Foliensätze (Marp) einer Vorlesungsreihe in diesem Repo erstellen, überarbeiten, prüfen und als PDF bauen – Ordnerstruktur, 2 Spalten, Farbboxen, Quellen unten, TikZ-Skizzen, Video als Einzelfolie, QR-Codes, kein Überlauf, Rechtschreibung. Auch für Fragenkataloge zur Klausur (Theoriefragen, PDF mit/ohne Lösung). Nutzen, wenn eine Vorlesung/ein Seminar/ein Foliensatz oder ein Fragenkatalog angelegt, geprüft, verbessert oder gebaut werden soll.
 ---
 
 # Vorlesungsrahmen
@@ -78,3 +78,27 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
 - Seminare (wie Engineering_Mechanics): wenig Theorie, Aufgaben mit allen Zahlen und Winkeln,
   Lösungsbild = Freikörperbild passend zu den Gleichungen.
 - Häberle-Hinweise nicht anfassen. Altlasten im Root-Verzeichnis nicht verschieben/löschen.
+
+## Fragenkatalog (Theoriefragen zur Klausur)
+
+Muster: `Engineering_Mechanics/question_catalogue/` (Stand 2026-12-16).
+
+- **Zwei PDFs aus einer Quelle:** `catalogue.tex` (LaTeX, kein Marp) → `<Kürzel>_question_catalogue.pdf`
+  (nur Fragen) und `<Kürzel>_question_catalogue_solutions.pdf` (mit Lösungen); Umschalter
+  `\withsolutions`, Bau mit `./build.sh` (zweimal `lualatex`, `TEXINPUTS=../../tools/lecture//:`).
+- **Umfang:** ca. 20 Fragen; **4** davon kommen in der Klausur – Deckblatt nennt das.
+  Ein Kasten pro Frage mit **2–3 Teilaufgaben** a)–c), alle Fragen etwa gleich schwer.
+- **Nur Theorie, keine Rechnungen:** Definitionen, Erklären/Begründen, Skizzieren, Einordnen
+  (z. B. statisch bestimmt/unbestimmt/beweglich anhand eines Bildes). Keine Zahlenaufgaben.
+- **Was in der Klausur gerechnet wird, gehört nicht in den Katalog** (Engineering Mechanics:
+  Fachwerke und Schnittgrößen). Alle übrigen Themen der Reihe abdecken, gegliedert nach Themen
+  in Reihenfolge der Foliensätze.
+- Sprache, Begriffe und Notation wie in den Foliensätzen der Reihe (EM: Englisch, $A_x$, $G_x$,
+  $I_y$, $W_y$, CCW positiv, $z$ nach unten).
+- Lösungen knapp, aber vollständig (das, was als volle Punktzahl zählt).
+- Skizzen als TikZ mit `figstyle` (eigene `fig_*.tex` im Ordner, per `\input`); Bilder in den
+  Fragen, wenn die Aufgabe eines braucht (Lagerungen, Gelenkträger), sonst nur in der Lösung.
+- Prüfen: Seiten mit Ghostscript rendern (`gs -sDEVICE=png16m -r70`, PyMuPDF ist nicht
+  installiert) und ansehen; keine Overfull-Boxen.
+- **Nicht committen** ohne Rückfrage (PDFs sind ohnehin per `*.pdf` ignoriert; das Repo ist öffentlich).
+

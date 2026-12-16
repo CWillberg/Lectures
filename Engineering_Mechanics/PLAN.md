@@ -24,6 +24,10 @@ Neue Skizzen (e_10–e_14): `beamfig.py` + `e_XX/assets/gen_figs.py` → `em_sXX
 | 13 | `e_13` | Bending stress – Theorie + 4 Aufgaben mit Lösung | ok |
 | 14 | `e_14` | Review – Theorie (5 Folien) + 5 Prüfungsaufgaben mit Lösung | ok |
 
+## Fragenkatalog
+
+`question_catalogue/` – 20 Theoriefragen (keine Rechnungen, ohne Fachwerke/Schnittgrößen), 4 davon in der Klausur; `./build.sh` → `EM_question_catalogue.pdf` und `EM_question_catalogue_solutions.pdf`. Regeln: Skill `vorlesung`, Abschnitt „Fragenkatalog“.
+
 ## Offene Punkte
 
 - [ ] Bilder < 600 px als TikZ neu erzeugen: `e_05/assets/em_s05_ex2_jointC.png`, `em_s05_ex3_jointB.png`, `e_06/assets/em_s06_ex5_jointG.png`

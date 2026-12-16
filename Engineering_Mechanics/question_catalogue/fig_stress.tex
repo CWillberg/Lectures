@@ -1,0 +1,10 @@
+        \begin{tikzpicture}[scale=0.6]
+          \draw[line width=1pt, fill=lightaccent] (0,-1.5) rectangle (1,1.5);
+          \draw[guide] (-0.3,0) -- (4.3,0); \node[right] at (4.3,0) {n.a.};
+          \draw[axisline] (2.5,-1.8) -- (2.5,1.8);
+          \fill[mainblue!25] (2.5,1.5) -- (1.3,1.5) -- (2.5,0) -- cycle;
+          \fill[highlight!40] (2.5,-1.5) -- (3.7,-1.5) -- (2.5,0) -- cycle;
+          \draw[diagram] (1.3,1.5) -- (3.7,-1.5);
+          \node[left] at (1.3,1.5) {$-$}; \node[right] at (3.7,-1.5) {$+$};
+          \node[above] at (2.0,1.6) {comp.}; \node[below] at (3.1,-1.6) {tension};
+        \end{tikzpicture}

@@ -1,0 +1,533 @@
+% Engineering Mechanics (Statics) - theory question catalogue
+% One source, two PDFs:
+%   lualatex -jobname=EM_question_catalogue           catalogue.tex
+%   lualatex -jobname=EM_question_catalogue_solutions "\def\withsolutions{}\input{catalogue.tex}"
+% or simply: ./build.sh
+\documentclass[11pt,a4paper,parskip=half]{scrartcl}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{environ}
+\usepackage[most]{tcolorbox}
+\input{figstyle}
+\usepackage[colorlinks=true,linkcolor=mainblue,urlcolor=mainblue]{hyperref}
+
+\newif\ifsol
+\ifdefined\withsolutions \soltrue \else \solfalse \fi
+
+\definecolor{solgreen}{HTML}{2e7d32}
+\setkomafont{section}{\Large\sffamily\bfseries\color{mainblue}}
+\setkomafont{subsection}{\large\sffamily\bfseries\color{mainblue}}
+
+% ---- question counter and environment ------------------------------------
+\newcounter{q}
+\newenvironment{question}[1]{%
+  \refstepcounter{q}\par\medskip
+  \noindent\begin{tcolorbox}[enhanced, breakable, colback=lightaccent!45, colframe=mainblue,
+    boxrule=0.8pt, arc=2pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+    title={\sffamily\bfseries Question \theq\ \ --\ \ #1}, fonttitle=\sffamily\bfseries,
+    coltitle=white, colbacktitle=mainblue]}%
+  {\end{tcolorbox}}
+
+% solution: printed only in the solution version
+\ifsol
+  \NewEnviron{solution}{%
+    \begin{tcolorbox}[enhanced, breakable, colback=solgreen!5, colframe=solgreen,
+      boxrule=0.6pt, arc=2pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+      title={\sffamily\bfseries Solution \theq}, coltitle=white, colbacktitle=solgreen]
+    \BODY
+    \end{tcolorbox}}
+\else
+  \NewEnviron{solution}{}
+\fi
+
+\setlist[enumerate,1]{label=\alph*), leftmargin=2em, itemsep=2pt}
+\setlist[itemize]{itemsep=1pt, topsep=2pt}
+
+\newcommand{\hinge}[1]{\draw[mainblue, line width=1pt, fill=white] #1 circle (0.09);}
+\newcommand{\linkstrut}[2]{% link support from beam point #1 to ground point #2
+  \draw[line width=1.2pt] #1 -- #2;
+  \draw[line width=1pt, fill=white] #1 circle (0.07);
+  \festlager{#2}}
+
+\begin{document}
+
+% ==========================================================================
+\begin{center}
+  {\sffamily\bfseries\LARGE\color{mainblue} Engineering Mechanics -- Statics}\\[4pt]
+  {\sffamily\Large Theory Question Catalogue\ifsol\ -- \textcolor{solgreen}{with solutions}\fi}\\[6pt]
+  {\sffamily Prof.\ Dr.-Ing.\ Christian Willberg \quad$\cdot$\quad Hochschule Magdeburg-Stendal}
+\end{center}
+
+
+\begin{tcolorbox}[colback=white, colframe=accent, boxrule=0.6pt, arc=2pt]
+\textbf{How this catalogue is used.} The exam contains \textbf{four} of the 20 questions below.
+Trusses and internal forces are examined as \emph{calculation} tasks and are therefore not part
+of this catalogue. Answer in full sentences and draw a sketch wherever it helps.
+\end{tcolorbox}
+
+\tableofcontents
+
+% ==========================================================================
+\section{Forces, moments and force systems}
+
+% --------------------------------------------------------------------------
+\begin{question}{Equilibrium and Newton's laws}
+\begin{enumerate}
+  \item Derive the equilibrium conditions of a rigid body in the plane from Newton's second law
+        (translation and rotation). Why is equilibrium \emph{not} a separate law of mechanics?
+  \item Explain the difference between a \emph{particle} and a \emph{rigid body}. When may a body
+        be treated as a particle?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $\sum \vec F = m\,\vec a$ and $\sum M = J\,\alpha$. Statics is the special case
+        $\vec a = 0$, $\alpha = 0$:
+        \[ \sum F_x = 0, \qquad \sum F_y = 0, \qquad \sum M_P = 0 . \]
+        Equilibrium is Newton's second law for a body without acceleration -- no new law.
+  \item A particle has no extent: forces can only translate it. A rigid body has extent:
+        forces can also rotate it (moments), and the distances between its points do not change.
+        A body may be treated as a particle if all lines of action pass through one point
+        (concurrent force system): then no force has a lever arm about that point.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Models and idealisations in statics}
+\begin{enumerate}
+  \item What is a \emph{mechanical model}? Name four idealisations used in this course and say
+        what is neglected in each case.
+  \item Why is the rigid-body idealisation sufficient for determining support reactions, and
+        where does it reach its limits?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item A simplified representation of a real structure that keeps only the effects essential
+        for the question asked. E.g.:
+        \emph{rigid body} (deformations neglected); \emph{point load} (size of the contact area
+        neglected); \emph{beam as a line} (cross-section dimensions neglected);
+        \emph{ideal supports and hinges} (frictionless, no play); \emph{weightless members}
+        (self-weight neglected or added as a load).
+  \item Real deformations are very small compared with the dimensions, so lever arms and angles
+        hardly change and equilibrium can be written on the undeformed body. Limits: statically
+        indeterminate systems (reactions depend on stiffness), stresses and deflections,
+        buckling, large deformations (ropes, membranes).
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Concurrent and general force systems}
+\begin{enumerate}
+  \item Define a \emph{concurrent} and a \emph{general} force system in the plane. How many
+        independent equilibrium equations does each have, and how many unknowns can be found?
+  \item Why can the moment equation be omitted for a concurrent force system?
+  \item Compare the \emph{angle method} and the \emph{vector method}. When is the vector method
+        preferable?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item Concurrent: all lines of action pass through one common point -- 2 equations
+        ($\sum F_x$, $\sum F_y$), at most 2 unknowns. General: they do not -- 3 equations
+        ($\sum F_x$, $\sum F_y$, $\sum M$), at most 3 unknowns.
+  \item About the common point every force has lever arm zero, so $\sum M = 0$ holds
+        identically. About any other point the moment equation is a combination of the two force
+        equations and gives no new information.
+  \item Angle method: resolve each force with $F\cos\theta$, $F\sin\theta$ and sum components.
+        Vector method: write each force as a vector and set $\sum \vec F_i = \vec 0$. The vector
+        method is preferable when the geometry is given by coordinates, in 3D and for computer
+        solutions.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Moment of a force}
+\begin{enumerate}
+  \item Define the moment of a force about a point. Explain the scalar method and the vector
+        method of computing it.
+  \item When is the moment of a force about a point zero? How is this used when choosing the
+        reference point for the moment equation?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item The moment measures the turning effect of a force about a point $P$.
+        Scalar: $M_P = F\,d$, $d$ = \emph{perpendicular} distance from $P$ to the line of action,
+        sign by inspection (CCW positive).
+        Vector: $M_P = \vec r \times \vec F = x F_y - y F_x$, $\vec r$ from $P$ to any point of
+        the line of action; the sign follows automatically.
+  \item When the line of action passes through $P$ ($d = 0$). Choosing the moment point where
+        unknown forces act (support, intersection of two unknowns) removes them from the moment
+        equation -- often one equation with one unknown remains.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{The couple}
+\begin{enumerate}
+  \item What is a \emph{couple}? Draw a sketch and show that its moment is the same about every
+        point.
+  \item What is the resultant force of a couple? Can a couple be balanced by a single force?
+  \item Why does the position of a couple on a beam not affect the support reactions?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{center}
+\input{fig_couple}
+\end{center}
+\begin{enumerate}
+  \item Two forces of equal magnitude, opposite direction, on parallel lines of action at distance
+        $a$. About any point $P$ (distance $c$): $M_P = -F\,c + F\,(c + a) = F\,a$ -- $c$ cancels,
+        the moment is independent of the reference point.
+  \item The resultant force is zero; a couple only rotates. A single force can never balance it
+        ($\sum F \neq 0$); only another couple or a reaction moment can.
+  \item The couple enters every moment equation as $\pm M_0$ without a lever arm and does not
+        appear in the force equations. (The moment \emph{diagram} does depend on its position.)
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Moving a force}
+\begin{enumerate}
+  \item State the \emph{principle of transmissibility}. Why does it hold for a rigid body, and
+        when does it not hold?
+  \item A force is moved \emph{parallel} to itself. What must be added so that the effect on the
+        rigid body stays the same? Explain with a sketch.
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item A force may be moved along its line of action without changing its effect on a rigid
+        body: resultant and lever arm $d$ to every point remain the same. It does not hold for
+        internal effects of deformable bodies: a bar pulled at one end is in tension, pushed at
+        the other end on the same line it is in compression. Also, a force may never be moved
+        across a cut.
+  \item Add $+F$ and $-F$ at the new point (sum zero). The original force and $-F$ form a couple
+        $M = F\,d$. Result: the force at the new point \emph{plus} the couple $F\,d$
+        (force--couple system).
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Choice of equilibrium equations}
+\begin{enumerate}
+  \item Name two alternatives to $\sum F_x = 0$, $\sum F_y = 0$, $\sum M_A = 0$ and the
+        conditions under which they are valid.
+  \item Can a fourth equation, e.g.\ an additional $\sum M_B = 0$, be used to find a fourth
+        unknown? What is it useful for?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $\sum F_x = 0$, $\sum M_A = 0$, $\sum M_B = 0$ -- the line $AB$ must not be
+        perpendicular to $x$. $\sum M_A = \sum M_B = \sum M_C = 0$ -- $A$, $B$, $C$ must not lie on
+        one straight line.
+  \item No. Only three equations of a rigid body in the plane are independent; any further
+        equation is a combination of them. It is a useful \emph{check} of the results.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Two-force and three-force members}
+\begin{enumerate}
+  \item A body is loaded by exactly two forces. What follows from equilibrium? Justify.
+  \item What follows for a body loaded by exactly three non-parallel forces?
+  \item Where is the two-force-member property used in this course?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $\sum \vec F = 0$: equal and opposite. $\sum M = 0$ about the point of application of
+        one force: the other must pass through it. Both forces act along the line joining the two
+        points of application.
+  \item The three lines of action must meet in one point, and the forces form a closed triangle.
+  \item Link support (reaction along the strut, one unknown) and truss members (axial force
+        only, joints become concurrent force systems).
+\end{enumerate}
+\end{solution}
+
+% ==========================================================================
+\section{Supports, free-body diagrams and static determinacy}
+
+% --------------------------------------------------------------------------
+\begin{question}{Support types}
+For the \emph{roller support, pin support, fixed support, sliding guide} and \emph{link support}:
+draw the symbol and the free-body equivalent, and state which motions are prevented and how many
+reactions occur. Which general rule connects prevented motions and reactions?
+\end{question}
+\begin{solution}
+\begin{center}
+\input{fig_supports}
+\end{center}
+{\small\begin{tabular}{@{}p{3.1cm}p{4.4cm}p{3.6cm}p{3.3cm}@{}}
+\toprule
+Support & prevented & possible & reactions \\
+\midrule
+roller (Loslager)   & motion $\perp$ to the rolling surface & sliding along it, rotation & 1 \\
+pin (Festlager)     & translation in all directions & rotation & 2: $A_x$, $A_y$ \\
+fixed (Einspannung) & translation and rotation & -- & 3: $A_x$, $A_y$, $M_A$ \\
+sliding guide       & motion $\perp$ to the guide, rotation & sliding along the guide & 2: force $\perp$ guide $+ M_A$ \\
+link (Pendelstütze) & motion along the strut axis & rotation, motion $\perp$ strut & 1: $S$ along the strut \\
+\bottomrule
+\end{tabular}}
+
+\medskip
+Rule: \emph{every prevented motion produces exactly one reaction} -- a prevented translation a
+force, a prevented rotation a moment.
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Free-body diagram and method of sections}
+\begin{enumerate}
+  \item Describe step by step how a free-body diagram is drawn. What must it contain, and what
+        must it \emph{not} contain?
+  \item Explain the difference between external and internal forces. How does an internal force
+        become ``visible'', and which law applies to the two faces of a cut?
+  \item What does a negative result for a reaction mean? Must the diagram be redrawn?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item Isolate the body; replace every support by its reactions; draw all loads; choose axes
+        and moment point; write the equilibrium equations. It contains every force and moment
+        acting \emph{on} the isolated body, with names, assumed directions and lever arms -- but
+        no support symbols and no forces acting on other bodies.
+  \item External forces act from outside (loads, reactions), internal forces between parts of
+        the system. A cut turns internal forces into external forces of the separated part. By
+        Newton's third law they are equal and opposite on the two cut faces and cancel in the
+        whole system.
+  \item The reaction acts opposite to the assumed direction. The diagram is not redrawn: the
+        value is used with its sign in all further equations.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Static determinacy}
+\begin{center}
+\input{fig_det}
+\end{center}
+\begin{enumerate}
+  \item State the counting criterion for the static determinacy of a rigid body in the plane.
+        Why is it necessary but not sufficient?
+  \item Classify the beams a)--e) as statically determinate, statically indeterminate (degree)
+        or movable. Justify.
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $r = 3$ reactions: determinate; $r > 3$: indeterminate of degree $r - 3$; $r < 3$:
+        movable. Not sufficient: the three reaction lines must neither be all parallel
+        (translation free) nor meet in one point (rotation free).
+  \item a) pin + roller, $r = 3$: determinate.
+        b) fixed + roller, $r = 4$: indeterminate, degree 1.
+        c) three parallel rollers: movable horizontally.
+        d) the link passes through the pin: rotation about $A$ is free -- movable.
+        e) three links, neither parallel nor concurrent: determinate.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Statically indeterminate systems}
+\begin{enumerate}
+  \item Why can the reactions of a statically indeterminate system not be found from
+        equilibrium alone? What is needed in addition?
+  \item A beam on a pin and a roller is heated uniformly. What happens? What changes if the
+        roller is replaced by a second pin? Name one advantage of statically indeterminate
+        supports.
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item There are more unknowns than equations; infinitely many reaction combinations satisfy
+        equilibrium. The actual one depends on the deformation: material law (stiffness) and
+        compatibility conditions are needed.
+  \item Pin + roller: the beam expands freely, no additional forces. Two pins: the expansion is
+        prevented and large constraint forces arise -- hence bridges have an expansion bearing.
+        Advantage of indeterminate supports: redundancy and usually smaller deformations and
+        moments.
+\end{enumerate}
+\end{solution}
+
+% ==========================================================================
+\section{Distributed loads}
+
+% --------------------------------------------------------------------------
+\begin{question}{Resultant of a distributed load}
+\begin{enumerate}
+  \item What is a distributed load $q(x)$, and what is its unit?
+  \item How are magnitude and position of its resultant determined? Interpret geometrically and
+        state the result for a uniform and a triangular load.
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item A force distributed continuously along a length; intensity = force per length,
+        unit $\text{N/m}$.
+  \item $R = \int q\,dx$ = \emph{area} under the load diagram; it acts at the \emph{centroid} of
+        that area. Uniform: $R = q_0\ell$ at $\ell/2$. Triangular: $R = \tfrac12 q_0 \ell$ at
+        $\tfrac23\ell$ from the zero end.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{When may a distributed load be replaced?}
+\begin{enumerate}
+  \item State the rule for replacing a distributed load by its resultant. Why must the free body
+        be cut out \emph{first}?
+  \item For the support reactions of a beam the whole load may be replaced by one resultant --
+        for the bending moment at a cut inside the loaded length it may not. Explain.
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item The resultant is equivalent only for the rigid-body equilibrium of the body on which
+        the load acts. So: first isolate the free body, then replace the part of the load acting
+        on \emph{that} body. Otherwise load is shifted across the cut.
+  \item For the reactions the whole beam is the free body and carries the whole load. At a cut
+        only the part of the load on the cut-off segment acts on it; its resultant has a
+        different magnitude and position.
+\end{enumerate}
+\end{solution}
+
+% ==========================================================================
+\section{Beams with hinges}
+
+% --------------------------------------------------------------------------
+\begin{question}{Hinges}
+\begin{enumerate}
+  \item What is the difference between a support and a hinge? What does a hinge transmit,
+        and which condition holds at it?
+  \item What is a Gerber beam, and why is it used?
+  \item Can a segment held only by a hinge, without its own support, be in equilibrium?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item A support connects the structure to the ground, a hinge connects two parts of the same
+        structure. A hinge transmits $G_x$, $G_y$ but no moment: $M_G = 0$.
+  \item A multi-span beam with internal hinges, placed so that it remains statically
+        determinate. Long structures without constraint forces from temperature or settlement,
+        reactions from statics alone.
+  \item No: it can rotate freely about the hinge. Each segment needs its own supports in
+        addition to the hinge.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Determinacy and solution strategy for hinged beams}
+\begin{center}
+\input{fig_hinge}
+\end{center}
+\begin{enumerate}
+  \item Derive the counting criterion for $n$ segments, $g$ hinges and $r$ reactions, and
+        classify the systems a)--c).
+  \item With which segment does the solution start, and why? How are the hinge forces
+        transferred to the other segment?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $3n$ equations, $r + 2g$ unknowns: determinate if $r + 2g = 3n$; for a chain
+        ($n = g + 1$): $r = 3 + g$.
+        a) fixed + roller, $r = 4$: determinate. b) pin + roller, $r = 3$: movable.
+        c) pin + two rollers, $r = 4$: determinate.
+  \item With the segment that has only three unknowns (its own reactions plus $G_x$, $G_y$),
+        usually the one without the fixed support. Its hinge forces act on the other segment with
+        the same magnitude in the opposite direction (Newton's third law).
+\end{enumerate}
+\end{solution}
+
+% ==========================================================================
+\section{Cross-sections}
+
+% --------------------------------------------------------------------------
+\begin{question}{Second moment of area}
+\begin{enumerate}
+  \item Define the second moment of area $I_y$ and give its unit.
+  \item Explain with a ruler bent flat and upright why the area alone does not describe the
+        bending stiffness. Which shapes are therefore efficient in bending?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $I_y = \int_A z^2\,dA$, $z$ = distance from the axis through the centroid; unit
+        $\text{mm}^4$; always positive.
+  \item Same area and material, yet upright the ruler is much stiffer: the distance from the axis
+        counts squared, the height enters with the third power ($b h^3/12$). Efficient: material
+        far from the neutral axis -- I-sections, box sections, tubes.
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Centroid and parallel-axis theorem}
+\begin{enumerate}
+  \item How is the centroid of a composite section found? How are holes and axes of symmetry
+        used?
+  \item State the parallel-axis theorem (Steiner). Why is $I$ smallest about the centroidal
+        axis, and why may it only be applied from or to the centroidal axis?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $z_S = \sum A_i z_i / \sum A_i$ for simple parts; holes count with negative area. The
+        centroid lies on every axis of symmetry.
+  \item $I_y = I_S + A\,a^2$. The Steiner term $A a^2 \ge 0$ is always added, so the centroidal
+        axis gives the minimum. The derivation uses $\int z\,dA = 0$, which holds only about the
+        centroid; between two non-centroidal axes one must go via the centroid.
+\end{enumerate}
+\end{solution}
+
+% ==========================================================================
+\section{Bending stress}
+
+% --------------------------------------------------------------------------
+\begin{question}{Bending stress distribution}
+\begin{enumerate}
+  \item State the bending stress formula, explain its quantities and name its assumptions.
+  \item Sketch the stress distribution of a rectangular section under a sagging moment and
+        explain why the neutral axis passes through the centroid.
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $\sigma(z) = \dfrac{M}{I_y}\,z$: $M$ bending moment, $I_y$ second moment of area, $z$
+        distance from the neutral axis. Assumptions: plane sections remain plane (Bernoulli),
+        linear-elastic material, slender straight beam, small deformations.
+  \item \begin{minipage}[t]{0.5\linewidth}\vspace{-2pt}
+        Linear, zero at the neutral axis, compression on top, tension at the bottom. Without
+        normal force $\int \sigma\,dA = \frac{M}{I_y}\int z\,dA = 0$, so $\int z\,dA = 0$ -- the
+        definition of the centroidal axis.
+        \end{minipage}\hfill
+        \begin{minipage}[t]{0.42\linewidth}\vspace{-2pt}
+        \input{fig_stress}
+        \end{minipage}
+\end{enumerate}
+\end{solution}
+
+% --------------------------------------------------------------------------
+\begin{question}{Section modulus and design}
+\begin{enumerate}
+  \item Define the section modulus $W_y$. Why do unsymmetric sections (e.g.\ T-sections) have
+        two values?
+  \item Describe the procedure for dimensioning a beam against bending.
+  \item How are normal force and bending combined, and what happens to the zero line?
+\end{enumerate}
+\end{question}
+\begin{solution}
+\begin{enumerate}
+  \item $W_y = I_y / z_{max}$, $\sigma_{max} = |M| / W_y$. In unsymmetric sections the
+        distances to the top and bottom fibres differ, so $W_{top} \neq W_{bottom}$; the larger
+        stress is in the fibre farther from the neutral axis.
+  \item Reactions $\to$ moment diagram $\to$ $|M|_{max}$ $\to$
+        $W_{y,req} = |M|_{max} / \sigma_{allow}$ $\to$ choose a section with
+        $W_y \ge W_{y,req}$.
+  \item By superposition: $\sigma = N/A + M z / I_y$ (linear-elastic). The zero line no longer
+        passes through the centroid; a tensile force shifts it towards the compression side.
+\end{enumerate}
+\end{solution}
+
+\end{document}
