@@ -1,0 +1,41 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Spezifische Steifigkeit über spezifischer Festigkeit (Werte aus der Vorlage abgelesen)
+\newcommand{\pt}[7]{% x, y, Marke, Größe, Farbe, Anker, Text (Beschriftung direkt am Punkt)
+  \addplot[only marks, mark=#3, mark size=#4, color=#5, mark options={fill=#5}, forget plot]
+  coordinates {(#1,#2)} node[anchor=#6, font=\sffamily, inner sep=3pt, text=black, fill=white, fill opacity=0.9, text opacity=1] {#7};}
+\newcommand{\lline}[4]{\draw[black!40, line width=0.5pt] (axis cs:#1,#2) -- (axis cs:#3,#4);}
+\newcommand{\lpt}[8]{% x, y, Marke, Größe, Farbe, Label-x, Label-y, Text (Hinweislinie separat mit \lline)
+  \addplot[only marks, mark=#3, mark size=#4, color=#5, mark options={fill=#5}, forget plot] coordinates {(#1,#2)};
+  \node[anchor=west, font=\sffamily, inner sep=3pt, fill=white] at (axis cs:#6,#7) {#8};}
+\begin{tikzpicture}
+  \begin{axis}[width=16cm, height=9.5cm, xmin=0, xmax=200, ymin=0, ymax=16000, grid=major,
+      grid style={lightaccent}, xtick={0,20,...,200}, ytick={0,2000,4000,6000,8000,10000,12000,14000,16000},
+      scaled y ticks=false, yticklabel style={/pgf/number format/1000 sep={}},
+      xlabel={spezifische Festigkeit $\sigma/\gamma$ in km}, ylabel={spezifische Steifigkeit $E/\gamma$ in km}]
+    \lline{25}{4400}{34}{5000}
+    \lline{26}{3500}{34}{4150}
+    \lline{29}{2600}{34}{3300}
+    \lline{19}{2750}{112}{4300}
+    \lline{23}{2450}{112}{3400}
+    \lline{22}{1200}{112}{2500}
+    \lline{9}{500}{112}{1600}
+    \lline{4}{100}{112}{700}
+    \pt{177}{15200}{diamond*}{3.5pt}{blue!70!black}{east}{UD-CFK (60\,\% FVG) UMS}
+    \pt{159}{11300}{triangle*}{4pt}{orange}{east}{UD-CFK (60\,\% FVG) IM}
+    \pt{187}{9300}{triangle*}{3.5pt}{red!60!black}{north east}{UD-CFK (60\,\% FVG) UTS}
+    \pt{53}{9300}{triangle*}{2.5pt}{cyan!70!blue}{south west}{Organoblech mit UD-CFK (60\,\% FVG)}
+    \pt{96}{5200}{square*}{3.5pt}{violet}{south west}{UD-AFK (Kevlar)}
+    \pt{53}{2250}{*}{3.5pt}{red}{west}{UD-GFK (60\,\% FVG)}
+    \lpt{25}{4400}{triangle*}{3pt}{red!60!black}{34}{5600}{NiCr20TiAl}
+    \lpt{26}{3500}{square*}{3pt}{yellow!80!orange}{34}{4250}{UD Flachs \& Phenol}
+    \lpt{29}{2600}{diamond*}{3pt}{green!60!black}{34}{2900}{Titan}
+    \lpt{19}{2750}{triangle*}{3pt}{black}{112}{4700}{Stahl (12\,\% Cr)}
+    \lpt{23}{2450}{square*}{3pt}{blue!60!black}{112}{3700}{AlMgZn}
+    \lpt{22}{1200}{square*}{2.8pt}{teal}{112}{2700}{PA6-GFK (60\,\% FVG)}
+    \lpt{9}{500}{triangle*}{3pt}{red!60!black}{112}{1700}{Kurzfaser GMT/LFT}
+    \lpt{4}{100}{square*}{2.8pt}{cyan!50!blue}{112}{700}{ALM PU6}
+  \end{axis}
+\end{tikzpicture}
+\end{document}

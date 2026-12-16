@@ -1,0 +1,26 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+\input{_lens}\numbersfalse
+\begin{tikzpicture}
+  \lensaxes{Cu}{Ni}{Ni}
+  % Legierung c_L = 50 %; Punkt 2 auf der Liquidus-, Punkt 3 auf der Soliduslinie
+  \pgfmathsetmacro{\tL}{0.5} \pgfmathsetmacro{\TII}{\yL{0.5}} \pgfmathsetmacro{\TIII}{\yS{0.5}}
+  \pgfmathsetmacro{\ta}{(-(3.8-\kL)+sqrt((3.8-\kL)^2-4*\kL*(1.6-\TII)))/(2*\kL)}   % Solidus bei T2 -> c_alpha
+  \pgfmathsetmacro{\ts}{((3.8+\kL)-sqrt((3.8+\kL)^2-4*\kL*(\TIII-1.6)))/(2*\kL)}   % Liquidus bei T3 -> c_S
+  \draw[line width=1.2pt, black!45] (4.5,0) -- (4.5,6.3);
+  \draw[line width=1pt, dotted] (4.5,\TII) -- (9*\ta,\TII) -- (9*\ta,0);
+  \draw[line width=1pt, dotted] (9*\ts,0) -- (9*\ts,\TIII) -- (4.5,\TIII);
+  \lens
+  \fill (4.5,5.7) circle (2pt) node[right] {1};
+  \fill (4.5,\TII) circle (2pt) node[above left] {2};
+  \fill (4.5,\TIII) circle (2pt) node[below right] {3};
+  \node[below] at (9*\ts,-0.1) {$c_S$}; \node[below] at (4.5,-0.1) {$c_L$}; \node[below] at (9*\ta,-0.1) {$c_\alpha$};
+  \node[rotate=90] at (0.6,4.6) {flüssig};
+  \node at (2.2,5.0) {S};
+  \node at (1.45,2.22) {S\,+\,$\alpha$};
+  \node at (6.4,1.4) {$\alpha$-Mischkristalle};
+  \node[fill=white, inner sep=1pt] at (6.9,6.0) {Liquiduslinie};
+  \node[fill=white, inner sep=1pt] at (7.6,3.2) {Soliduslinie};
+\end{tikzpicture}
+\end{document}

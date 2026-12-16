@@ -1,0 +1,21 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Prinzip Sichtprüfung: Sender - Prüfbereich - Empfänger
+\begin{tikzpicture}
+  \draw[line width=1.2pt] (0,0) -- (7,0);
+  \fill[pattern=north east lines, pattern color=accent] (0,0) rectangle (7,-0.25);
+  \node[below] at (3.5,-0.3) {Prüfbereich};
+  \draw[line width=1pt] (0.6,3) circle (0.22); \node at (0.6,3) {$\times$};
+  \node[above] at (0.6,3.3) {Sender};
+  % Auge
+  \begin{scope}[shift={(6.4,3)}]
+    \draw[line width=1pt] (0,0) circle (0.2);
+    \draw[line width=1pt] (0.25,0.25) -- (0.5,0) -- (0.25,-0.25);
+  \end{scope}
+  \node[above] at (6.5,3.3) {Empfänger};
+  \draw[force] (0.8,2.85) -- (3.5,0.04);
+  \draw[force] (3.5,0.04) -- (6.2,2.85);
+  \draw[guide] (3.5,0) -- (3.5,2.4);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,9 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Abgeglittenes Gitter: obere drei Reihen um einen Atomabstand verschoben
+\begin{tikzpicture}
+  \foreach \y in {2,3,4} \foreach \x in {1,...,5} \fill[mainblue] (\x,\y) circle (0.36);
+  \foreach \y in {0,1}   \foreach \x in {0,...,4} \fill[mainblue] (\x,\y) circle (0.36);
+\end{tikzpicture}
+\end{document}

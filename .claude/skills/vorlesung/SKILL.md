@@ -30,6 +30,7 @@ Muster für eine fertige Reihe: `Engineering_Mechanics/` (Seminar-Stil). Pilot: 
 | `make figs S=… [D=…]` | `assets/*.tex` → PNG (300 dpi); Namen über `% png: a, b` oder `%% PNG: name` vor jedem Bild; warnt bei falscher Bildfläche |
 | `make deck S=… D=…` / `make pdf S=…` | PDF(s) nach `<Reihe>/pdf/` (Videos werden im PDF zum Link-Kasten) |
 | `make check S=… D=… ` + `--online` direkt am Skript | prüft zusätzlich, ob die QR-URL erreichbar ist |
+| `python3 tools/lecture/aufloesung.py [<Reihe> …] --md Bildaufloesung.md` | **Bildschärfe**: angezeigte Breite auf der Folie / echte Bildbreite (erkennt auch hochskalierte Dateien), Typ Diagramm/Foto, Liste nach Datei (läuft auch mit Python 3.8, ohne `node`) |
 
 Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nutzen – Marp wartet sonst auf stdin.
 
@@ -78,6 +79,19 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
 - Seminare (wie Engineering_Mechanics): wenig Theorie, Aufgaben mit allen Zahlen und Winkeln,
   Lösungsbild = Freikörperbild passend zu den Gleichungen.
 - Häberle-Hinweise nicht anfassen. Altlasten im Root-Verzeichnis nicht verschieben/löschen.
+
+## Bildschärfe (seit 2026-12-16)
+
+- **Kein verpixeltes Bild auf der Folie.** Maß: Faktor = angezeigte Breite (1280-px-Folie) / echte Bildbreite,
+  geprüft mit `tools/lecture/aufloesung.py`. Ziel ≤ 1 (scharf); 1–1,5 leicht unscharf (bei Gelegenheit ersetzen);
+  > 1,5 verpixelt, > 2,5 stark verpixelt → **ersetzen**. Auf dem Full-HD-Beamer wirkt alles 1,5-mal stärker.
+- **Diagramme, Plots, Skizzen selbst neu erstellen:** Plots mit Daten/Kurven als TikZ/pgfplots oder matplotlib
+  (`figstyle`), Prinzipskizzen als TikZ – nie ein unscharfes Bildschirmfoto eines Diagramms übernehmen.
+  Quelle der Daten/Idee bleibt als `<div class="quelle">nach: …</div>` stehen.
+- **Fotos/Mikroskopie** bleiben Rasterbilder: höher aufgelöste Quelle suchen oder kleiner anzeigen
+  (`bg right:30%`, `w:`), nie künstlich hochskalieren (hochskalierte Dateien erkennt das Skript als unscharf).
+- Ein Bild, das in mehreren Reihen liegt (`assets/Figures/…`), einmal neu erstellen und an allen Stellen
+  ersetzen – Arbeitsliste „Nach Datei“ in `Bildaufloesung.md`.
 
 ## Vorlesung und Seminar trennen (seit 2026-12-16)
 

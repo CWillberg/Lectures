@@ -1,0 +1,21 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+\input{_lens}
+\begin{tikzpicture}
+  \lensaxes{Cu}{Ni}{Ni}
+  \foreach \t in {0.2,0.4,0.6,0.8} {
+    \pgfmathsetmacro{\a}{\yL{\t}} \pgfmathsetmacro{\b}{\yS{\t}}
+    \draw[line width=1.2pt] (9*\t,\a) -- (9*\t,5.75);
+    \draw[line width=1pt, dotted] (9*\t,\b) -- (9*\t,\a);
+    \draw[line width=1.2pt, black!45] (9*\t,0) -- (9*\t,\b);}
+  \lens
+  \node[rotate=90] at (0.6,4.6) {flüssig};
+  \node[rotate=90] at (0.6,0.8) {fest};
+  \node at (2.6,5.6) {S};
+  \node[fill=white, inner sep=1pt] at (5.5,4.25) {S\,+\,$\alpha$};
+  \node at (5.3,1.6) {$\alpha$-Mischkristalle};
+  \node at (6.4,6.15) {Liquiduslinie};
+  \node[fill=white, inner sep=1pt] at (7.5,3.2) {Soliduslinie};
+\end{tikzpicture}
+\end{document}

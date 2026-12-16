@@ -1,0 +1,20 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Federmodell eines kubischen Gitters: Atome (Kugeln) mit Federn verbunden
+\tikzset{spring/.style={decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=2.2mm, pre length=4mm, post length=4mm}, line width=0.7pt},
+  back/.style={black!45}}
+\begin{tikzpicture}[x={(1cm,0)}, y={(0.55cm,0.4cm)}, z={(0,1cm)}, scale=2.6]
+  \def\atom#1{\node[circle, shading=ball, ball color=black!45, minimum size=9mm, inner sep=0pt] at #1 {};}
+  % hintere Federn
+  \draw[spring, back] (0,1,0) -- (1,1,0); \draw[spring, back] (0,1,0) -- (0,1,1); \draw[spring, back] (0,0,0) -- (0,1,0);
+  \atom{(0,1,0)}
+  \draw[spring] (0,1,1) -- (1,1,1); \draw[spring] (1,1,0) -- (1,1,1); \draw[spring] (1,0,0) -- (1,1,0);
+  \draw[spring] (0,0,1) -- (0,1,1); \draw[spring] (1,0,1) -- (1,1,1);
+  \atom{(1,1,0)} \atom{(0,1,1)} \atom{(1,1,1)}
+  % vordere Fläche
+  \draw[spring] (0,0,0) -- (1,0,0); \draw[spring] (0,0,1) -- (1,0,1);
+  \draw[spring] (0,0,0) -- (0,0,1); \draw[spring] (1,0,0) -- (1,0,1);
+  \atom{(0,0,0)} \atom{(1,0,0)} \atom{(0,0,1)} \atom{(1,0,1)}
+\end{tikzpicture}
+\end{document}

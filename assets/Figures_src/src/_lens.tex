@@ -1,0 +1,16 @@
+% Linsenförmiges Zustandsdiagramm (vollständige Löslichkeit), x: 0..9 cm (0..100 %), y: 0..6.3 cm
+\def\kL{2.2}
+\def\yL#1{(1.6+3.8*(#1)+\kL*(#1)*(1-(#1)))}
+\def\yS#1{(1.6+3.8*(#1)-\kL*(#1)*(1-(#1)))}
+\newif\ifnumbers \numberstrue
+\newcommand{\lensaxes}[3]{% links, rechts, Konzentration
+  \draw[axisline, -{Stealth[length=2.5mm]}] (0,0) -- (0,6.6) node[left] {$T$};
+  \draw[axisline, -{Stealth[length=2.5mm]}] (9,0) -- (9,6.6) node[right] {$T$};
+  \draw[axisline] (0,0) -- (9,0);
+  \ifnumbers\foreach \c in {0,20,...,100} {\draw (\c*0.09,0) -- (\c*0.09,-0.1) node[below] {\c};}\fi
+  \node[left] at (0,0.15) {#1}; \node[right] at (9,0.15) {#2};
+  \draw[-{Stealth[length=2.5mm]}, line width=0.8pt] (3.3,-1.05) -- (4.4,-1.05);
+  \node[left] at (3.3,-1.05) {$c_{\mathrm{#3}}$};}
+\newcommand{\lens}{
+  \draw[diagram] plot[domain=0:1, samples=60] ({9*\x},{\yL{\x}});
+  \draw[diagram] plot[domain=0:1, samples=60] ({9*\x},{\yS{\x}});}

@@ -1,0 +1,23 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% E-Modul von C-Fasern über dem Orientierungswinkel der Graphitebenen (Werte aus der Vorlage abgelesen)
+\begin{tikzpicture}
+  \begin{axis}[width=13cm, height=7.5cm, xmin=0, xmax=10, ymin=0, ymax=900,
+      xtick={0,1,...,10}, ytick={0,200,...,800},
+      xlabel={Orientierungswinkel der Graphitebenen zur Faserachse in °},
+      ylabel={E-Modul $E_{f\parallel}$ in kN/mm$^2$},
+      legend style={at={(0.98,0.97)}, anchor=north east, draw=none, font=\sffamily}, legend cell align=left]
+    \addplot[only marks, mark=square, mark size=2.6pt, mainblue, line width=0.8pt] coordinates {
+      (3.85,480) (5.0,355) (5.1,335) (5.5,400) (5.7,205) (5.7,345) (5.8,460) (6.2,370) (6.3,380)
+      (6.2,270) (6.4,265) (6.7,305) (6.8,345) (7.5,300) (8.0,260) (8.6,235)};
+    \addlegendentry{ungestreckte Kontrollproben}
+    \addplot[only marks, mark=square*, mark size=2.6pt, mainblue] coordinates {
+      (1.45,730) (1.7,640) (1.95,535) (2.1,570) (2.25,740) (2.4,540) (2.5,780) (2.6,560) (2.7,530)
+      (2.75,600) (2.8,495) (2.9,690) (2.9,670) (3.1,760) (3.2,525) (3.3,580) (3.5,475) (3.95,605)
+      (3.95,240) (4.15,410)};
+    \addlegendentry{streckgraphitierte PAN-Fasern}
+    \addplot[highlight, dashed, line width=1.4pt, domain=1.5:9.3, samples=60, forget plot] {100+1176*exp(-0.3*x)};
+  \end{axis}
+\end{tikzpicture}
+\end{document}

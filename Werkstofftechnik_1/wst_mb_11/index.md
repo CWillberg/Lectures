@@ -1082,6 +1082,8 @@ Thermische Ausdehnung sollte mit Bauteil kompatibel sein
 ![bg right 90%](../../assets/Figures/gewebearten.png)
 ![bg 80%](../../assets/Figures/honeycomb.png)
 
+<div class="quelle">nach: Wikimedia Commons, CC BY-SA 2.5</div>
+
 ---
 
 ## Fertigungsverfahren - Übersicht

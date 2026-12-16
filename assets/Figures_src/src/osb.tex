@@ -1,0 +1,12 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+\input{_pdcubes}
+\begin{tikzpicture}
+  \pdpair
+  \draw[force] (1.2,0.9) -- (2.6,0.9);
+  \draw[force] (8.15,0.9) -- (6.0,0.9);
+  \node[above] at (2.7,1.0) {$\underline{\mathbf F}_{12} = \underline{\mathbf T}\langle\boldsymbol\xi\rangle$};
+  \node[above] at (6.5,1.0) {$\underline{\mathbf F}_{21} = \underline{\mathbf T}'\langle-\boldsymbol\xi\rangle$};
+\end{tikzpicture}
+\end{document}

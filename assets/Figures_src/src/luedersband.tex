@@ -1,0 +1,18 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Spannungs-Dehnungs-Kurve mit ausgeprägter Streckgrenze (Lüdersband)
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[axisline, -{Stealth[length=2.5mm]}] (0,0) -- (8,0) node[below left] {Dehnung $\varepsilon$};
+  \draw[axisline, -{Stealth[length=2.5mm]}] (0,0) -- (0,5.2) node[above right] {Spannung $\sigma$};
+  \draw[diagram] (0,0) -- (0.5,3.3) -- (0.62,2.55)
+     -- (0.72,2.75) -- (0.82,2.55) -- (0.92,2.75) -- (1.02,2.55) -- (1.12,2.75) -- (1.22,2.55)
+     .. controls (2.3,3.6) and (3.4,4.4) .. (5.0,4.45)
+     .. controls (5.8,4.45) and (6.3,4.3) .. (6.6,3.9);
+  \draw[line width=1.2pt] (6.45,3.75) -- (6.75,4.05) (6.45,4.05) -- (6.75,3.75);
+  \node[right] at (6.8,3.9) {Bruch};
+  \draw[guide] (0,3.3) -- (0.5,3.3);   \node[left] at (0,3.3) {$R_{eH}$};
+  \draw[guide] (0,2.55) -- (0.62,2.55); \node[left] at (0,2.55) {$R_{eL}$};
+  \draw[dimline] (0.62,2.2) -- (1.22,2.2); \node[right] at (1.25,2.0) {Lüdersdehnung};
+\end{tikzpicture}
+\end{document}

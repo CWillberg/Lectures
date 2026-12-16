@@ -1,0 +1,41 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Kerbwirkung von Fehlstellen in einer Faser unter Zug (nach: Schürmann, Konstruieren mit Faser-Kunststoff-Verbunden)
+% a: unregelmäßige Poren -> starke Spannungsüberhöhung, Rissentstehung; b: längliche, ausgerichtete Poren -> geringe Überhöhung
+\newcommand{\faser}[1]{% Länge
+  \fill[white] (0,-0.7) rectangle (#1,0.7);
+  \fill[pattern=north east lines, pattern color=black!55] (0.9,-0.7) .. controls (0.8,-0.2) and (1.0,0.3) .. (0.9,0.7) -- (#1-0.9,0.7) .. controls (#1-1.0,0.2) and (#1-0.8,-0.3) .. (#1-0.9,-0.7) -- cycle;
+  \draw[line width=1.1pt] (0,0.7) -- (#1,0.7) (0,-0.7) -- (#1,-0.7);
+  \draw[line width=1.1pt] (0,0) ellipse (0.25 and 0.7);
+  \draw[line width=1.1pt] (#1,0.7) arc (90:-90:0.25 and 0.7);
+  \draw[line width=0.6pt] (0.9,-0.7) .. controls (0.8,-0.2) and (1.0,0.3) .. (0.9,0.7);
+  \draw[line width=0.6pt] (#1-0.9,0.7) .. controls (#1-1.0,0.2) and (#1-0.8,-0.3) .. (#1-0.9,-0.7);}
+\newcommand{\riss}[2]{\fill[white] (#1-0.13,#2-0.45) rectangle (#1+0.13,#2+0.05);
+  \foreach \k in {0,...,6} \draw[line width=0.7pt] (#1-0.13,#2-0.45+0.075*\k) -- (#1+0.13,#2-0.45+0.075*\k);
+  \draw[line width=0.8pt] (#1-0.13,#2-0.45) rectangle (#1+0.13,#2+0.05);}
+\begin{tikzpicture}[font=\sffamily]
+  % ---- a ----
+  \faser{4.6}
+  \foreach \p/\s in {(1.6,0.25)/0.16, (2.85,0.4)/0.15, (1.95,-0.25)/0.12, (1.55,-0.5)/0.12, (3.05,-0.1)/0.1}
+    \filldraw[fill=white, line width=0.7pt, rounded corners=1.5pt] \p ++(-\s,0) -- ++(0.6*\s,0.9*\s) -- ++(1.1*\s,0.1*\s) -- ++(0.4*\s,-0.8*\s) -- ++(-0.8*\s,-0.6*\s) -- cycle;
+  \riss{3.25}{0.25}
+  \draw[line width=1pt] (3.12,-0.2) -- (3.3,-0.35) -- (3.15,-0.55) -- (3.35,-0.7);
+  \draw[force] (-0.4,0) -- (-1.4,0) node[below right, xshift=-3pt] {$F_\parallel$};
+  \draw[force] (4.95,0) -- (5.95,0) node[below left, xshift=3pt] {$F_\parallel$};
+  \draw[line width=0.5pt] (3.12,-0.2) -- (2.65,1.05) node[above] {starke Spannungsüberhöhung};
+  \draw[line width=0.5pt] (3.2,-0.5) -- (3.0,-1.05) node[below] {starke Rissentstehung};
+  \node[font=\sffamily\bfseries] at (-1.2,-1.1) {a};
+  % ---- b ----
+  \begin{scope}[xshift=8.6cm]
+    \faser{5.2}
+    \foreach \p in {(1.85,0.35),(3.0,0.5),(2.25,0.05),(2.0,-0.28),(3.85,-0.35)}
+      \filldraw[fill=white, line width=0.7pt] \p ellipse (0.36 and 0.07);
+    \riss{3.15}{0.25}
+    \draw[force] (-0.4,0) -- (-1.4,0) node[below right, xshift=-3pt] {$F_\parallel$};
+    \draw[force] (5.55,0) -- (6.55,0) node[below left, xshift=3pt] {$F_\parallel$};
+    \draw[line width=0.5pt] (3.15,-0.22) -- (2.9,-1.05) node[below] {geringe Spannungsüberhöhung};
+    \node[font=\sffamily\bfseries] at (-1.2,-1.1) {b};
+  \end{scope}
+\end{tikzpicture}
+\end{document}
