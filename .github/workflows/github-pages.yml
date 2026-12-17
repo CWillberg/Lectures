@@ -198,7 +198,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           path: public
-          name: ${{ steps.sanitize.outputs.name }}
+          name: deck-${{ steps.sanitize.outputs.name }}
           retention-days: 1
 
   deploy:
@@ -213,6 +213,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           path: public
+          pattern: deck-*
           merge-multiple: true
 
       - name: Copy global assets
@@ -231,6 +232,9 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
+          name: github-pages-${{ github.run_attempt }}
 
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
