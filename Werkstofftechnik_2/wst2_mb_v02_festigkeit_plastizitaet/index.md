@@ -10,7 +10,7 @@ math: katex
 ---
 
 # Werkstofftechnik II - Festigkeit und Plastizität
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 
 <div style="position: absolute; top: 200px; left: 850px;"> 
 <img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Werkstofftechnik_2/wst2_mb_v02_festigkeit_plastizitaet/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
@@ -33,9 +33,9 @@ Kontakt: christian.willberg@h2.de
 
 ---
 
-# Die ideale Festigkeit
+## Die ideale Festigkeit
 
-## Gedankenexperiment
+### Gedankenexperiment
 
 Bei zunehmender Zugspannung werden die atomaren Bindungen immer stärker belastet.
 Die Rückstellkraft ist maximal bei etwa dem **1,25-fachen des Gleichgewichtsabstands**.
@@ -46,9 +46,7 @@ $$\sigma_{\text{ideal}} \approx \frac{E}{10} \quad \text{(genaue Berechnung mit 
 
 ![bg right 80%](../../assets/Figures/bindungen.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
@@ -65,21 +63,19 @@ $$\sigma_{\text{ideal}} \approx \frac{E}{10} \quad \text{(genaue Berechnung mit 
 
 ---
 
-- Metalle erreichen Bruchdehnungen von bis zu 25 % — aber durch **plastische**, nicht elastische Verformung
-- Keramiken brechen bei ~0,5 % Dehnung statt erwarteter 25 %
-- Polymere erreichen ihre theoretische Festigkeit ebenfalls nicht
+- Metalle: Bruchdehnung bis 25 % – aber **plastisch**, nicht elastisch
+- Keramiken brechen bei ~0,5 % statt erwarteter 25 %
+- Polymere erreichen die theoretische Festigkeit ebenfalls nicht
 
-<div class="warn">
+<div class="merke">
 
-Die zentrale fehlerhafte Annahme: alle Bindungen versagen **gleichzeitig**. Das ist nicht der Fall.
+Fehlerhafte Annahme: alle Bindungen versagen **gleichzeitig**.
 
 </div>
 
-![bg fit right](./assets/Festigkeitsuebersicht.png)
+![bg fit right:45%](./assets/Festigkeitsuebersicht.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bild: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
@@ -94,7 +90,7 @@ Die zentrale fehlerhafte Annahme: alle Bindungen versagen **gleichzeitig**. Das 
 - Bei **Polymeren**: Ein kurzes Kettensegment verschiebt sich zuerst → Verschiebung pflanzt sich fort → nur wenige Bindungen gleichzeitig gelöst → $R_m \ll \sigma_\text{ideal}$
 - Bei **Metallen**: Analoger Mechanismus über **Versetzungen**
 
-<div class="highlight">
+<div class="kasten">
 
 **Analogie:** Ein großer Teppich wird nicht als Ganzes verschoben, sondern durch eine lokale Falte, die durchgeschoben wird. Nur lokal werden „Bindungen" (Reibung) gelöst — der Kraftaufwand ist minimal.
 
@@ -109,10 +105,6 @@ Die zentrale fehlerhafte Annahme: alle Bindungen versagen **gleichzeitig**. Das 
 
 ## Keramiken — Warum spröde?
 
-<div class="two-col">
-
-<div>
-
 ### ① Großer Burgersvektor
 - Komplizierter Kristallaufbau → größere $\vec{b}$
 - Linienspannung $T \propto b^2$ deutlich höher
@@ -124,14 +116,10 @@ Die zentrale fehlerhafte Annahme: alle Bindungen versagen **gleichzeitig**. Das 
 - → zusätzliche Energiebarriere
 
 
-</div>
-
-<div>
-
-
 ---
 
-### Konsequenz
+## Keramiken — Konsequenzen
+
 - Keine plastische Verformung möglich
 - Versagen **elastisch-spröde**
 - Bruchdehnung ~0,5 % statt 25 %
@@ -139,14 +127,10 @@ Die zentrale fehlerhafte Annahme: alle Bindungen versagen **gleichzeitig**. Das 
 
 ### Warum Druckfestigkeit > Zugfestigkeit?
 - Unter **Druck**: Risse werden geschlossen
-- Unter **Zug**: Mikrorisse und Poren wirken als Kerben → Spannungskonzentration → Rissöffnung → Bruch bei niedrigen Spannungen
+- Unter **Zug**: Mikrorisse und Poren wirken als Kerben → Bruch bei niedriger Spannung
 
 ### Theoretische Festigkeit wird auch nicht erreicht
 Aber **nicht** wegen Versetzungen — sondern wegen **Mikrorissen und Poren**.
-
-</div>
-
-</div>
 
 <!-- Bild: Festigkeitsübersicht → Abb. 3.2, Keramiken vs. Metalle hervorheben -->
 
@@ -154,7 +138,7 @@ Aber **nicht** wegen Versetzungen — sondern wegen **Mikrorissen und Poren**.
 ---
 
 
-# Beispiel: Festigkeit von Glasfasern
+## Beispiel: Festigkeit von Glasfasern
 
 - Mikrokerben reduzieren die Festigkeit
 - Wahrscheinlichkeit des Auftretens nimmt mit Durchmesser zu
@@ -167,9 +151,7 @@ Aber **nicht** wegen Versetzungen — sondern wegen **Mikrorissen und Poren**.
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bilder aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 
 ---
@@ -185,7 +167,7 @@ Kristalle sind selten perfekt. Bei der Erstarrung entstehen **eingeschobene Halb
 - Wo Halbebene fehlt: Atome gedehnt → **Zugspannungen**
 - Versetzung von **Verzerrungsfeld** umgeben → erhöht Kristallenergie
 
-<div class="highlight">
+<div class="kasten">
 
 Die Versetzung ist das Zentrum des „Teppichtricks" bei Metallen: plastische Verformung bei weit niedrigeren Spannungen als $\sigma_\text{ideal}$ — weil nur **am Ort der Versetzung** Bindungen gleichzeitig gelöst werden.
 
@@ -204,7 +186,7 @@ Liegt Schubspannung $\tau$ an → Versetzung wandert durch den Kristall → ober
 - Vielfaches Wiederholen → gesamte Kristallhälfte gleitet ab
 - Verformung ist **plastisch** — Versetzungen bewegen sich bei Entlastung nicht zurück
 
-<div class="highlight">
+<div class="kasten">
 
 Plastische Verformung findet bei $\tau \ll E/10$ statt — weil nur **lokale Bindungen** aufgebrochen werden müssen.
 
@@ -214,17 +196,13 @@ Plastische Verformung findet bei $\tau \ll E/10$ statt — weil nur **lokale Bin
 
 ![bg  60%](./assets/teppich.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
 ![bg 70%](./assets/versetzungsarten.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
@@ -246,9 +224,7 @@ Plastische Verformung findet bei $\tau \ll E/10$ statt — weil nur **lokale Bin
 
 ![bg right fit](./assets/stufenbewegung.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
@@ -260,18 +236,12 @@ Charakteristikum der Stufenversetzung: $\vec{b} \perp$ Versetzungslinie.
 
 ![bg right fit](./assets/stufenbewegung.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
 
-# Der Burgersvektor — Physische Bedeutung
-
-<div class="two-col">
-
-<div>
+## Der Burgersvektor — Bedeutung
 
 ### Physikalisch
 - $|\vec{b}|$ = Verschiebungsbetrag pro Versetzungsdurchlauf
@@ -284,13 +254,10 @@ Charakteristikum der Stufenversetzung: $\vec{b} \perp$ Versetzungslinie.
 - **Schraubenversetzung**: $\vec{b} \parallel$ Versetzungslinie
 - **Gemischte Versetzung**: Winkel dazwischen
 
-</div>
-
-<div>
-
 ---
 
-### Warum ist $\vec{b}$ minimal?
+## Warum ist $\vec{b}$ minimal?
+
 $\vec{b}$ muss **Translationsvektor** des Gitters sein — nur dann bleibt nach Verschiebung ein identisches Gitter zurück.
 
 | Gitter | Günstigster $\vec{b}$ | Länge | Gleitebene |
@@ -299,10 +266,6 @@ $\vec{b}$ muss **Translationsvektor** des Gitters sein — nur dann bleibt nach 
 | krz | $\frac{a}{2}[111]$ | $\frac{a\sqrt{3}}{2}$ | $\{110\}$ |
 
 Warum nicht $\vec{b} = a[100]$? → Gültig, aber $T \propto b^2$ → **4-fach höhere Energie**
-
-</div>
-
-</div>
 
 <!-- Bild: Vergleich Stufenversetzung / Schraubenversetzung → Abb. 3.5 -->
 
@@ -325,9 +288,9 @@ Experimentelle Werte bestätigen exakt die theoretischen Formeln — $\vec{b}$ i
 
 ---
 
-# Linienspannung einer Versetzung
+## Linienspannung einer Versetzung
 
-Die Versetzung erzeugt ein lokales **Verzerrungsfeld** → erhöht Kristallenergie. Die pro Längeneinheit gespeicherte Energie = **Linienspannung $T$**:
+Lokales **Verzerrungsfeld** → erhöhte Kristallenergie. Gespeicherte Energie pro Länge = **Linienspannung $T$**:
 
 <div class="eq">
 
@@ -337,10 +300,7 @@ $$T \approx \frac{G \cdot b^2}{2}$$
 
 **Herleitung:** Verschiebung der Atome $\propto b$, Kraft für Verschiebung $\propto G \cdot b$ → gespeicherte Energie $\propto G \cdot b^2$.
 
-**Konsequenzen:**
-- Energieaufwand nötig, um Versetzung zu **verlängern** (z. B. durch Krümmen)
-- $b$ sollte so **klein wie möglich** sein → energetisch günstigster Translationsvektor
-- Basis für den **Orowan-Mechanismus**
+**Konsequenzen:** Verlängern (Krümmen) der Versetzung kostet Energie · $b$ möglichst **klein** (energetisch günstigster Translationsvektor) · Basis für den **Orowan-Mechanismus**
 
 ---
 
@@ -371,7 +331,7 @@ $$T \approx \frac{G \cdot b^2}{2}$$
 
 </div>
 
-<div class="highlight">
+<div class="kasten">
 
 Eine **gebogene Versetzung** kann an einem Ende reinen Stufen- und am anderen Ende reinen Schraubencharakter besitzen — dazwischen gemischter Charakter.
 
@@ -381,9 +341,7 @@ Eine **gebogene Versetzung** kann an einem Ende reinen Stufen- und am anderen En
 
 ![](./assets/versetzungsbewegung_Schrauben.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
@@ -417,13 +375,11 @@ Versetzungen verzerren das Gitter → jede Versetzung ist von einem **Spannungsf
 ---
 
 ![](./assets/wechselwirkungen_versetzungen.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
-# Versetzungsmultiplikation — Frank-Read-Quelle
+## Versetzungsmultiplikation — Frank-Read-Quelle
 
 Ausgangspunkt: Versetzung an beiden Enden **blockiert**.
 
@@ -433,7 +389,7 @@ Ausgangspunkt: Versetzung an beiden Enden **blockiert**.
 4. Expandierender **Versetzungsring** + regenerierte Ausgangsversetzung
 5. Prozess wiederholt sich → kontinuierliche **Versetzungsproduktion**
 
-<div class="highlight">
+<div class="kasten">
 
 Versetzungsdichte steigt von $10^{10}$–$10^{12}\,\text{m}^{-2}$ (geglüht) auf bis zu $10^{16}\,\text{m}^{-2}$ nach Kaltverformung — Faktor $\mathbf{10^4}$!
 
@@ -465,14 +421,11 @@ $$F = \tau \cdot l \cdot b$$
 
 ---
 
-# Festigkeitssteigerung — Übersicht
+## Festigkeitssteigerung — Übersicht
 
-<div class="highlight">
+<div class="kasten">
 
-**Grundprinzip:** Plastische Verformung = Versetzungsbewegung.
-Festigkeitssteigerung = **Versetzungsbewegung erschweren**.
-
-Fließwiderstand reiner Metalle: ~1–10 MPa. Alle folgenden Maßnahmen erhöhen diesen Wert.
+**Grundprinzip:** Plastische Verformung = Versetzungsbewegung → Festigkeitssteigerung = **Versetzungsbewegung erschweren**. Fließwiderstand reiner Metalle: ~1–10 MPa.
 
 </div>
 
@@ -510,32 +463,26 @@ Beim Tiefziehen: vorher **Dressieren** (leichtes Walzen) → alle Versetzungen m
 - $\Delta\sigma$ bis **100 MPa**
 
 ![bg right fit](./assets/mischkristallarten.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
 ### Interstitiell (z. B. C in Fe)
-- C Einbau in **Gitterlücken** → passt nicht exakt → Verzerrung
+- C in **Gitterlücken** → Verzerrung
 - C wandert zu Versetzungskernen → **Verankerung**
-- Zum Losreißen: hohe Spannung → **obere Streckgrenze $R_{eH}$**
-- Einmal losgerissen: mobil bei niedrigerer Spannung → **untere Streckgrenze $R_{eL}$**
-- Inhomogene Verformung → **Lüdersbänder** → Fließfiguren beim Tiefziehen
+- Losreißen: hohe Spannung → **obere Streckgrenze $R_{eH}$**
+- danach mobil → **untere Streckgrenze $R_{eL}$**
+- inhomogene Verformung → **Lüdersbänder** (Fließfiguren beim Tiefziehen)
 
-![bg right fit](./assets/mischkristallarten.png)
+![bg right:42% fit](./assets/mischkristallarten.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bild: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
 
 ![bg 50%](./assets/luedersband.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
@@ -571,9 +518,11 @@ $$D = D_0 \cdot e^{-Q/(RT)} \quad \Rightarrow \quad T \approx 0{,}3\text{–}0{,
 
 - **Hohe Temperatur** knapp unter Löslichkeitsgrenze: $g_v$ klein → $r^*$ groß → Keimbildung langsam trotz schneller Diffusion
 - **Niedrige Temperatur**: $g_v$ groß, aber $D$ klein → Keimbildung wieder langsam
-- **Optimum** dazwischen → typische „Nase"
+- **Optimum** dazwischen → typische „Nase“
 
 <!-- Bild: ZTU-Diagramm Al-4Cu mit „Nase" → Abb. 3.16 -->
+
+---
 
 ## Wärmebehandlung (z. B. Al-4Cu)
 
@@ -581,7 +530,7 @@ $$D = D_0 \cdot e^{-Q/(RT)} \quad \Rightarrow \quad T \approx 0{,}3\text{–}0{,
 2. **Abschreckung** (z. B. in Öl) → gelösten Zustand einfrieren
 3. **Auslagern** (100–150 °C) → kontrollierte, feine Ausscheidung
 
-<div class="warn">
+<div class="merke">
 
 ⚠️ Temperaturen > 200 °C: Reaktion zu schnell, Teilchen zu grob und inhomogen verteilt.
 
@@ -626,9 +575,7 @@ Je länger ausgelagert → $r$ wächst → Überalterung → Festigkeitsabnahme.
 ![bg 60%](./assets/festigkeitssteigerung_schneiden.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus dem Skript Werkstoffkunde der TU Braunschweig"
-</div>
+<div class="quelle">Bilder: Skript „Werkstoffkunde“, TU Braunschweig</div>
 
 
 ---
@@ -637,10 +584,12 @@ Je länger ausgelagert → $r$ wächst → Überalterung → Festigkeitsabnahme.
 
 
 
-Versetzungen an Gleitebenen gebunden → können **nicht direkt ins Nachbarkorn** übertreten.
-Stau an Korngrenze → hohe Spannung auf Nachbarkorn → **emittiert neue Versetzungen** → Verformung pflanzt sich fort.
+Versetzungen können **nicht direkt ins Nachbarkorn** übertreten → Stau an der Korngrenze → Nachbarkorn **emittiert neue Versetzungen** → Verformung pflanzt sich fort.
 
-## Hall-Petch-Beziehung
+### Hall-Petch-Beziehung
+
+<div class="columns">
+<div>
 
 <div class="eq">
 
@@ -648,13 +597,16 @@ $$\Delta\sigma_{\text{f.k.}} = \frac{k}{\sqrt{d}}$$
 
 </div>
 
-- $k$: Hall-Petch-Konstante
-- $d$: Korndurchmesser
-- Technisch üblich: $d = 0{,}01$–$0{,}1\,\text{mm}$; bei Al: $\Delta\sigma \approx 20$–$50\,\text{MPa}$
+</div>
+<div>
 
+- $k$: Hall-Petch-Konstante, $d$: Korndurchmesser
+- üblich: $d = 0{,}01$–$0{,}1\,\text{mm}$; Al: $\Delta\sigma \approx 20$–$50\,\text{MPa}$
 
+</div>
+</div>
 
-**Entscheidender Vorteil:** Einziger Mechanismus bei dem die Bruchdehnung **steigt** statt zu sinken → gleichzeitig höhere Festigkeit **und** höhere Zähigkeit.
+**Entscheidender Vorteil:** Einziger Mechanismus, bei dem die Bruchdehnung **steigt** statt zu sinken → gleichzeitig höhere Festigkeit **und** höhere Zähigkeit.
 
 
 
@@ -697,14 +649,16 @@ $$\Delta\sigma_\text{max} \approx R_m - R_{p0,2}$$
 
 
 
-| Mechanismus | Gleichung | $\Delta\sigma$ (Al) | Bruchdehnung | Besonderheit |
-|---|---|---|---|---|
-| Mischkristall | $\Delta\sigma \propto \sqrt{c}$ | bis 100 MPa | ↓ | Subst. oder interstitiell |
-| Teilchenhärtung | Schneiden / Orowan | 200–400 MPa | ↓ | Maximum bei $r_\text{opt}$ |
-| Feinkornhärtung | $\Delta\sigma \propto 1/\sqrt{d}$ | 20–50 MPa | **↑** | Einziger mit ↑ Duktilität |
-| Verformungsverfestigung | $\Delta\sigma \propto \sqrt{\rho}$ | variabel | ↓ | Preiswert, reversibel |
+## Festigkeitssteigerung – Vergleich
 
-<div class="warn">
+| Mechanismus | Gleichung | $\Delta\sigma$ (Al) in MPa | $A$ | Besonderheit |
+|---|---|---|---|---|
+| Mischkristall | $\propto \sqrt{c}$ | bis 100 | ↓ | subst./interstitiell |
+| Teilchen | Schneiden/Orowan | 200–400 | ↓ | Maximum bei $r_\text{opt}$ |
+| Feinkorn | $\propto 1/\sqrt{d}$ | 20–50 | **↑** | einziger mit ↑ $A$ |
+| Verformung | $\propto \sqrt{\rho}$ | variabel | ↓ | preiswert, reversibel |
+
+<div class="merke">
 
 In der Praxis werden **mehrere Mechanismen kombiniert**. Kein einzelner Mechanismus reicht für Hochleistungswerkstoffe.
 

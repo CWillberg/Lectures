@@ -215,7 +215,7 @@ $$\sigma_\text{th} = E \cdot \alpha_L \cdot \Delta T = 210\,000 \cdot 12 \times 
 
 ---
 
-# Thermische Spannung in Verbundwerkstoffen
+## Thermische Spannung in Verbundwerkstoffen
 
 <div class="eq">
 
@@ -337,5 +337,5 @@ $$R_{\text{Si}_3\text{N}_4} = \frac{700 \cdot 30}{300\,000 \cdot 3 \times 10^{-6
 <!-- _class: lead -->
 # Fragen?
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 christian.willberg@h2.de

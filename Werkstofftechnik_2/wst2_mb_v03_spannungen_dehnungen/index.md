@@ -45,7 +45,7 @@ img[alt="ORCID"] {
 
 # Werkstofftechnik II - Dehnungsmaße, Zähigkeit und Spannungs-Dehnungs-Verhalten
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 
 Kontakt: christian.willberg@h2.de
 
@@ -203,9 +203,7 @@ Für $\varepsilon \ll 1$ dominiert der erste Term → $\varphi \approx \varepsil
 
 **Wahre Dehnung:**
 
-$$\varphi_1 = \ln\frac{120}{100} = 0{,}182$$
-
-$$\varphi_2 = \ln\frac{150}{120} = 0{,}223$$
+$$\varphi_1 = \ln\frac{120}{100} = 0{,}182 \qquad \varphi_2 = \ln\frac{150}{120} = 0{,}223$$
 
 $$\varphi_{ges} = \varphi_1 + \varphi_2 = 0{,}405 = \ln\frac{150}{100}\,✓$$
 
@@ -299,14 +297,15 @@ $$\boxed{w = \int_0^{\varepsilon_B} \sigma \, d\varepsilon \quad \left[\frac{\te
 ## Zähigkeit – Einteilung
 
 
-| Werkstoff | Zähigkeit | Festigkeit | Duktilität |
+| Werkstoff | zäh | fest | duktil |
 |---|---|---|---|
 | Gummi | mittel | gering | sehr hoch |
 | Stahl (zäh) | hoch | mittel | hoch |
 | Keramik | gering | hoch | gering |
-| Hochfester Stahl | mittel | sehr hoch | gering |
+| Stahl (hochfest) | mittel | sehr hoch | gering |
 
-![bg right fit](./assets/zaehigkeit.png)
+![bg right:45% fit](./assets/zaehigkeit.png)
+
 
 ---
 
@@ -409,13 +408,21 @@ ist die Grundlage der meisten numerischen Plastizitätsimplementierungen
 | Ideal elastisch            | –            | nein               | Elastizitätsrechnung        |
 | Ideal elastoplastisch      | nein         | ja                 | Traglastanalyse             |
 | Elastisch-linear plastisch | linear ($H$) | ja                 | FEM, Plastizitätssimulation |
+
 ---
 
+
 ## 6. Dehnrate
+
+<div class="columns wide-right">
+<div>
 
 Die **Dehnrate** (Dehngeschwindigkeit) $\dot{\varepsilon}$ beschreibt, wie schnell eine Dehnung aufgebracht wird:
 
 $$\boxed{\dot{\varepsilon} = \frac{d\varepsilon}{dt} \quad \left[\text{s}^{-1}\right]}$$
+
+</div>
+<div>
 
 **Typische Größenordnungen:**
 
@@ -426,6 +433,9 @@ $$\boxed{\dot{\varepsilon} = \frac{d\varepsilon}{dt} \quad \left[\text{s}^{-1}\r
 | Umformung (Walzen, Pressen) | $10^{0}$ – $10^{2}$ |
 | Crash / Impakt | $10^{2}$ – $10^{4}$ |
 | Explosion | $> 10^{6}$ |
+
+</div>
+</div>
 
 ---
 
@@ -506,14 +516,14 @@ $$= 250 \cdot \left[1 + 1{,}199\right] = 250 \cdot 2{,}199 \approx \mathbf{550\,
 
 | Größe | Formel |
 |---|---|
-| Ingenieurdehnung | $\varepsilon = \frac{l-l_0}{l_0}$ |
-| Wahre Dehnung | $\varphi = \ln\frac{l}{l_0} = \ln(1+\varepsilon)$ |
+| Ingenieurdehnung | $\varepsilon = (l-l_0)/l_0$ |
+| Wahre Dehnung | $\varphi = \ln(l/l_0) = \ln(1+\varepsilon)$ |
 | Wahre Spannung | $\sigma_w = \sigma(1+\varepsilon)$ |
-| Brucheinschnürung | $Z = \frac{A_0 - A_u}{A_0}$ |
-| Wahre Bruchdehnung | $\varphi_u = \ln\frac{1}{1-Z}$ |
+| Brucheinschnürung | $Z = (A_0 - A_u)/A_0$ |
+| Wahre Bruchdehnung | $\varphi_u = -\ln(1-Z)$ |
 | Zähigkeit | $w = \int_0^{\varepsilon_B}\sigma\,d\varepsilon$ |
-| Dehnrate | $\dot{\varepsilon} = \frac{v}{l_0}$ |
-| Cowper-Symonds | $\sigma_d = \sigma_0\left[1+\left(\frac{\dot{\varepsilon}}{C}\right)^{1/p}\right]$ |
+| Dehnrate | $\dot{\varepsilon} = v/l_0$ |
+| Cowper-Symonds | $\sigma_d = \sigma_0\,[1+(\dot{\varepsilon}/C)^{1/p}]$ |
 
 ---
 
@@ -578,7 +588,9 @@ $$\begin{Bmatrix} \sigma_{11} \\ \sigma_{22} \\ \sigma_{12} \end{Bmatrix} =
 \begin{Bmatrix} \varepsilon_{11} \\ \varepsilon_{22} \\ 2\varepsilon_{12} \end{Bmatrix}$$
 
 
-Dünnwandige Scheiben, ebene Bleche
+</div>
+
+<div class="hinweis">Dünnwandige Scheiben, ebene Bleche</div>
 
 ---
 
@@ -602,15 +614,13 @@ $$\begin{Bmatrix} \sigma_{11} \\ \sigma_{22} \\ \sigma_{12} \end{Bmatrix} =
 
 <div class="hinweis">Lange Zylinder, Dämme, dicke Wandstrukturen</div>
 
-</div>
-</div>
 
 ---
 
 ## Vielen Dank für Ihre Aufmerksamkeit!
 
 **Kontakt:**
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 
 

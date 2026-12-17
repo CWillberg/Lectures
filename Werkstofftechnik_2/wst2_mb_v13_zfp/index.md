@@ -13,7 +13,7 @@ math: katex
 Ultraschallprüfung**
 ### Grundlagen
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 
 <div style="position: absolute; top: 200px; left: 850px;"> 
@@ -57,23 +57,19 @@ Hochschule Magdeburg-Stendal
 <!-- _class: cols-2 -->
 <div class="ldiv">
 
-![h:350](./assets/Abb1.1s.png)
+![h:300](./assets/Abb1.1s.png)
 
 </div>
 <div class="rdiv">
 
-**Sender – Prüfbereich – Empfänger**, verbunden über ein Medium:
-
-- **Sender:** Lichtquelle (Leuchtdichte, Fokussierung, Farbtemperatur, gerichtet/ungerichtet)
-- **Prüfbereich:** Werkstoff, Oberflächenzustand, Beleuchtungs-/Betrachtungsrichtung, Prüfmerkmale
-- **Empfänger:** Auge, ggf. unterstützt durch Lupe, oder Sensor (CCD-Chip, Kamera, Vidicon)
-- **Medium:** meist Luft, bei Endoskopen auch Glasfaser oder Flüssigkeit
+- **Sender:** Lichtquelle (Leuchtdichte, Farbtemperatur, Richtung)
+- **Prüfbereich:** Werkstoff, Oberfläche, Prüfmerkmale
+- **Empfänger:** Auge (ggf. Lupe) oder Kamera
+- **Medium:** meist Luft, bei Endoskopen Glasfaser
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.1 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 1.1 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -87,20 +83,17 @@ Hochschule Magdeburg-Stendal
 </div>
 <div class="rdiv">
 
-Unterscheidung nach DIN EN 13018 anhand des Strahlengangs:
+Nach DIN EN 13018 (Strahlengang):
+- **Direkt** — Auge sieht die Prüffläche
+- **Indirekt** — über Spiegel, Endoskop, Kamera
 
-- **Direkte Sichtprüfung** — ungestörter Strahlengang Auge–Prüffläche
-- **Indirekte Sichtprüfung** — unterbrochener Strahlengang (Spiegel, Endoskop, Kamera)
-
-Unterscheidung nach Prüftiefe:
-- **Allgemeine/integrale Sichtprüfung** — Übersicht, Gesamteindruck
-- **Spezielle Sichtprüfung** — gezielte Prüfmerkmale, definierte Bedingungen
+Nach Prüftiefe:
+- **Allgemein** — Übersicht
+- **Speziell** — gezielte Prüfmerkmale
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.2 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 1.2 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -143,9 +136,7 @@ $$C = \lambda \cdot f \qquad n_{\text{Medium}} = \frac{C_0}{C_{\text{Medium}}}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.1 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.1 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -171,9 +162,7 @@ $$\frac{\sin\alpha_1}{\sin\alpha_2} = \frac{C_1}{C_2}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.2 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.2 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -181,9 +170,7 @@ $$\frac{\sin\alpha_1}{\sin\alpha_2} = \frac{C_1}{C_2}$$
 
 ![w:400](./assets/Abb2.3s.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.3 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.3 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -219,9 +206,7 @@ $$\Gamma = \frac{\tan\sigma}{\tan\sigma_0}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.4 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.4 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -245,12 +230,7 @@ Messbar per **Luxmeter**; Leuchtdichte über Aufsatzkegel
 
 ![](./assets/Abb2.5s.png)
 
-
-</div>
-
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.5 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.5 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -266,15 +246,13 @@ Messbar per **Luxmeter**; Leuchtdichte über Aufsatzkegel
 
 ![](./assets/Abb2.7s.png)
 
-> ✅ Schräge Beleuchtung verbessert die Erkennbarkeit rauer Oberflächen durch Schattenwurf (Kontrastverbesserung) — senkrechte Beleuchtung verschlechtert sie.
+> Schräges Licht → Schatten → besserer Kontrast auf rauen Oberflächen
 
 </div>
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.6s und 2.7 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.6s und 2.7 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -288,16 +266,14 @@ Messbar per **Luxmeter**; Leuchtdichte über Aufsatzkegel
 </div>
 <div class="rdiv">
 
-- Prüfer müssen nach **DIN EN ISO 9712** ihre Sehfähigkeit nachweisen (Jägertafel, 30 cm, Farbkontraste)
-- Maximale Augenempfindlichkeit bei 555 nm, verschiebt sich bei schlechter Beleuchtung zu 507 nm
+- Sehtest nach **DIN EN ISO 9712** (Jägertafel, 30 cm)
+- Maximale Empfindlichkeit 555 nm (dunkel: 507 nm)
 - **Akkommodation:** Scharfstellung auf unterschiedliche Entfernungen
 - **Adaption:** Anpassung an Leuchtdichte (5–10 min Zäpfchen, bis 30 min Stäbchen)
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.8 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.8 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -319,9 +295,7 @@ Messbar per **Luxmeter**; Leuchtdichte über Aufsatzkegel
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.9 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 2.9 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -400,9 +374,7 @@ Grundausstattung der Längenmesstechnik für Maßkontrollen im Rahmen der VT.
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 3.7s und 3.9 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.7s und 3.9 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -420,9 +392,7 @@ Grundausstattung der Längenmesstechnik für Maßkontrollen im Rahmen der VT.
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 3.10s aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.10s aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -443,9 +413,7 @@ Grundausstattung der Längenmesstechnik für Maßkontrollen im Rahmen der VT.
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 3.11s und 3.15 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.11s und 3.15 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -472,7 +440,7 @@ Sichtprüfung von Innenräumen, wenn Kontrollspiegel nicht ausreichen:
 
 ---
 
-# Starres Endoskop — Aufbau und Blickrichtungen
+# Starres Endoskop
 
 <!-- _class: cols-2 -->
 <div class="ldiv">
@@ -491,9 +459,7 @@ Sichtprüfung von Innenräumen, wenn Kontrollspiegel nicht ausreichen:
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 3.18s und 3.19 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.18s und 3.19 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -512,9 +478,7 @@ Sichtprüfung von Innenräumen, wenn Kontrollspiegel nicht ausreichen:
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 3.21 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.21 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -537,9 +501,7 @@ Sichtprüfung von Innenräumen, wenn Kontrollspiegel nicht ausreichen:
 </div>
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 3.22s und 3.23 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.22s und 3.23 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -573,9 +535,7 @@ Sichtprüfung von Innenräumen, wenn Kontrollspiegel nicht ausreichen:
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-   https://www.ndt.net/article/dgzfp03/papers/v49/fig6.jpg
-</div>
+<div class="quelle">https://www.ndt.net/article/dgzfp03/papers/v49/fig6.jpg</div>
 
 ---
 
@@ -617,9 +577,7 @@ Videokameras nehmen überwiegend **reflektierte** Strahlung auf, thermische Kame
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 3.32 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 3.32 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -640,9 +598,7 @@ Videokameras nehmen überwiegend **reflektierte** Strahlung auf, thermische Kame
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 4.17s und 4.18 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Sichtprüfung"
-</div>
+<div class="quelle">Abb. 4.17s und 4.18 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Sichtprüfung“</div>
 
 ---
 
@@ -696,15 +652,13 @@ Videokameras nehmen überwiegend **reflektierte** Strahlung auf, thermische Kame
 </div>
 <div class="rdiv">
 
-**Röntgenröhre:** Elektronen werden von Kathode zu Anode (Wolfram-Target) beschleunigt und dort abgebremst → Bremsspektrum + charakteristische Strahlung. Wirkungsgrad bei 200 kV nur ca. 1 %!
+**Röntgenröhre:** Elektronen werden an der W-Anode abgebremst → Bremsspektrum + charakteristische Linien; Wirkungsgrad ≈ 1 %
 
-**Gammastrahlung:** entsteht durch Kernzerfall radioaktiver Isotope (Ir-192, Co-60, Se-75) → diskretes Linienspektrum, feste Energie, nicht regelbar
+**Gamma:** Kernzerfall (Ir-192, Co-60, Se-75) → Linienspektrum, nicht regelbar
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.3 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung"
-</div>
+<div class="quelle">Abb. 1.3 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung“</div>
 
 ---
 
@@ -720,9 +674,7 @@ Videokameras nehmen überwiegend **reflektierte** Strahlung auf, thermische Kame
 
 Röntgen-/Gammastrahlung: Energiebereich ca. 10 keV (weich) bis 100 MeV (ultrahart). Defektoskopie mit Isotopen: ca. 200 keV bis 1,2 MeV; mit Röntgenröhren: 100–450 keV, mit Beschleunigern bis 15–30 MeV.
 </div>
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.1 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung"
-</div>
+<div class="quelle">Abb. 1.1 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung“</div>
 
 ---
 
@@ -757,9 +709,7 @@ $$H^* = H_0^* \cdot e^{-\mu \cdot s}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.2 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung"
-</div>
+<div class="quelle">Abb. 2.2 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung“</div>
 
 ---
 
@@ -824,16 +774,14 @@ $$C_{sp} = \frac{\mu}{1+k}$$
 </div>
 <div class="rdiv">
 
-- Weist die erreichte **Bildgüte** einer Aufnahme nach (DIN EN ISO 19232)
-- **Drahtsteg-BPK:** 19 Drähte abgestufter Dicke — Bildgütezahl = Nummer des dünnsten noch erkennbaren Drahts
-- **Stufe-Loch-BPK:** Stufenkeil mit Bohrungen
-- Wird strahlerseitig (filmfern) auf das Prüfstück gelegt — ungünstigste Position
+- Nachweis der **Bildgüte** (DIN EN ISO 19232)
+- **Drahtsteg:** 19 Drähte; Bildgütezahl = dünnster sichtbarer Draht
+- **Stufe-Loch:** Stufenkeil mit Bohrungen
+- Liegt strahlerseitig (ungünstigste Position)
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 6.13 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung"
-</div>
+<div class="quelle">Abb. 6.13 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung“</div>
 
 ---
 
@@ -853,13 +801,11 @@ $$C_{sp} = \frac{\mu}{1+k}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 13.2 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung"
-</div>
+<div class="quelle">Abb. 13.2 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung“</div>
 
 ---
 
-# Typische Schweißnahtfehler im Durchstrahlungsbild
+# Schweißnahtfehler im Röntgenbild
 
 <!-- _class: cols-2 -->
 <div class="ldiv">
@@ -876,13 +822,11 @@ Bewertung: rundliche vs. längliche Anzeigen getrennt beurteilen
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 13.9 und 13.18 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung"
-</div>
+<div class="quelle">Abb. 13.9 und 13.18 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Durchstrahlungsprüfung“</div>
 
 ---
 
-# Regelwerke und Bewertung (Kurzüberblick)
+## Regelwerke und Bewertung (Kurzüberblick)
 
 - **DIN EN ISO 17636-1/-2** — Durchstrahlungsprüfung von Schweißverbindungen (Film / digitale Detektoren)
 - **DIN EN 12681** — Durchstrahlungsprüfung von Gussstücken
@@ -893,7 +837,7 @@ Bewertung: rundliche vs. längliche Anzeigen getrennt beurteilen
 
 ---
 
-# Zusammenfassung — Durchstrahlungsprüfung (RT)
+## Zusammenfassung — Durchstrahlungsprüfung (RT)
 
 - RT nutzt Röntgen-/Gammastrahlung, ausgewertet über das **Schwächungsgesetz** $H^* = H_0^* e^{-\mu s}$
 - Nachweis primär von **Volumenfehlern**; Rissnachweis stark orientierungsabhängig
@@ -940,9 +884,7 @@ $$c = \lambda \cdot f$$
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.2 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.2 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -965,9 +907,7 @@ $$c = \lambda \cdot f$$
 </div>
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 1.3 und 1.6 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.3 und 1.6 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -991,9 +931,7 @@ $$c = \lambda \cdot f$$
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 1.7 und 1.9 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.7 und 1.9 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1015,13 +953,11 @@ $$R = \frac{Z_2 - Z_1}{Z_2 + Z_1} \qquad D = \frac{2 Z_2}{Z_2 + Z_1}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.10u aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.10u aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
-# Reflexion, Brechung und Wellenumwandlung bei Schrägeinfall
+# Schrägeinfall: Reflexion, Brechung
 
 <!-- _class: cols-2 -->
 <div class="ldiv">
@@ -1041,9 +977,7 @@ Beim Übergang in ein Medium mit anderer Schallgeschwindigkeit können aus einer
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.14 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.14 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1057,46 +991,42 @@ Beim Übergang in ein Medium mit anderer Schallgeschwindigkeit können aus einer
 </div>
 <div class="rdiv">
 
-- **1. Kritischer Winkel:** Brechungswinkel der Longitudinalwelle = 90° → nur noch **Transversalwelle** im Bauteil (z. B. Plexiglas/Stahl: ca. 27,6°)
-- **2. Kritischer Winkel:** auch die Transversalwelle wird total reflektiert (ca. 57,3°) → **Oberflächenwelle**
-- Nutzbarer Arbeitsbereich für reine Transversalwellenprüfung dazwischen
+- **1. kritischer Winkel** (Plexiglas/Stahl ≈ 27,6°): L-Welle bei 90° → nur **Transversalwelle**
+- **2. kritischer Winkel** (≈ 57,3°): auch T-Welle reflektiert → **Oberflächenwelle**
+- Dazwischen: reine Transversalwellenprüfung
 
 
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.16 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.16 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
-# Schallschwächung — Absorption und Streuung
+# Schallschwächung
 
 <!-- _class: cols-2 -->
 <div class="ldiv">
 
 ![](./assets/Abb1.25u.png)
 
-> ⚠️ Die Nachweisgrenze ist erreicht, wenn die Gefügestreuung genauso groß wird wie die Streuung am gesuchten Reflektor.
+> Nachweisgrenze: Gefügestreuung so groß wie das Fehlerecho
 </div>
 <div class="rdiv">
 
-- **Absorption:** Umwandlung von Schallenergie in Wärme (innere Reibung) — bis ca. 600 °C meist vernachlässigbar
-- **Streuung:** an Korngrenzen, Graphitlamellen oder Fasern — erzeugt "**Gras**"-Echos
-- Streuung wächst mit **abnehmender Wellenlänge** (steigender Frequenz) im Verhältnis zur Korngröße
+- **Absorption:** Schall → Wärme, meist klein
+- **Streuung:** an Korngrenzen, Graphit, Fasern → „**Gras**“-Echos
+- Streuung wächst mit der **Frequenz** (relativ zur Korngröße)
 
 
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 1.25 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.25 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
-# Ultraschallerzeugung — Piezoelektrischer Effekt
+## Ultraschallerzeugung — Piezoelektrischer Effekt
 
 - **Direkter piezoelektrischer Effekt:** mechanische Verformung eines Kristalls erzeugt elektrische Ladung → **Empfänger**
 - **Indirekter piezoelektrischer Effekt:** elektrische Wechselspannung erzeugt mechanische Schwingung → **Sender**
@@ -1126,9 +1056,7 @@ $$f = \frac{c}{2d}$$
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 1.28 und 1.29 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.28 und 1.29 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 
 ---
@@ -1139,9 +1067,7 @@ $$f = \frac{c}{2d}$$
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 1.30 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 1.30 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1162,9 +1088,7 @@ $$f = \frac{c}{2d}$$
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.1 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 2.1 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1199,9 +1123,7 @@ $$N = \frac{D^2 \cdot f}{4 \cdot c}$$
 
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 2.16 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 2.16 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1215,16 +1137,14 @@ $$N = \frac{D^2 \cdot f}{4 \cdot c}$$
 </div>
 <div class="rdiv">
 
-- Longitudinalwelle im Vorsatzkeil → Brechung erzeugt Transversalwelle im Prüfling
-- Übliche Einschallwinkel in Stahl: **35°–80°**, Standard 45°, 60°, 70°
-- Kennzeichnung auf dem Prüfkopf: Nennfrequenz, Nenneinschallwinkel, **Schallaustrittspunkt** (x-Maß)
-- Bevorzugter Einsatz: **Schweißnahtprüfung** (z. B. Flankenbindefehler)
+- L-Welle im Keil → Brechung → T-Welle im Prüfling
+- Winkel in Stahl **35°–80°** (meist 45°, 60°, 70°)
+- Angaben: Frequenz, Winkel, **Schallaustrittspunkt**
+- Einsatz: **Schweißnähte** (Flankenbindefehler)
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 2.20u aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 2.20u aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1254,9 +1174,7 @@ $$N = \frac{D^2 \cdot f}{4 \cdot c}$$
 </div>
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 18px;"> 
-    Abb. 4.13 und 4.15 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 4.13 und 4.15 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1275,29 +1193,27 @@ $$N = \frac{D^2 \cdot f}{4 \cdot c}$$
 ---
 
 
-# Ankopplungstechnik — Kontakt- und Flieswassertechnik
+# Ankopplungstechnik
 
 <!-- _class: cols-2 -->
 <div class="ldiv">
 
 ![](./assets/Abb7.6u.png)
 
-- **Kontakttechnik:** Koppelmittel (Wasser, Öl, Gel) füllt den Luftspalt zwischen Prüfkopf und Bauteil
+- **Kontakt:** Koppelmittel (Wasser, Öl, Gel) füllt den Luftspalt
 
 </div>
 <div class="rdiv">
 
 
-- **Spalttechnik:** definierter Wasserfilm zwischen Prüfkopf und Oberfläche — für mechanisierte Prüfung
-- **Tauchtechnik:** Prüfkopf und Bauteil vollständig im Wasserbad — ermöglicht Fokussierung
+- **Spalt:** definierter Wasserfilm, mechanisiert
+- **Tauchen:** alles im Wasserbad, fokussierbar
 
-> ⚠️ Ohne Koppelmittel wird nahezu die gesamte Schallenergie an der Luftschicht reflektiert — keine sinnvolle Prüfung möglich.
+> Ohne Koppelmittel wird fast alles an der Luft reflektiert.
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 7.6 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 7.6 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 ---
 
@@ -1315,7 +1231,7 @@ $$d = \frac{c \cdot t}{2}$$
 
 ---
 
-# Schweißnahtprüfung — Aufbau und Wärmeeinflusszone
+# Schweißnahtprüfung mit Ultraschall
 
 <!-- _class: cols-2 -->
 <div class="ldiv">
@@ -1325,15 +1241,13 @@ $$d = \frac{c \cdot t}{2}$$
 </div>
 <div class="rdiv">
 
-- Mehrlagenschweißung vermeidet grobes Gussgefüge — jede Lage "wärmebehandelt" die darunterliegende
-- **Wärmeeinflusszone (WEZ):** kritischer Bereich neben der Naht, oft rissanfällig — muss auf definierter Breite mitgeprüft werden
-- Typische Fehler: Bindefehler, Risse (flächenhaft); Poren, Schlacke, Lunker (volumenhaft)
+- Mehrlagig: jede Lage glüht die vorige
+- **WEZ** neben der Naht ist rissanfällig → mitprüfen
+- Fehler: flächig (Bindefehler, Risse), volumig (Poren, Schlacke)
 
 </div>
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Abb. 13.2 aus K. Schiebold "Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung"
-</div>
+<div class="quelle">Abb. 13.2 aus K. Schiebold „Zerstörungsfreie Werkstoffprüfung – Ultraschallprüfung“</div>
 
 
 ---
@@ -1346,7 +1260,7 @@ $$d = \frac{c \cdot t}{2}$$
 
 ---
 
-# Zusammenfassung — Ultraschallprüfung (UT)
+## Zusammenfassung — Ultraschallprüfung (UT)
 
 - UT nutzt **mechanische Wellen** und die Reflexion an **Impedanzsprüngen** — kein Strahlenschutz nötig
 - Physikalische Basis: Wellenarten, Snelliussches Brechungsgesetz, kritische Winkel, Schallschwächung
@@ -1362,4 +1276,4 @@ $$d = \frac{c \cdot t}{2}$$
 
 # Fragen?
 
-Prof. Dr.-Ing. Christian Willberg | Hochschule Magdeburg-Stendal
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183) | Hochschule Magdeburg-Stendal

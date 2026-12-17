@@ -229,10 +229,14 @@ $$U(r) = 4\varepsilon \left[\left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\si
 | 0,382 | | | | |
 | 0,500 | | | | |
 
----
 </div>
 
+---
+
+## Schritt 3 – Lennard-Jones-Potenzial
+
 <div class="aufgabe">
+
 **b)** Bei welchem Abstand $r_0$ liegt das Potenzialminimum? Leiten Sie $r_0$ aus der Bedingung $dU/dr = 0$ her.
 
 **c)** Welchem physikalischen Zustand entspricht $r = \sigma$?
@@ -388,6 +392,12 @@ $$E = \frac{(2 \times 1{,}602\times10^{-19})^2}{4\pi\varepsilon_0 \times 0{,}210
 $$= -8{,}99\times10^9 \cdot \frac{4 \times 2{,}566\times10^{-38}}{2{,}10\times10^{-10}} \approx -4{,}40\times10^{-18}\,\text{J} \approx \mathbf{-27{,}5\,\text{eV}}$$
 
 (Faktor 4 durch doppelte Ladungen → deutlich stärkere Bindung als NaCl mit −5,1 eV)
+
+</div>
+
+---
+
+<div class="loesung">
 
 **c)** Umstellen nach $\varepsilon$:
 

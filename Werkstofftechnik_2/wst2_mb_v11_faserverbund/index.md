@@ -48,11 +48,9 @@ Hochschule Magdeburg-Stendal
 </div>
 <div class="rdiv">
 
-> **Werkstofftechnische Einordnung**
+> **Einordnung:** FKV gehören zu den **Verbundwerkstoffen** – neben Metallen, Keramiken und Polymeren.
 >
-> FKV gehören zu den **Verbundwerkstoffen** — eine der großen Werkstoffgruppen neben Metallen, Keramiken und Polymeren.
->
-> Besonderheit: FKV sind streng genommen **Konstruktionen**, keine reinen Werkstoffe — Faser und Matrix behalten ihre Identität.
+> Streng genommen sind FKV **Konstruktionen**: Faser und Matrix behalten ihre Identität.
 
 </div>
 
@@ -94,29 +92,28 @@ Verschiedene Werkstoffe werden kombiniert, so dass Eigenschaften entstehen, die 
 
 <div class="ldiv">
 
-### Luft- und Raumfahrt
-- Hohes Festigkeits/Steifigkeits-Gewichtsverhältnis
+**Luft- und Raumfahrt**
+- Hohe spezifische Festigkeit/Steifigkeit
 - Schadens-, Korrosionstoleranz
 - Wartbarkeit / Reparierbarkeit
 
-### Bauwesen
-- Widerstand gegen Umwelteinflüsse und Korrosion
+**Bauwesen**
+- Beständig gegen Umwelt und Korrosion
 - Langlebigkeit
 
 </div>
 <div class="rdiv">
 
-### Schifffahrt
+**Schifffahrt**
 - Salzwasserbeständigkeit
 - Schlagtoleranz, lange Lebensdauer
 
-### Landtransport
-- Kosten
-- Einfache Fertigbarkeit
+**Landtransport**
+- Kosten, einfache Fertigung
 
-### Weitere
+**Weitere**
 - Dichtheit, Chemiebeständigkeit
-- Sport, Medizintechnik, Windenergie …
+- Sport, Medizin, Windenergie …
 
 </div>
 
@@ -129,16 +126,12 @@ Verschiedene Werkstoffe werden kombiniert, so dass Eigenschaften entstehen, die 
 ![bg 60%](../../assets/Figures/FKV/Energietraeger.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus M. Wiedemann "Systemleichtbau für die Luftfahrt"
-</div>
+<div class="quelle">Bild aus M. Wiedemann „Systemleichtbau für die Luftfahrt“</div>
 
 ---
 
 ![bg 60%](./assets/energieverbrauch.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -157,14 +150,12 @@ Verschiedene Werkstoffe werden kombiniert, so dass Eigenschaften entstehen, die 
 </div>
 <div class="rdiv">
 
-> **Werkstofftechnische Perspektive**
->
-> Leichtbau ist **kein Selbstzweck** — es geht um das Verhältnis von Eigenschaft zu Gewicht:
+> Leichtbau ist **kein Selbstzweck** – es zählt Eigenschaft pro Gewicht:
 >
 > - Spezifische Festigkeit: $R/\rho$
 > - Spezifische Steifigkeit: $E/\rho$
 >
-> FKV erreichen hier Werte, die metallische Werkstoffe **nicht bieten** können — zumindest in Faserrichtung.
+> FKV übertreffen hier Metalle – zumindest in Faserrichtung.
 
 </div>
 
@@ -172,9 +163,7 @@ Verschiedene Werkstoffe werden kombiniert, so dass Eigenschaften entstehen, die 
 
 ![bg 80%](../../assets/Figures/FKV/Masseverteilung.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus M. Wiedemann "Systemleichtbau für die Luftfahrt"
-</div>
+<div class="quelle">Bild aus M. Wiedemann „Systemleichtbau für die Luftfahrt“</div>
 
 
 
@@ -218,9 +207,7 @@ Verschiedene Werkstoffe werden kombiniert, so dass Eigenschaften entstehen, die 
 - Metall-Matrix (MMC)
 - Keramik-Matrix (CMC)
 
-> **Werkstofftechnische Einordnung:**
->
-> FKV = Untergruppe der Faserverbunde mit **Kunststoff-Matrix** (Duroplaste oder Thermoplaste)
+> FKV = Faserverbunde mit **Kunststoff-Matrix** (Duroplast oder Thermoplast)
 
 </div>
 
@@ -299,11 +286,10 @@ GF = Glas, CF = Kohlenstoff, AF = Aramid
 </div>
 <div class="rdiv">
 
->
-> - **Glasfaser** ist **isotrop** — gleiche Eigenschaften in alle Richtungen
-> - **C- und Aramidfaser** sind **anisotrop** — unterschiedliche E-Moduln längs und quer
-> - Fasern sind grundsätzlich **spröde** — keine plastische Verformung!
-> - Festigkeitswerte sind **statistisch verteilt** (Weibull)
+- **Glasfaser** ist **isotrop**
+- **C- und Aramidfaser** sind **anisotrop** – E-Modul längs ≠ quer
+- Fasern sind **spröde** – keine plastische Verformung
+- Festigkeit ist **statistisch verteilt** (Weibull)
 
 </div>
 
@@ -315,25 +301,25 @@ GF = Glas, CF = Kohlenstoff, AF = Aramid
 
 <div class="ldiv">
 
-### Glasfaser
-- Schmelze bei ~1400°C
-- Düsen → Ziehen → Schlichte
-- **E-Glas** (elektrisch), **S-Glas** (high strength)
-- Kostengünstig
+**Glasfaser**
+- Schmelze bei ~1400 °C → Düsen → Ziehen → Schlichte
+- **E-Glas** (elektrisch), **S-Glas** (hochfest); günstig
 
-### Kohlenstofffaser
-- Aus PAN-Precursor (Polyacrylnitril)
-- Stabilisieren → Karbonisieren (1300°C) → ggf. Graphitisieren (>2000°C)
-- HT (high tenacity) vs. HM (high modulus)
+**Kohlenstofffaser**
+- Aus PAN (Polyacrylnitril)
+- Stabilisieren → Karbonisieren (1300 °C) → ggf. Graphitisieren (> 2000 °C)
+- HT (hochfest) oder HM (hochsteif)
 
 </div>
 <div class="rdiv">
 
-### Aramidfaser
+**Aramidfaser**
 - Aus Lösung gesponnen (Kevlar®, Twaron®)
 - Hohe Schlagzähigkeit
 - Empfindlich gegen UV und Feuchtigkeit
 - Schlecht zerspanbar
+
+</div>
 
 
 
@@ -348,17 +334,15 @@ GF = Glas, CF = Kohlenstoff, AF = Aramid
 **Die Matrix …**
 - umgibt und bettet die Fasern ein
 - fixiert Fasern in der vorgegebenen Position
-- überträgt **Schubkräfte** zwischen den Fasern
-- schützt Fasern vor Umwelteinflüssen
-- bestimmt die **Temperatur- und Chemikalienbeständigkeit**
+- überträgt **Schubkräfte** zwischen Fasern
+- schützt Fasern vor der Umwelt
+- bestimmt **Temperatur- und Chemikalienbeständigkeit**
 - bestimmt die **Druckfestigkeit** (Stützwirkung!)
 
 </div>
 <div class="rdiv">
 
-> **Kritischer Punkt**
->
-> Obwohl die Matrix unverzichtbar ist, stellt sie **häufig den Schwachpunkt** des Werkstoffs dar:
+> Die Matrix ist **häufig der Schwachpunkt**:
 >
 > - Niedrigere Festigkeit als Fasern
 > - Kriechneigung
@@ -409,11 +393,10 @@ GF = Glas, CF = Kohlenstoff, AF = Aramid
 
 # Grenzfläche Faser–Matrix
 
-<!-- _class: cols-2 -->
 
-<div class="ldiv">
 
-Die **Grenzfläche** (Interface) ist entscheidend für die Verbundfestigkeit:
+
+Die **Grenzfläche** bestimmt die Verbundfestigkeit:
 
 - **Schlichte**: Beschichtung auf der Faser ab Werk
   - Schutzfunktion bei Verarbeitung
@@ -422,19 +405,21 @@ Die **Grenzfläche** (Interface) ist entscheidend für die Verbundfestigkeit:
   - Silane bei GF
   - Oberflächenbehandlung bei CF (Oxidation, Sizing)
 
-</div>
-<div class="rdiv">
 
-> **Werkstofftechnisch:**
->
-> Eine **gute Haftung** ist essenziell für:
+
+---
+
+# Grenzfläche Faser–Matrix
+
+
+> **Gute Haftung** ist nötig für:
 > - Hohe $R^+_\perp$ (Querzugfestigkeit)
 > - Hohe $R_{\perp\parallel}$ (Schubfestigkeit)
 > - Hohe $R^-_\parallel$ (Druckfestigkeit, Stützwirkung)
 >
-> Aber: Zu gute Haftung → sprödes Versagen (Riss geht durch Matrix statt Umlenken an der Grenzfläche)
+> Zu gute Haftung → sprödes Versagen (Riss wird nicht umgelenkt)
 
-</div>
+
 
 ---
 
@@ -444,9 +429,8 @@ Die **Grenzfläche** (Interface) ist entscheidend für die Verbundfestigkeit:
 
 # Der Mehrschichten-Verbund (MSV)
 
-<!-- _class: cols-2 -->
 
-<div class="ldiv">
+
 
 **Warum mehrere Schichten?**
 
@@ -456,8 +440,12 @@ Kräfte in der Bauteilebene wirken in **verschiedenen Richtungen und Beträgen**
 
 → Schichten **gestapelt und verklebt** = Laminat / MSV
 
-</div>
-<div class="rdiv">
+
+
+---
+
+# Der Mehrschichten-Verbund (MSV)
+
 
 **Begriffe im Überblick**
 
@@ -468,17 +456,16 @@ Kräfte in der Bauteilebene wirken in **verschiedenen Richtungen und Beträgen**
 | **Lamina / Ply** | Einzelschicht |
 | **UD-Schicht** | häufigster Schichttyp |
 
-> „Schicht" kann Fertigungsschicht oder mechanische UD-Schicht bedeuten → immer **Faserorientierung angeben**!
+> „Schicht“ ist mehrdeutig → immer **Faserorientierung angeben**!
 
-</div>
+
 
 ---
 
 # Die UD-Schicht — Grundelement des MSV
 
-<!-- _class: cols-2 -->
 
-<div class="ldiv">
+
 
 **Idealisierende Annahmen:**
 
@@ -489,23 +476,25 @@ Kräfte in der Bauteilebene wirken in **verschiedenen Richtungen und Beträgen**
 
 → Basis aller mechanischen Berechnungen
 
-</div>
-<div class="rdiv">
+![w:420](./assets/UD-verbund.png)
 
-> **Werkstofftechnische Realität:**
->
-> Keine dieser Annahmen ist **exakt** erfüllt:
->
-> - Fasern haben lokale **Welligkeiten** (Fehlorientierung)
-> - Faserverteilung ist **inhomogen** (harzreiche Zonen)
-> - Haftung ist nicht perfekt
-> - Es existieren **Poren** und Einschlüsse
->
-> → Theorie liefert **obere Schranken**, die real nicht erreicht werden
 
-![](./assets/UD-verbund.png)
 
-</div>
+---
+
+# Die UD-Schicht — Grundelement des MSV
+
+
+> **Realität:** keine Annahme ist exakt erfüllt
+>
+> - lokale **Welligkeiten** der Fasern
+> - **inhomogene** Verteilung (harzreiche Zonen)
+> - Haftung nicht perfekt
+> - **Poren** und Einschlüsse
+>
+> → Theorie liefert **obere Schranken**
+
+
 
 ---
 
@@ -517,7 +506,7 @@ Kräfte in der Bauteilebene wirken in **verschiedenen Richtungen und Beträgen**
 
 **Weitere Halbzeugformen:**
 
-- **Gewebe** — zwei Faserrichtungen (0°/90°), mechanisch als zwei UD-Schichten behandelbar
+- **Gewebe** — 0°/90°, rechnerisch wie zwei UD-Schichten
 - **Gelege** (NCF) — mehrere Richtungen, nicht verwoben
 - **Geflechte** — für Rohre, gekrümmte Strukturen
 - **Matten** — Kurzfasern, quasi-isotrop
@@ -530,9 +519,7 @@ Kräfte in der Bauteilebene wirken in **verschiedenen Richtungen und Beträgen**
 - **Glare®** (Al-Bleche + GF-UD-Schichten)
 - **Sandwich** (Deckschichten + Kern)
 
-> **Werkstofftechnische Parallele:**
->
-> Sperrholz nutzt das **gleiche Prinzip** wie ein FKV-Laminat: Kreuzweise angeordnete Schichten gleichen die Anisotropie der Einzelschicht aus.
+> **Sperrholz** nutzt dasselbe Prinzip: kreuzweise Schichten gleichen die Anisotropie aus.
 
 </div>
 
@@ -540,9 +527,8 @@ Kräfte in der Bauteilebene wirken in **verschiedenen Richtungen und Beträgen**
 
 # Designvariablen eines Laminats
 
-<!-- _class: cols-2 -->
 
-<div class="ldiv">
+
 
 Im Gegensatz zu Stahl/Al hat der FKV-Konstrukteur **mehr Freiheitsgrade:**
 
@@ -554,22 +540,26 @@ Im Gegensatz zu Stahl/Al hat der FKV-Konstrukteur **mehr Freiheitsgrade:**
 
 → Material und Struktur werden **gleichzeitig** entworfen
 
-</div>
-<div class="rdiv">
+
+
+---
+
+# Designvariablen eines Laminats
+
 
 **Rechnerische vs. experimentelle Methode**
 
 | | Experiment | Rechnung |
 |---|---|---|
 | Aufwand | hoch | gering |
-| Varianten | ❌ | ✅ |
-| Optimierung | ❌ | ✅ |
+| Varianten | kaum | viele |
+| Optimierung | nein | ja |
 
 → Rechnerische Methode ist der **Standardweg**
 
 
 
-</div>
+
 
 ---
 
@@ -606,7 +596,7 @@ Im Gegensatz zu Stahl/Al hat der FKV-Konstrukteur **mehr Freiheitsgrade:**
 
 ---
 
-# Typische Kennwerte — UD-Schicht vs. Metall
+## Typische Kennwerte — UD-Schicht vs. Metall
 
 | Kennwert | Stahl S355 | Al 7075 | GF-EP UD | CF(HT)-EP UD |
 |---|---|---|---|---|
@@ -645,9 +635,7 @@ $$\varphi = \frac{V_f}{V_\text{Verbund}} = \frac{A_f}{A_\text{Verbund}} = \frac{
 ![bg right fit](./assets/faservolumenanteil.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -728,7 +716,7 @@ $$\rho_\text{Verbund} = \varphi \cdot \rho_f + (1-\varphi) \cdot \rho_m$$
 | Stahl | 7,85 |
 | Aluminium | 2,80 |
 
-> CFK ist etwa **5× leichter als Stahl** und fast **2× leichter als Aluminium**
+> CFK: ca. **1/5 von Stahl**, ca. **1/2 von Aluminium**
 
 </div>
 
@@ -752,9 +740,7 @@ $$\rho_\text{Verbund} = \varphi \cdot \rho_f + (1-\varphi) \cdot \rho_m$$
 
 ![bg right fit](../../assets/Figures/FKV/faserformen.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -779,9 +765,7 @@ $$\rho_\text{Verbund} = \varphi \cdot \rho_f + (1-\varphi) \cdot \rho_m$$
 
 ![right bg fit](../../assets/Figures/FKV/Faserfestigkeit_glas.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden" für Glasfasern
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“ für Glasfasern</div>
 
 
 ---
@@ -803,9 +787,7 @@ $$\rho_\text{Verbund} = \varphi \cdot \rho_f + (1-\varphi) \cdot \rho_m$$
 
 ![](../../assets/Figures/FKV/verstrecken_von_fasern.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden" 
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -908,9 +890,7 @@ Pflanzenfasern: Innenverkleidungen (Pkw)
 
 ![bg right fit](../../assets/Figures/FKV/SiO2Baugruppen.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 
 ---
@@ -930,9 +910,7 @@ Pflanzenfasern: Innenverkleidungen (Pkw)
 ---
 
 ![bg fit](../../assets/Figures/FKV/herstellung_glasfaser.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild entmommen aus der Vorlesung "Leichtbau mit Faserverbunden" SS2008 von Prof. Dr.-Ing. Klaus Rohwer"
-</div>
+<div class="quelle">Bild entnommen aus der Vorlesung „Leichtbau mit Faserverbunden“ SS2008 von Prof. Dr.-Ing. Klaus Rohwer</div>
 
 ---
 
@@ -1005,7 +983,7 @@ Pflanzenfasern: Innenverkleidungen (Pkw)
 
 ---
 
-# Glasfaser - Mechanisches Verhalten
+## Glasfaser - Mechanisches Verhalten
 
 **Spannungs-Dehnungs-Verhalten reine Faser:**
 - Linear-elastisch bis Bruch
@@ -1013,9 +991,7 @@ Pflanzenfasern: Innenverkleidungen (Pkw)
 - Spröder Bruch
 
 ![bg right 70%](../../assets/Figures/FKV/Spannung_dehnung_fasern.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild entmommen aus der Vorlesung "Leichtbau mit Faserverbunden" SS2008 von Prof. Dr.-Ing. Klaus Rohwer"
-</div>
+<div class="quelle">Bild entnommen aus der Vorlesung „Leichtbau mit Faserverbunden“ SS2008 von Prof. Dr.-Ing. Klaus Rohwer</div>
 
 ---
 
@@ -1043,14 +1019,12 @@ Pflanzenfasern: Innenverkleidungen (Pkw)
 E = Electrical (Standard), R = Resistance, S = Strength
 C = Chemical resistant, D = Dielectric
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Tabelle aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Tabelle aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 
 ---
 
-# Temperatureinfluss
+## Temperatureinfluss
 
 **Tiefe Temperaturen:**
 - Maximale Festigkeit bei ~-180°C (doppelt so hoch wie bei 23°C)
@@ -1061,9 +1035,7 @@ C = Chemical resistant, D = Dielectric
 - Wahl bei dauerhaft hohen Temperaturen
 
 ![bg right fit](../../assets/Figures/FKV/temperatureinfluss.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -1084,9 +1056,7 @@ C = Chemical resistant, D = Dielectric
 - Advantex® (Weiterentwicklung)
 
 ![bg right fit](../../assets/Figures/FKV/phWert_einfluss.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -1204,9 +1174,7 @@ C = Chemical resistant, D = Dielectric
 
 ![bg right fit](../../assets/Figures/FKV/EModul_herstellung_C_faser.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -1225,23 +1193,17 @@ C = Chemical resistant, D = Dielectric
 
 ---
 
-# Graphit-Struktur
+## Graphit-Struktur
 
-**Aufbau:**
-- Einzelne Schichten
-- Starke Bindung in Schichtebene
-- Theoretische Werte aus Einkristall:
-  - E-Modul: 1.050.000 N/mm²
-  - Festigkeit: 100.000 N/mm²
+- Schichten, starke Bindung in der Ebene
+- Einkristall (theoretisch):
+  - $E \approx 1\,050\,000$ N/mm²
+  - $R \approx 100\,000$ N/mm²
+- **Realität:** Defekte verhindern diese Werte
 
-**Realität:**
-- Defekte verhindern Erreichen theoretischer Werte
-
-![bg right fit](../../assets/Figures/FKV/Elementarzelle_Graphit.png)
+![bg right:45% fit](../../assets/Figures/FKV/Elementarzelle_Graphit.png)
 ![bg vertical fit](../../assets/Figures/FKV/OrientierungCFaser.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bilder aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -1326,32 +1288,15 @@ C = Chemical resistant, D = Dielectric
 
 # C-Faserklassen
 
-<!-- _class: cols-2-1 -->
+**HT** High Tenacity · **ST** Super Tenacity · **IM** Intermediate Modulus · **HM** High Modulus · **UHM** Ultra High Modulus
 
-<div class=ldiv>
-
-**HT = High Tenacity (Standard, hochfest)**
-**ST = Super Tenacity (höhere Festigkeit)**
-**IM = Intermediate Modulus**
-
-</div>
-
-<div class=rdiv>
-
-**HM = High Modulus (Hochmodul)**
-**UHM = Ultra High Modulus**
-</div>
-
-<div class=bdiv>
-
-| Typ | E-Modul [N/mm²] | Zugfestigkeit [N/mm²] | Dichte [g/cm³] |
+| Typ | $E$ in N/mm² | $R^+$ in N/mm² | $\rho$ in g/cm³ |
 |-----|-----------------|----------------------|----------------|
-| HT | 230.000 | 3.430 | 1.74 |
-| ST | 245.000 | 4.510 | 1.80 |
-| IM | 294.000 | 4.210 | 1.74 |
-| HM | 392.000 | 2.450 | 1.81 |
-| UHM | 450.000 | 2.150 | 1.90 |
-</div>
+| HT | 230 000 | 3 430 | 1,74 |
+| ST | 245 000 | 4 510 | 1,80 |
+| IM | 294 000 | 4 210 | 1,74 |
+| HM | 392 000 | 2 450 | 1,81 |
+| UHM | 450 000 | 2 150 | 1,90 |
 
 
 
@@ -1593,15 +1538,21 @@ C = Chemical resistant, D = Dielectric
 - Temperaturempfindlich
 - Geringer Brandwiderstand
 - Hygroskopisch
+
 ---
 
-| Eigenschaft | Flachs | Hanf | Jute | Ramie | Sisal | Faserbanane | Baumwolle |
-|-------------|--------|------|------|-------|-------|-------------|-----------|
-| **E-Modul E<sub>f‖</sub>** (kN/mm²) | 60-80 | 70 | 10-30 | 44 | 38 | 25 | 12 |
-| **Zugfestigkeit f<sub>R+</sub>** (N/mm²) | 800-1500 | 550-900 | 400-800 | 500 | 600-700 | 980 | 400 |
-| **Bruchdehnung ε<sub>f‖</sub>** (%) | 1,2-1,6 | 1,6 | 1,8 | 2 | 2-3 | 3-10 | - |
-| **rel. Feuchteaufnahme** (%) | 7 | 8 | 12 | 12-17 | 11 | - | 8-25 |
-| **Dichte ρ<sub>f</sub>** (g/cm³) | 1,4 | 1,48 | 1,46 | 1,5 | 1,33 | 1,5 | 1,51 |
+
+## Naturfasern – Kennwerte
+
+| Faser | $E_{f\parallel}$ in kN/mm² | $R^+_f$ in N/mm² | $\varepsilon_{f\parallel}$ in % | Feuchte in % | $\rho_f$ in g/cm³ |
+|---|---|---|---|---|---|
+| Flachs | 60–80 | 800–1500 | 1,2–1,6 | 7 | 1,40 |
+| Hanf | 70 | 550–900 | 1,6 | 8 | 1,48 |
+| Jute | 10–30 | 400–800 | 1,8 | 12 | 1,46 |
+| Ramie | 44 | 500 | 2 | 12–17 | 1,50 |
+| Sisal | 38 | 600–700 | 2–3 | 11 | 1,33 |
+| Faserbanane | 25 | 980 | 3–10 | – | 1,50 |
+| Baumwolle | 12 | 400 | – | 8–25 | 1,51 |
 
 
 
@@ -1767,9 +1718,7 @@ d. chemisch vernetzter Duroplast
 
 ![bg right fit](../../assets/Figures/polymere.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 
 ---
@@ -1796,10 +1745,9 @@ d. chemisch vernetzter Duroplast
 
 - Hoher E-Modul durch enge Netzstruktur
 - Geringe Kriechneigung
-- Sehr gute thermische und chemische Beständigkeit
+- Gute thermische und chemische Beständigkeit
 - Vernetzungsdichte bestimmt Eigenschaften
-- Dünnflüssige Verarbeitung möglich
-- Umfangreiche Erfahrungen vorhanden
+- Dünnflüssig verarbeitbar, viel Erfahrung
 </div>
 
 <div class=rdiv>
@@ -1959,20 +1907,13 @@ PP, PBT, PET, PA, PSU, PES, PPS, PEEK, PEI
 
 **Drei Forderungen für Verstärkung:**
 
-**1. Fasermodul > Matrixmodul:**
-$$E_f > E_m$$
+1. Fasermodul > Matrixmodul: $E_f > E_m$
+2. Faserfestigkeit > Matrixfestigkeit: $R_f > R_m$
+3. Bruchdehnung Matrix > Faser: $\varepsilon_m > \varepsilon_f$
 
-**2. Faserfestigkeit > Matrixfestigkeit:**
-$$R_f > R_m$$
+![bg right:45% 90%](../../assets/Figures/FKV/matrixbruchdehnung.png)
 
-**3. Matrixbruchdehnung > Faserbruchdehnung:**
-$$\varepsilon_m > \varepsilon_f$$
-
-![bg right 70%](../../assets/Figures/FKV/matrixbruchdehnung.png)
-
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -1988,9 +1929,7 @@ $$\varepsilon_m \geq 2 \cdot \varepsilon_f$$
 
 ![bg right 90%](../../assets/Figures/FKV/einfluss_feuchte_harz.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -2000,9 +1939,9 @@ $$\varepsilon_m \geq 2 \cdot \varepsilon_f$$
 - Volumenschrumpf während Härtung
 - Bei UP: Schrumpf im teilfesten Zustand
 - Ablösung Faser-Matrix
-- Festigkeitsverlust (besonders quer zur Faser)
+- Festigkeitsverlust (v. a. quer)
 
-![bg right 90%](../../assets/Figures/FKV/schrumpfrisse.png)
+![bg right:40% 90%](../../assets/Figures/FKV/schrumpfrisse.png)
 
 **Lösung bei EP:**
 - Schrumpf im flüssigen Zustand
@@ -2046,33 +1985,26 @@ $$\varepsilon_m \geq 2 \cdot \varepsilon_f$$
 - **Rot:** T = 5,90 + 0,741·T$_{schwarz}$
 - **Weiß:** T = 12,90 + 0,410·T$_{schwarz}$
 
-**Beispiel Segelflugzeuge:** Weiße Lackierung reduziert Erwärmung um 16°C
+**Segelflugzeuge:** weiße Lackierung → 16 °C weniger Erwärmung
 
-![bg right fit](../../assets/Figures/FKV/geparktes_auto.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+![bg right:45% fit](../../assets/Figures/FKV/geparktes_auto.png)
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
 ## Glasübergangsbereich
 
-**Zwei Zustandsbereiche:**
-- **Energieelastisch** (T < T$_{g}$): glasartig, spröde
-- **Entropieelastisch** (T > T$_{g}$): gummielastisch
+- **Energieelastisch** ($T < T_g$): glasartig, spröde
+- **Entropieelastisch** ($T > T_g$): gummielastisch
 
-**Änderungen bei T$_{g}$:**
-- Steifigkeit (E, G) sinkt stark
-- Festigkeit R sinkt
-- Bruchdehnung ε steigt stark
-- Wärmeausdehnungskoeffizient α steigt
-- Maximale mechanische Dämpfung
+**Bei $T_g$:**
+- $E$, $G$ und $R$ sinken stark
+- $\varepsilon_B$ und $\alpha$ steigen
+- Dämpfung maximal
 
-![bg right 65%](../../assets/Figures/FKV/Tgkurven.png)
+![bg right:40% 85%](../../assets/Figures/FKV/Tgkurven.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -2088,30 +2020,20 @@ $$T_{g,Onset} \approx T_{Einsatz,max} + 10...20°C$$
 
 ![bg right fit](../../assets/Figures/FKV/schubmodulTKurve.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 
 ---
 
 ## Wassereinfluss auf T$_{g}$
 
-**Kritischer Effekt:**
-- Feuchte senkt T$_{g}$ drastisch
-- Bei niedrig-T$_{g}$-Harzen: bis -40°C
-- Bei hoch-T$_{g}$-Harzen: bis -90°C
+- Feuchte senkt $T_g$ drastisch: um bis zu 40 K (niedriges $T_g$) bzw. 90 K (hohes $T_g$)
+- Feuchte erhöht das freie Volumen
+- **Qualifikation am aufgefeuchteten, konditionierten Polymer!**
 
-**Wichtig:**
-- Qualifikation am aufgefeuchteten Polymer!
-- Konditionierung 
-- Feuchte erhöht freies Volumen
+![bg right:45% fit](../../assets/Figures/FKV/wasseraufnahme.png)
 
-![bg right fit](../../assets/Figures/FKV/wasseraufnahme.png)
-
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -2144,9 +2066,7 @@ $$T_{g,Onset} \approx T_{Einsatz,max} + 10...20°C$$
 
 ![bg right fit](../../assets/Figures/FKV/dcs_analyse.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -2157,9 +2077,7 @@ $$T_{g,Onset} \approx T_{Einsatz,max} + 10...20°C$$
 
 ![bg right fit](../../assets/Figures/FKV/DMA_analyse.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus H. Schürrmann "Konstruieren mit Faser-Kunststoff-Verbunden"
-</div>
+<div class="quelle">Bild aus H. Schürmann „Konstruieren mit Faser-Kunststoff-Verbunden“</div>
 
 ---
 
@@ -2183,17 +2101,16 @@ $$T_{g,Onset} \approx T_{Einsatz,max} + 10...20°C$$
 
 ## Belastbarkeit T > T$_{g}$
 
-**Zugbelastung:** Auch oberhalb T$_{g}$ tragfähig
-- Höhere Bruchdehnungen als bei 23°C
-- Modellierung als reines Fasernetz (Netztheorie $\rightarrow$ Vorlesung Auslegung von Faserverbunden)
+**Zug:** auch oberhalb $T_g$ tragfähig
+- höhere Bruchdehnung als bei 23&nbsp;°C
+- Modell: reines Fasernetz (Netztheorie)
 
-**Druckbelastung:** Kritisch!
-- Niedrige Matrixsteifigkeit
-- Unzureichende Faserstützung
-- Frühzeitiges Faserknicken
+**Druck:** kritisch!
+- geringe Matrixsteifigkeit → Fasern schlecht gestützt → frühes Knicken
 
 $$R_{\perp\parallel}^- \propto G_m$$
-![bg right fit](../../assets/Figures/FKV/Schub_temp.png)
+
+![bg right:45% fit](../../assets/Figures/FKV/Schub_temp.png)
 
 ---
 
@@ -2538,11 +2455,19 @@ Entscheidend ist die **Viskosität**
 
 ## EP-Harze - Typen
 
+
+<div class="columns">
+<div>
+
 **Kalthärter (20°C):**
 - Handlaminat
 - Boots- und Sportflugzeugbau
 - T$_{g}$ = 60-80°C
 - Niedrige thermische Eigenspannungen
+
+
+</div>
+<div>
 
 **Warmhärter (>80°C):**
 - Höhere mechanische Festigkeiten
@@ -2550,6 +2475,10 @@ Entscheidend ist die **Viskosität**
 - Bessere Chemikalienbeständigkeit
 - Höhere thermische Eigenspannungen
 - Oft zähmodifiziert (Flugzeugbau)
+
+</div>
+</div>
+
 
 ---
 
@@ -2655,5 +2584,5 @@ Hochtemperatur: PPS, PEEK, PSU, PEI
 ## Vielen Dank für Ihre Aufmerksamkeit!
 
 **Kontakt:**
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal

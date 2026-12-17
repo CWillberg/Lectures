@@ -81,7 +81,9 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 ## Inhalte
 - WST für Bachelor S. - S.
 ![bg right](../../assets/Figures/Ermuedungsriss_10.1007978-3-658-36151-8.png)
+
 ---
+
 
 ## 
 

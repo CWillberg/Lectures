@@ -252,3 +252,14 @@ section.video iframe, section.video video {
   margin-top: 40px;
   border: 0;
 }
+
+/* ORCID-Symbol direkt hinter dem Namen:
+   Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183) */
+img[alt="ORCID"] {
+  height: 0.8em !important;
+  width: auto !important;
+  vertical-align: baseline !important;
+  display: inline !important;
+  margin: 0 0 0 0.15em !important;
+  background: transparent !important;
+}

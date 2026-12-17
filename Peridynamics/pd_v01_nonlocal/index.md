@@ -2,7 +2,7 @@
 marp: true
 
 theme: h2
-header: 'Non-local structural mechanics and Peridynamics'
+header: 'Peridynamics – Lecture 01: Non-local Mechanics'
 footer: ''
 
 title:  Non-local structural mechanics and Peridynamics
@@ -56,7 +56,7 @@ img[alt="ORCID"] {
 
 
 ##  Non-local structural mechanics and Peridynamics
-Prof. Dr.-Ing.  Christian Willberg<a href="https://orcid.org/0000-0003-2433-9183"><img src="../../assets/styles/ORCIDiD_iconvector.png" alt="ORCID Symbol" style="height:15px;width:auto;vertical-align: top;background-color:transparent;"></a>
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Magdeburg-Stendal University of Applied Sciences
 
 ![bg right](../../assets/Figures/PeriMesh.PNG)
@@ -71,14 +71,14 @@ Kontakt: christian.willberg@h2.de
 
 ## Lecture
 
-- Analytical part by [Prof. Dr.-Ing. habil. Konstantin Naumenko](konstantin.naumenko@ovgu.de)
+- Analytical part by [Prof. Dr.-Ing. habil. Konstantin Naumenko](mailto:konstantin.naumenko@ovgu.de)
     - Wednesday 15:00 - 17:00, G40B-231
-- Numerics and application by [Prof. Dr.-Ing. Christian Willberg](christian.willberg@h2.de)
+- Numerics and application by [Prof. Dr.-Ing. Christian Willberg](mailto:christian.willberg@h2.de) [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
     -   Wednesday 11:00 - 12:30, G05-117
 
 
 <div style="position: absolute; top: 200px; left: 850px;"> 
-<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_01/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
+<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_v01_nonlocal/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
@@ -250,41 +250,19 @@ PeriLab.main("examples/DCB/DCBmodel.yaml") (run run model)
 
 ---
 
-# Seminar
-[Theory](https://perihub.github.io/PeriLab.jl/dev/theory/theory/)
-[Examples for the seminar](https://perihub.github.io/PeriLab.jl/dev/lecture/lecture/)
-[Results](https://perilab-results.nimbus-extern.dlr.de/)
+# Next steps
 
----
-# Project
-### Analysis 1
-- fracture analysis of a L shape problem
-    - analyse the effect of radius in the corner
-    - analyse the effect of modeling type (bond-based, state-based, correspondence)
+- **Seminar 1:** install Julia, PeriLab and ParaView – first run
+- Seminars follow the pattern **by hand → PeriLab → comparison**
+- Project (Seminars 13–14): L-shape fracture or anisotropic failure
 
-### Analysis 2
-- Anisotropic failure model
-    - analyse the effect of crack path to fracture ratio with changing angles
-    - use a KIC model
-
----
-
-### Steps
-- creation of mesh
-- create a yaml
-- do the analysis
-### Deliverable
-- Exodus models
-- small report
-### Details
-- given in the first seminar
-
+Links: [PeriLab theory](https://perihub.github.io/PeriLab.jl/dev/theory/theory/) · [Results gallery](https://perilab-results.nimbus-extern.dlr.de/)
 
 ---
 
 # Contact
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Magdeburg-Stendal university of applied sciences
 
 Kontakt: christian.willberg@h2.de

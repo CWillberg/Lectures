@@ -72,9 +72,25 @@ jobs:
           - Machine_design/machine_design_snap_ring
           - mechanics_01
           - Faserverbund_02
-          - Peridynamics/pd_01
-          - Peridynamics/pd_02
-          - Peridynamics/pd_03
+          - Peridynamics/pd_v01_nonlocal
+          - Peridynamics/pd_v02_formulations
+          - Peridynamics/pd_v03_damage
+          - Peridynamics/pd_v04_numerics
+          - Peridynamics/pd_v05_multiphysics
+          - Peridynamics/pd_s01_setup
+          - Peridynamics/pd_s02_mesh
+          - Peridynamics/pd_s03_bar
+          - Peridynamics/pd_s04_stiffness
+          - Peridynamics/pd_s05_discretization
+          - Peridynamics/pd_s06_plate_bb
+          - Peridynamics/pd_s07_osb
+          - Peridynamics/pd_s08_correspondence
+          - Peridynamics/pd_s09_solver
+          - Peridynamics/pd_s10_damage_stretch
+          - Peridynamics/pd_s11_damage_energy
+          - Peridynamics/pd_s12_fracture
+          - Peridynamics/pd_s13_project
+          - Peridynamics/pd_s14_presentation
           - fracture_and_fatigue_01
           - Werkstofftechnik_2/wst2_mb_v00_kurs
           - Werkstofftechnik_2/wst2_mb_v01_bindungen

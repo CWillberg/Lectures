@@ -13,7 +13,7 @@ author: Christian Willberg
 # Thermische Eigenschaften von Werkstoffen
 
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 
 ---
@@ -254,19 +254,28 @@ $$\sigma_{th} = E \cdot \alpha \cdot \Delta T$$
 
 ## Thermischer Schock-Parameter
 
+<div class="columns">
+<div>
+
 **Widerstand gegen Thermoschock:**
 
 $$R = \frac{\sigma_f \cdot (1-\nu)}{\alpha \cdot E}$$
 
-- σ_f: Festigkeit
-- ν: Querkontraktionszahl
-- E: E-Modul
-- α: Ausdehnungskoeffizient
+- $\sigma_f$: Festigkeit
+- $\nu$: Querkontraktionszahl
+- $E$: E-Modul
+- $\alpha$: Ausdehnungskoeffizient
+
+</div>
+<div>
 
 **Hoher R-Wert:**
 - Geringe Ausdehnung
 - Hohe Festigkeit
 - Niedriger E-Modul
+
+</div>
+</div>
 
 ---
 
@@ -451,6 +460,6 @@ Temperatur des Fest-Flüssig-Phasenübergangs
 ## Fragen?
 
 **Kontakt:**
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 christian.willberg@h2.de
 

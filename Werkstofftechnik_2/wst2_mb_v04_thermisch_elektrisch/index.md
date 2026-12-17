@@ -67,7 +67,7 @@ img[alt="ORCID"] {
 
 ## Thermische & Elektrische Eigenschaften
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Kontakt: christian.willberg@h2.de
 
 <div style="position: absolute; top: 200px; left: 850px;"> 
@@ -159,6 +159,10 @@ Einheit: J/(mol·K)
 **Atomschwingungen als Energiespeicher:**
 Zugeführte Energie versetzt Atome in stärkere Schwingung. Stärke der Bindung und Atommasse bestimmen, wie viel Energie pro K aufgenommen wird.
 
+</div>
+
+<div>
+
 **Schwere Atome** (Pb, Cu): niedrige $c_p$ [J/(kg·K)]
 → viel Masse pro Atom, wenige Atome pro kg
 
@@ -168,8 +172,12 @@ Zugeführte Energie versetzt Atome in stärkere Schwingung. Stärke der Bindung 
 **Polymere:** lange Ketten haben viele innere Freiheitsgrade (Torsion, Biegung der Kette) → sehr hohe $c_p$
 
 </div>
+</div>
 
-<div>
+---
+
+## Wärmekapazität – Regel von Dulong-Petit
+
 
 **Merkhilfe:** Die molare $C_m$ ist für alle Metalle fast gleich (Dulong-Petit), aber $c_p$ variiert stark mit der Atommasse:
 
@@ -180,8 +188,6 @@ Aluminium ($M=27$ g/mol): $c_p \approx 920$ J/(kg·K) ✓
 
 → Aluminium speichert fast 2,5× mehr Wärme pro kg als Kupfer!
 
-</div>
-</div>
 
 ---
 
@@ -277,15 +283,21 @@ Das Bindungspotential ist **asymmetrisch** (anharmonisch):
 - → Schwingungsmittelpunkt verschiebt sich mit Amplitude
 - → mittlerer Atomabstand wächst mit Temperatur
 
-**Starke Bindung** (kovalent, ionisch): tiefer, enger Potentialtopf → kleinere Asymmetrie → **kleines $\alpha_L$**
-
-
-
 </div>
 
 <div>
 
+**Starke Bindung** (kovalent, ionisch): tiefer, enger Potentialtopf → kleinere Asymmetrie → **kleines $\alpha_L$**
+
 **Schwache Bindung** (Van-der-Waals): flacher, breiter Topf → große Asymmetrie → **großes $\alpha_L$**
+
+</div>
+</div>
+
+---
+
+## Thermische Ausdehnung – Konsequenzen
+
 
 **Werkstofftechnische Konsequenz:**
 
@@ -297,8 +309,6 @@ Refraktärmetalle (W, Mo): hohe $T_{Schmelz}$ und kleines $\alpha_L$
 
 $$\Delta V = V_0 \cdot \gamma \cdot \Delta T, \quad \gamma \approx 3\alpha_L$$
 
-</div>
-</div>
 
 ---
 
@@ -362,33 +372,24 @@ $\lambda$ – Wärmeleitfähigkeit [W/(m·K)]
 Freie Elektronen dominieren → guter Leiter = guter Wärmeleiter
 
 **Keramiken:** $\lambda = 1 \ldots 30$ W/(m·K)
-Nur Phononen; kovalente Bindung (SiC, AlN) leitet besser als ionische (Al₂O₃), da geordnetere Struktur und weniger Streuung
-
-**Gläser:** $\lambda \approx 1$ W/(m·K)
-Amorphe Struktur streut Phononen stark → schlechte Leitung trotz ionisch/kovalenter Bindung
-
----
-
-**Polymere:** $\lambda = 0{,}1 \ldots 0{,}5$ W/(m·K)
-Ungeordnete lange Ketten, schwache Van-der-Waals-Bindung, kaum Phononentransport
+Nur Phononen; kovalent (SiC, AlN) leitet besser als ionisch (Al₂O₃): geordneter, weniger Streuung
 
 </div>
 
 <div>
 
-| Werkstoff | $\lambda$ [W/(m·K)] |
-|-----------|-------------------|
-| Silber | 429 |
-| Kupfer | 401 |
-| Aluminium | 237 |
-| Stahl | 50 |
-| SiC | 120 |
-| Al₂O₃ | 18–35 |
-| Glas | 1 |
-| PE | 0,35 |
+**Gläser:** $\lambda \approx 1$ W/(m·K)
+Amorphe Struktur streut Phononen stark → schlechte Leitung trotz ionisch/kovalenter Bindung
+
+**Polymere:** $\lambda = 0{,}1 \ldots 0{,}5$ W/(m·K)
+Ungeordnete lange Ketten, schwache Van-der-Waals-Bindung, kaum Phononentransport
 
 </div>
 </div>
+
+| | Ag | Cu | Al | Stahl | SiC | Al₂O₃ | Glas | PE |
+|---|---|---|---|---|---|---|---|---|
+| $\lambda$ in W/(m·K) | 429 | 401 | 237 | 50 | 120 | 18–35 | 1 | 0,35 |
 
 ---
 
@@ -411,13 +412,22 @@ Beispiel: Cu (401 W/m·K) → Messing CuZn30 (113 W/m·K)
 **Porosität:** Poren = Luft ($\lambda = 0{,}026$ W/m·K) → Wärmedämmung
 Schaumstoffe, Ziegelsteine, Wärmedämmkeramiken nutzen dies gezielt
 
-
-
 </div>
+</div>
+
+---
+
+## Wärmeleitfähigkeit – Korngrenzen und Anisotropie
+
+<div class="zwei-spalten">
 
 <div>
 
 **Korngrenzen:** Phasengrenze streut Phononen → polykristalline Keramik leitet schlechter als Einkristall
+
+</div>
+
+<div>
 
 **Anisotropie** bei nicht-kubischen Kristallen oder Faserverbunden:
 
@@ -462,13 +472,19 @@ $$\sigma_{th} = 210\,000 \cdot 12 \times 10^{-6} \cdot 100 = 252 \; \text{MPa}$$
 
 <div>
 
-Zwei Werkstoffe mit unterschiedlichem $\alpha_L$ werden gefügt und auf $\Delta T$ gebracht:
+Zwei gefügte Werkstoffe mit unterschiedlichem $\alpha_L$ bei $\Delta T$:
 
 **Kompatibilitätsbedingung:** gleiche Gesamtdehnung an der Grenzfläche
 
 $$\alpha_{1} \Delta T - \frac{\sigma}{E_1} = \alpha_{2} \Delta T + \frac{\sigma}{E_2}$$
 
 → **Eigenspannung ohne äußere Last!**
+
+<div class="warnung">
+
+⚠️ Bei Fügungen immer $\alpha_L$-Kompatibilität prüfen!
+
+</div>
 
 </div>
 
@@ -483,12 +499,6 @@ $$\alpha_{1} \Delta T - \frac{\sigma}{E_1} = \alpha_{2} \Delta T + \frac{\sigma}
 </div>
 </div>
 
-<div class="warnung">
-
-⚠️ Bei der Werkstoffauswahl für Fügungen immer $\alpha_L$-Kompatibilität prüfen!
-
-</div>
-
 ---
 
 ## Thermischer Schock
@@ -499,17 +509,17 @@ $$\alpha_{1} \Delta T - \frac{\sigma}{E_1} = \alpha_{2} \Delta T + \frac{\sigma}
 
 Schnelle Temperaturänderung → Temperaturgradient im Bauteil → **innere Zwängung** → Spannung → Riss
 
-**Keramiken besonders gefährdet**, da:
-- Spröde (kein plastisches Abbauen von Spannungen)
-- Geringe $\lambda$ → steile Gradienten im Bauteil
-- Hoher E-Modul → hohe Spannung bei gleicher Dehnung
+**Thermische Schockbeständigkeit:**
+
+$$R = \frac{\sigma_f \cdot \lambda}{E \cdot \alpha_L}$$
 
 </div>
 <div>
 
-**Thermische Schockbeständigkeit:**
-
-$$R = \frac{\sigma_f \cdot \lambda}{E \cdot \alpha_L}$$
+**Keramiken besonders gefährdet**, da:
+- Spröde (kein plastisches Abbauen von Spannungen)
+- Geringe $\lambda$ → steile Gradienten im Bauteil
+- Hoher E-Modul → hohe Spannung bei gleicher Dehnung
 
 </div>
 </div>
@@ -549,14 +559,16 @@ $$\dot{T} \propto \frac{a}{d^2} = \frac{\lambda}{\rho \cdot c_p \cdot d^2}$$
 
 - Stahl: kleine $a$ → langsamer Abschreck → dickere Teile bleiben zäh
 - Aluminiumlegierungen: hohe $a$ → muss sehr schnell abgeschreckt werden
-**Eigenspannungen nach dem Abschrecken:**
-
-- Oberfläche kühlt schneller als Kern
 
 </div>
+</div>
 
-<div>
+---
 
+## Eigenspannungen nach dem Abschrecken
+
+
+- Oberfläche kühlt schneller als Kern
 - Abgekühlte Oberfläche zieht sich zusammen → Kern hält sie zurück
 
 - Nach vollständigem Abkühlen: **Druckeigenspannung** an der Oberfläche
@@ -565,8 +577,6 @@ $$\dot{T} \propto \frac{a}{d^2} = \frac{\lambda}{\rho \cdot c_p \cdot d^2}$$
 
 → Gezielt genutzt: Vorspannglas, Einsatzhärten, Laserschockhärten
 
-</div>
-</div>
 
 ---
 
@@ -611,6 +621,13 @@ Im Festkörper wechselwirken $N \sim 10^{23}$ Atome:
 Breite des Bandes hängt von der **Überlappung der Atomorbitale** ab → starke Wechselwirkung = breites Band
 
 </div>
+</div>
+
+---
+
+## Bandmodell – Begriffe
+
+<div class="zwei-spalten">
 
 <div>
 
@@ -618,6 +635,10 @@ Breite des Bandes hängt von der **Überlappung der Atomorbitale** ab → starke
 - **Leitungsband (LB):** nächsthöheres Band
 - **Bandlücke $E_g$:** verbotene Zone
 - **Fermi-Energie $E_F$:** höchster besetzter Zustand bei $T = 0$
+
+</div>
+
+<div>
 
 ```
   ─────────   LB (leer)
@@ -727,13 +748,13 @@ Einkristall / Textur → anisotrop
 - Mit steigendem $T$: Elektronen erhalten thermische Energie $\sim k_BT$ → Anregung in LB
 - Jedes Elektron im LB hinterlässt ein **Loch** im VB – beide tragen zum Strom bei
 
-**Ladungsträgerkonzentration:**
-
-$$n_i = C \cdot T^{3/2} \cdot e^{-E_g/(2k_BT)}$$
-
 </div>
 
 <div>
+
+**Ladungsträgerkonzentration:**
+
+$$n_i = C \cdot T^{3/2} \cdot e^{-E_g/(2k_BT)}$$
 
 **Leitfähigkeit steigt mit $T$** (Gegensatz zu Metallen!)
 
@@ -809,7 +830,7 @@ Isolatoren im elektrischen Feld → **Polarisation** (keine freien Ladungsträge
 
 <div>
 
-**Polarisationsarten und Ursachen:**
+**Polarisationsarten:**
 
 1. **Elektronenpolarisation:** E-Feld verschiebt Elektronenwolke → in allen Materialien, sehr schnell (UV)
 2. **Ionenpolarisation:** Kationen und Anionen verschieben sich gegeneinander → ionische Kristalle (IR)
@@ -823,9 +844,7 @@ Isolatoren im elektrischen Feld → **Polarisation** (keine freien Ladungsträge
 4. **Raumladungspolarisation:** Ladungen an Grenzflächen → sehr träge
 
 
-**Dielektrizitätszahl** $\varepsilon_r$:
-
-$$C = \varepsilon_0 \cdot \varepsilon_r \cdot \frac{A}{d}$$
+**Dielektrizitätszahl** $\varepsilon_r$: $\;C = \varepsilon_0 \, \varepsilon_r \, A/d$
 
 
 </div>
@@ -866,6 +885,6 @@ Bei Wechselfeld folgt Polarisation dem Feld mit Phasenverzug (Hysterese) → Ene
 
 ## Fragen?
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 christian.willberg@h2.de

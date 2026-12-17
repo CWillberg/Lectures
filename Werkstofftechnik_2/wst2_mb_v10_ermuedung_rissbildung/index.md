@@ -59,7 +59,7 @@ Hochschule Magdeburg-Stendal
 - Ermüdung zeigt erhebliche **Streuung** — auch bei identischen Proben
 - Verantwortlich für die Mehrzahl aller mechanischen Versagensfälle
 
-**Die meisten Werkstoffe** — Metalle, Verbundwerkstoffe, Kunststoffe, Keramiken — versagen durch Ermüdung.
+**Betrifft fast alle Werkstoffe:** Metalle, Verbunde, Kunststoffe, Keramiken
 
 ---
 
@@ -133,13 +133,13 @@ Rumpfteil aus dem Ermüdungsversuch (G&#8209;ALYU). Folge: runde Fenster, Bautei
 
 | Fall | Lastwechsel durch | Rissort | Warum nicht erkannt? |
 |---|---|---|---|
-| Comet (1954) | Druckzyklen des Rumpfs | Ecke eines Ausschnitts (Kerbe) | Ermüdung in der Auslegung unterschätzt |
-| Aloha 243 (1988) | rund 90 000 Druckzyklen | viele kleine Risse an einer Nietreihe | jeder einzelne Riss zu klein |
-| Eschede (1998) | jede Radumdrehung | Innenseite des Radreifens | Riss verdeckt, Prüfung ungeeignet |
+| Comet (1954) | Druckzyklen Rumpf | Fensterecke (Kerbe) | Ermüdung unterschätzt |
+| Aloha 243 (1988) | ≈ 90 000 Druckzyklen | viele Risse an Nietreihe | Einzelriss zu klein |
+| Eschede (1998) | jede Radumdrehung | Innenseite Radreifen | verdeckt, Prüfung ungeeignet |
 
 <div class="merke">
 
-In allen Fällen lag die Spannung **unter der Streckgrenze**. Mit Wöhlerlinie, Kerbwirkung und Rissfortschritt war das Versagen **vorhersagbar** – genau das ist der Inhalt dieser Vorlesung.
+Spannung stets **unter der Streckgrenze** – mit Wöhlerlinie, Kerbwirkung und Rissfortschritt war das Versagen **vorhersagbar**.
 
 </div>
 
@@ -157,7 +157,7 @@ $$\underbrace{\text{Rissinitiierung}}_{\text{Stadium I}} \longrightarrow \underb
 
 **Stadium III** – Spannungsintensität überschreitet Bruchzähigkeit $K_{Ic}$ → plötzlicher, sprödartiger Bruch
 
-> Selbst bei normalerweise **duktilen** Werkstoffen erscheinen Ermüdungsbrüche als plötzliche **Sprödbrüche** — der Großteil der Schädigung ist ohne zerstörende Prüfung unsichtbar.
+> Auch **duktile** Werkstoffe brechen bei Ermüdung scheinbar **spröde** – die Schädigung bleibt lange unsichtbar.
 
 ---
 
@@ -171,25 +171,38 @@ $$\underbrace{\text{Rissinitiierung}}_{\text{Stadium I}} \longrightarrow \underb
 - Der Großteil des Werkstoffs verformt sich **elastisch**
 - Dennoch tritt Versagen auf — getrieben durch **lokale Mikroplastizität**
 
-**HCF-Festigkeit** kann durch spannungsbasierte Parameter beschrieben werden.
-Prüfung typischerweise bei **20–50 Hz** auf lastgesteuerten servohydraulischen Prüfmaschinen.
+**HCF-Festigkeit:** spannungsbasiert beschreibbar; Prüfung bei **20–50 Hz**, lastgesteuert, servohydraulisch
 
-> **Kernaussage:** Auch wenn die globale Spannung elastisch ist, erfahren einzelne Körner in günstiger Orientierung lokale Schubspannungen oberhalb ihrer kritischen Schubspannung → **lokale Plastizität** treibt die Schädigung.
+> Global elastisch – aber günstig orientierte Körner überschreiten lokal $\tau_{CRSS}$ → **lokale Plastizität** treibt die Schädigung.
 
 ---
 
 ## Versetzungen – Träger der plastischen Verformung
 
-**Versetzungen** sind Liniendefekte im Kristallgitter. Sie bewegen sich, wenn die aufgelöste Schubspannung die kritische Schubspannung $\tau_{CRSS}$ überschreitet.
+**Versetzungen** (Liniendefekte) bewegen sich, wenn die Schubspannung $\tau_{CRSS}$ überschreitet.
+
+
+
 
 **Unter monotoner Belastung:**
 - Versetzungen gleiten → makroskopische plastische Dehnung
 - Kaltverfestigung durch Versetzungs-Versetzungs-Wechselwirkungen
 
-**Unter zyklischer Belastung – der entscheidende Unterschied:**
+
+
+
+---
+
+## Versetzungen – Träger der plastischen Verformung
+
+
+**Unter zyklischer Belastung:**
 - Vorwärts-Halbzyklus: Versetzungen gleiten in eine Richtung
 - Rückwärts-Halbzyklus: Versetzungen werden **zurückgetrieben**
 - Die Umkehr ist **nicht vollständig** → netto-irreversible Verschiebung akkumuliert
+
+
+
 
 $$\varepsilon_{p,\text{hin}} \neq \varepsilon_{p,\text{rück}} \quad \Rightarrow \quad \Delta\varepsilon_p^{\text{netto}} > 0 \text{ pro Zyklus}$$
 
@@ -227,11 +240,7 @@ Mit zunehmender Zyklenzahl entwickeln sich Versetzungsstrukturen in drei Stufen:
 
 ![bg right fit](./assets/slipbands.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus F. Weber "Microstructure-Based Fatigue Strength
-Estimation for Design and Qualification of
-Heavy-Section Ductile Iron Castings"
-</div>
+<div class="quelle">Bild aus F. Weber „Microstructure-Based Fatigue Strength Estimation for Design and Qualification of Heavy-Section Ductile Iron Castings“</div>
 
 ---
 
@@ -263,6 +272,9 @@ $$\text{PSB-Gleitung} \rightarrow \text{Intrusionen \& Extrusionen} \rightarrow 
 
 ## Rissinitiierung – Stadium I
 
+
+
+
 **Wo entsteht ein Ermüdungsriss?**
 
 - Primär an **freien Oberflächen** — die Oberfläche ist immer das schwächste Glied bei HCF
@@ -271,11 +283,22 @@ $$\text{PSB-Gleitung} \rightarrow \text{Intrusionen \& Extrusionen} \rightarrow 
 - An **Korngrenzen** bei grobkörnigen oder harten Werkstoffen
 - An **geometrischen Spannungskonzentrationen** — Kerben, Bohrungen, Passfedern
 
+
+
+
+---
+
+## Rissinitiierung – Stadium I
+
+
 **Mechanismus:**
 - Intrusion am PSB wirkt als scharfe Mikrokerbe
 - Riss entsteht entlang der **PSB-Ebene** — parallel zur maximalen Schubspannung ($\approx 45°$ zur Last)
 - Anfangswachstum ist **kristallographisch**: Riss folgt Gleitebenen
 - Reicht nur wenige Korndurchmesser — wird stark an Korngrenzen gebremst
+
+
+
 
 ---
 
@@ -331,6 +354,10 @@ $$K_{max} = K_{Ic} \quad \Rightarrow \quad a_c = \frac{1}{\pi}\left(\frac{K_{Ic}
 - **Feineres Korn** → mehr Barrieren → längere Initiierungslebensdauer
 - Hall-Petch-Analogie: $\sigma_D \propto d^{-1/2}$
 
+---
+
+## Einfluss der Mikrostruktur
+
 **Einschlüsse und Sekundärphasen:**
 - Harte Einschlüsse (Oxide, Sulfide, Karbide) erzeugen lokale Spannungskonzentrationen
 - Rissentstehung an Einschluss-Matrix-Grenzfläche auch ohne PSB-Entwicklung
@@ -356,11 +383,7 @@ $$\sigma_a^k \cdot N_f = C \quad \text{(Basquinsches Potenzgesetz, 1910)}$$
 
 ![bg right fit](./assets/S-N-curve.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus F. Weber "Microstructure-Based Fatigue Strength
-Estimation for Design and Qualification of
-Heavy-Section Ductile Iron Castings"
-</div>
+<div class="quelle">Bild aus F. Weber „Microstructure-Based Fatigue Strength Estimation for Design and Qualification of Heavy-Section Ductile Iron Castings“</div>
 
 ---
 
@@ -394,6 +417,10 @@ $$\varepsilon_{th} = \alpha \cdot \Delta T$$
 - Erwärmung → will sich ausdehnen → Behinderung erzeugt **Druckspannung**
 - Abkühlung → will sich zusammenziehen → Behinderung erzeugt **Zugspannung**
 
+---
+
+## Spannungserzeugung
+
 **Ungleichmäßige Temperaturverteilung** (z.B. Oberfläche heiß, Kern kalt):
 - Heiße Oberflächenschicht will sich ausdehnen, wird vom kühlen Kern behindert
 - Oberfläche: **Druck** bei Erwärmung, **Zug** bei Abkühlung
@@ -422,32 +449,34 @@ $$\varepsilon_{th} = \alpha \cdot \Delta T$$
 
 ## Kriechen-Ermüdungs-Wechselwirkung
 
-**Bei hohen Temperaturen ($T > 0{,}4\,T_m$) wirken Kriechen und Ermüdung gleichzeitig:**
-
+**Bei $T > 0{,}4\,T_m$ wirken Kriechen und Ermüdung gleichzeitig:**
 - Während der **Haltezeit** bei Spitzentemperatur → Kriechdehnung akkumuliert
 - Bei **Abkühlung** → Zugspannungsumkehr → Ermüdungsrisswachstum
 - Korngrenzhohlräume verbinden sich mit Ermüdungsrissen → beschleunigtes Versagen
 
+---
+
+## Kriechen-Ermüdungs-Wechselwirkung
+
 **Gleichphasige vs. gegenphasige TMF-Belastung:**
 
-| Modus | Spitzenspannung | Spitzentemperatur | Dominante Schädigung |
+| Modus | max. Spannung | max. Temperatur | Schädigung |
 |---|---|---|---|
 | Gleichphasig (IP) | Zug | Hoch | Kriechhohlräume |
-| Gegenphasig (OP) | Zug | Niedrig | Ermüdungsrisswachstum |
+| Gegenphasig (OP) | Zug | Niedrig | Risswachstum |
 
 ---
 
 ## Oxidationseffekte
 
-**Bei hohen Temperaturen spielt die Umgebung eine aktive Rolle:**
-
+**Bei hoher Temperatur wirkt die Umgebung mit:**
 - Oxid bildet sich an der Rissspitze während der Hochtemperaturphase
-- Bei Abkühlung ist die Oxidschicht **steifer** als das Metall → verhindert vollständiges Rissschließen
+- Oxid **steifer** als Metall → Riss schließt bei Abkühlung nicht vollständig
 - Effektives $\Delta K$ steigt → Riss wächst schneller als im Vakuum
 
 **Oberflächenoxidation:**
 - Wiederholte Oxidation und Abplatzung entfernt die Schutzschicht
-- Frisches Metall wird bei jedem Zyklus freigelegt → kontinuierliche Oxidationsschädigung
+- Jeder Zyklus legt frisches Metall frei → fortlaufende Schädigung
 
 > **Betroffene Werkstoffe:** Nickelbasis-Superlegierungen, austenitische Stähle, Titanlegierungen bei $T > 500°C$
 
@@ -489,14 +518,12 @@ $$\varepsilon_{th} = \alpha \cdot \Delta T$$
 
 ## Thermische Ermüdung – Zusammenfassung
 
-**Was thermische Ermüdung auszeichnet:**
-
 - Treibende Kraft ist **Temperaturänderung** $\Delta T$, nicht mechanische Last
 - Spannungen durch **behinderte Wärmedehnung** — auch in ruhenden Bauteilen
 - Bei hohem $T$: **Kriechen, Oxidation, Korngrenzgleitung** wirken gleichzeitig
-- Versetzungsmechanismen anders: **Klettern und Erholung** konkurrieren mit Akkumulation
+- **Klettern und Erholung** der Versetzungen konkurrieren mit Akkumulation
 - Rissinitiierung oft **intergranular** und an **Oberflächen/Beschichtungsgrenzflächen**
-- **Rissnetzwerke (Crazing)** typisch — nicht ein einzelner wachsender Riss
+- **Rissnetzwerke (Crazing)** statt eines einzelnen Risses
 
 
 ---
@@ -508,11 +535,11 @@ $$\varepsilon_{th} = \alpha \cdot \Delta T$$
 - Ermüdungsrissausbreitung: Fokus auf **Rissfortschritt** — ein Riss existiert bereits
 
 **Relevanz:**
-- Reale Bauteile enthalten immer **Defekte**: Einschlüsse, Poren, Bearbeitungsspuren
-- Bruchmechanik fragt: *Bei gegebener Risslänge $a_0$ — wie viele Zyklen bis zum Versagen?*
+- Bauteile enthalten immer **Defekte**: Einschlüsse, Poren, Bearbeitungsspuren
+- Bruchmechanik: *Wie viele Zyklen bis zum Versagen bei Risslänge $a_0$?*
 - Grundlage der **schadenstoleranten Auslegung** (Luftfahrt, Kerntechnik, Offshore)
 
-> **Ermüdungsrisse können von Defekten ab $10\,\mu\text{m}$ ausgehen**
+> Ermüdungsrisse können von Defekten ab $10\,\mu\text{m}$ ausgehen
 
 ---
 
@@ -609,14 +636,24 @@ Der **T-Spannungsterm** (zweiter Term, $\lambda=1$): wirkt parallel zum Riss —
 
 ## Modus I 
 
-![w:800](./assets/modeIcrackTip.png)
-> Modus-I-Rissspitzenfeld: (a) Rissöffnung und $\sigma_y$-Verteilung, (b) Winkelabhängigkeit
+<div class="columns wide-left">
+<div>
+
+![w:620](./assets/modeIcrackTip.png)
+
+Modus-I-Rissspitzenfeld: (a) Rissöffnung und $\sigma_y$-Verteilung, (b) Winkelabhängigkeit
+
+</div>
+<div>
 
 **Rissöffnungsprofil** entlang der Rissflanken ($\varphi = \pm\pi$):
 
 $$v^\pm = \pm\frac{K_I}{2G}\sqrt{\frac{r}{2\pi}}(\kappa+1)$$
 
-→ **Parabolisches Rissöffnungsprofil**
+→ **parabolisch**
+
+</div>
+</div>
 
 ---
 
@@ -760,6 +797,6 @@ $$N_f = \frac{1}{C(\Delta\sigma)^m}\int_{a_i}^{a_c}\frac{da'}{\left[\sqrt{\pi a'
 
 **Fragen?**
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 christian.willberg@h2.de
 Hochschule Magdeburg-Stendal

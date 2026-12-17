@@ -471,10 +471,6 @@ $$\Delta\sigma_{\text{m.k.}} = \text{const} \cdot \sqrt{c}$$
 
 ## Wo kommt das in der Praxis vor?
 
-<div class="two-col">
-
-<div>
-
 ### Aluminium-Legierungen (Al-Mg)
 - **Serie 5xxx** (z. B. Al-Mg 3–5%)
 - Eingesetzt in: Schiffsbau, Karosserie, Fassaden
@@ -486,11 +482,9 @@ $$\Delta\sigma_{\text{m.k.}} = \text{const} \cdot \sqrt{c}$$
 - Erhöht sowohl Festigkeit als auch **Korrosionswiderstand**
 - Einsatz: Küchen, Medizin, Chemie
 
-</div>
-
 ---
 
-<div>
+## Anwendung: Mischkristallhärtung
 
 ### Titan-Legierungen (Ti-Al, Ti-V)
 - Al und V lösen sich in der Titanmatrix auf
@@ -500,10 +494,6 @@ $$\Delta\sigma_{\text{m.k.}} = \text{const} \cdot \sqrt{c}$$
 ### Kupferlegierungen
 - Zink in Kupfer → **Messing** (substitutionell)
 - Einsatz: Ventile, Fittings, Elektrotechnik
-
-</div>
-
-</div>
 
 ---
 

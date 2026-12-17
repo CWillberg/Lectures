@@ -83,6 +83,7 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 ![bg right 50%](../../assets/QR/wst2_mb_01.png)
 
 ---
+<!-- Alter Semesterplan (Entwurf, auf der Folie zu lang) – ausgeblendet
 ## Inhalte
 
 
@@ -123,6 +124,12 @@ Seminar V Mikroskopanalyse
 Seminar VI Vorstellung der Ergebnisse
 
 
+-->
+
+## Inhalte
+
+Wiederholung der Grundlagen aus Werkstofftechnik I
+
 ---
 
 
@@ -141,6 +148,11 @@ Was sind Werkstoffe?
 ---
 
 
+## Häufigkeit der Elemente in der Erdkruste
+
+<div class="columns">
+<div>
+
 | Element | Anteil / Gew.-% |
 |---|---|
 | Sauerstoff | 47 |
@@ -149,11 +161,20 @@ Was sind Werkstoffe?
 | Eisen | 5 |
 | Kalzium | 4 |
 | Natrium | 3 |
+
+</div>
+<div>
+
+| Element | Anteil / Gew.-% |
+|---|---|
 | Kalium | 3 |
 | Magnesium | 2 |
 | Titan | 0,4 |
 | Wasserstoff | 0,1 |
 | Kohlenstoff | 0,02 |
+
+</div>
+</div>
 
 
 ---
@@ -167,7 +188,9 @@ Was sind Werkstoffe?
 - Verbundwerkstoffe
 
 ![bg](../../assets/Figures/kosten.png)
+
 ---
+
 
 ## Gußeisen - Stahl
 
@@ -266,12 +289,21 @@ kovalente Bindungen eher rechts
 
 ## Metallische Bindung
 
-- Außenelektronen (Valenzelektronen) sind nur schwach gebunden 
-- es bildet sich ein Gitter (periodisch angeordneten) positiver geladener Metallionen (Atomrümpfen)
-- Außenelektronen  können sich innerhalb des Gitters nahezu frei bewegen, sogennantes **Elektronengas** 
+<div class="columns wide-left">
+<div>
+
+- Außenelektronen (Valenzelektronen) sind nur schwach gebunden
+- es bildet sich ein Gitter aus periodisch angeordneten, positiv geladenen Metallionen (Atomrümpfen)
+- Außenelektronen können sich innerhalb des Gitters nahezu frei bewegen, sogenanntes **Elektronengas**
 - bewirkt: gute elektrische Leitfähigkeit + hohe Wärmeleitfähigkeit
 
+</div>
+<div>
+
 ![](https://upload.wikimedia.org/wikipedia/commons/4/41/Nuvola_di_elettroni.svg)
+
+</div>
+</div>
 
 
 ---

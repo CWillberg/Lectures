@@ -104,9 +104,7 @@ Kontakt: christian.willberg@h2.de
 <!--paginate: true-->
 
 
-# Warum Normen?
-
-## Das Problem ohne Norm
+## Warum Normen? – Das Problem ohne Norm
 
 <div class="zwei-spalten">
 
@@ -193,7 +191,7 @@ Der Kennwert ist immer eine **Mindesteigenschaft** aus der Norm – kein direkte
 
 ---
 
-# System 1 – Verwendung/Einsatz: Hauptsymbole
+## System 1 – Verwendung/Einsatz: Hauptsymbole
 
 | Symbol | Verwendung | Kennwert | Typisches Beispiel |
 |---|---|---|---|
@@ -270,7 +268,7 @@ $$\text{Legierungsgehalt} = \frac{\text{Zahl im Namen}}{\text{Divisor}}$$
 
 ### Hochlegierte Stähle
 
-Mindestens ein Legierungselement **≥ 5 %** – Präfix **X**, Gehalte **direkt in %** (kein Divisor):
+Mindestens ein Legierungselement **≥ 5 %** – Präfix **X**, Gehalte **direkt in %**. **Kein Divisor** – der wichtigste Unterschied zu niedriglegierten Stählen.
 
 ```
 X   5   Cr  Ni  18 - 10
@@ -280,12 +278,6 @@ X   5   Cr  Ni  18 - 10
 │   └──────────────────── C-Gehalt × 100  →  0,05 % C
 └──────────────────────── Hochlegiert (mind. 1 Element ≥ 5 %)
 ```
-
-<div class="hinweis">
-
-**Kein Divisor!** Gehalte stehen direkt im Namen. Das ist der wichtigste Unterschied zu niedriglegierten Stählen.
-
-</div>
 
 | Bezeichnung | C / % | Hauptlegierung | Typ | Anwendung |
 |---|---|---|---|---|
@@ -347,13 +339,12 @@ X   5   Cr  Ni  18 - 10
 | 4, 5 | Nichtrostende Stähle (Cr > 10,5 %) |
 | 7 | Schnellarbeitsstähle |
 
-
+</div>
+</div>
 
 ---
 
-# Überblick Stahlgruppen
-
-## Systematik nach Verwendung und Eigenschaft
+## Überblick Stahlgruppen nach Verwendung
 
 <div class="zwei-spalten">
 
@@ -383,9 +374,7 @@ X   5   Cr  Ni  18 - 10
 ---
 
 
-# Überblick Stahlgruppen
-
-## Systematik nach Verwendung und Eigenschaft
+## Überblick Stahlgruppen nach Verwendung
 
 <div class="zwei-spalten">
 

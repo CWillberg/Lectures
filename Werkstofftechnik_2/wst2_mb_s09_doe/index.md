@@ -424,6 +424,6 @@ $$s = \sqrt{\frac{(487-491)^2+(494-491)^2+(491-491)^2}{2}} = \sqrt{\frac{16+9+0}
 
 ## Fragen?
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 christian.willberg@h2.de

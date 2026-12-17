@@ -31,9 +31,9 @@ Kontakt: christian.willberg@h2.de
 
 ---
 
-# Motivation – Warum systematisch experimentieren?
+## Warum systematisch experimentieren?
 
-## Das Problem in der Werkstofftechnik
+### Das Problem in der Werkstofftechnik
 
 In der Werkstofftechnik hängen Eigenschaften wie **Härte, Festigkeit, Korrosionsbeständigkeit** von vielen Parametern gleichzeitig ab:
 
@@ -47,10 +47,7 @@ In der Werkstofftechnik hängen Eigenschaften wie **Härte, Festigkeit, Korrosio
 
 ---
 
-# Zugversuch
-
-<div class="zwei-spalten">
-<div>
+## Zugversuch
 
 - **Normiertes** Prüfverfahren: DIN EN ISO 6892-1
 - Probe wird mit konstanter **Traversengeschwindigkeit** belastet
@@ -59,12 +56,13 @@ In der Werkstofftechnik hängen Eigenschaften wie **Härte, Festigkeit, Korrosio
 
 ---
 
-### Prüfmaschine
+## Prüfmaschine
+
 - Elektromechanisch oder hydraulisch
 - Kraftmessung über **Kraftaufnehmer**
 - Dehnungsmessung über **Extensometer**, DMS oder DIC
 
-![bg right fit](./assets/zugpruefmaschine.png)
+![bg right:40% fit](./assets/zugpruefmaschine.png)
 
 ---
 
@@ -74,19 +72,21 @@ In der Werkstofftechnik hängen Eigenschaften wie **Härte, Festigkeit, Korrosio
 
 ---
 
-| Maß | Bezeichnung | Typ A1 Vielzweck (Spritzguss) | Typ A2 (mech. bearbeitet) |
-|-----|-------------|-------------------------------|---------------------------|
+## Probenmaße in mm (ISO 527-2)
+
+| Maß | Bezeichnung | A1 (Spritzguss) | A2 (bearbeitet) |
+|-----|-------------|-----------------|-----------------|
 | $l_3$ | Gesamtlänge | $\geq 150$ | $\geq 150$ |
-| $l_2$ | Abstand zw. den breiten parallelen Teilen$^b$ | $109{,}0 \pm 4{,}0$ | $109{,}0 \pm 4{,}0$ |
-| $l_1$ | Länge des schmalen parallelen Teils | $80{,}0 \pm 2{,}0^c$ | $60{,}0 \pm 2{,}0^c$ |
+| $l_2$ | Abstand der breiten Teile$^b$ | $109{,}0 \pm 4{,}0$ | $109{,}0 \pm 4{,}0$ |
+| $l_1$ | Länge schmaler Teil | $80{,}0 \pm 2{,}0$ | $60{,}0 \pm 2{,}0$ |
 | $r$ | Radius der Schulter | $24{,}0 \pm 1{,}0$ | $60{,}0 \pm 1{,}0$ |
 | $b_2$ | Breite an den Enden | $20{,}0 \pm 0{,}2$ | $20{,}0 \pm 0{,}2$ |
-| $b_1$ | Breite des schmalen parallelen Teils | $10{,}0 \pm 0{,}2$ | $10{,}0 \pm 0{,}2$ |
+| $b_1$ | Breite schmaler Teil | $10{,}0 \pm 0{,}2$ | $10{,}0 \pm 0{,}2$ |
 | $h$ | Dicke (vorzugsweise) | $4{,}0 \pm 0{,}2$ | $4{,}0 \pm 0{,}2$ |
 
-<div class="hinweis">
+<div class="quelle">
 
-$^b\; l_2 = l_1 + \left[4r(b_2-b_1)-(b_2-b_1)^2\right]^{1/2}$ (ISO 527-2:2012, Tab. 1) $\quad ^c$ Grenzabmaße für A1, A2 identisch mit Typ B, D, E
+$^b\; l_2 = l_1 + \left[4r(b_2-b_1)-(b_2-b_1)^2\right]^{1/2}$ (ISO 527-2:2012, Tab. 1)
 
 </div>
 
@@ -105,12 +105,12 @@ $$\varepsilon = \frac{\Delta L}{L_0} = \frac{L - L_0}{L_0} \quad [-\text{ oder }
 ---
 
 
-## Elastizitätsmodul $E$
+## Kennwerte aus dem Zugversuch
 
-<div class="zwei-spalten">
+<div class="columns">
 <div>
 
-### Definition
+**Elastizitätsmodul $E$**
 
 <div class="eq">
 
@@ -120,7 +120,7 @@ $$E = \frac{\sigma}{\varepsilon} = \frac{\Delta\sigma}{\Delta\varepsilon}$$
 
 
 
-## Zugfestigkeit $R_m$
+**Zugfestigkeit $R_m$**
 
 <div class="eq">
 
@@ -128,12 +128,18 @@ $$R_m = \frac{F_{\max}}{A_0} \quad [\text{MPa}]$$
 
 </div>
 
-## Bruchdehnung $A$
+</div>
+<div>
+
+**Bruchdehnung $A$**
 
 <div class="eq">
 
 $$A =\dfrac{L_u - L_0}{L_0}  \quad [\text{-}]$$
 
+</div>
+
+</div>
 </div>
 
 ---
@@ -144,16 +150,16 @@ $$A =\dfrac{L_u - L_0}{L_0}  \quad [\text{-}]$$
 | Kennwert | Symbol | Formel | Bedeutung |
 |----------|--------|--------|-----------|
 | Elastizitätsmodul | $E$ | $\sigma/\varepsilon$ | Steifigkeit |
-| Querkontraktionszahl | $\nu$ | $-\varepsilon_y/\varepsilon_x$ | Querverformung |
+| Querkontraktion | $\nu$ | $-\varepsilon_y/\varepsilon_x$ | Querverformung |
 | Obere Streckgrenze | $R_{eH}$ | $F_{eH}/A_0$ | Fließbeginn |
-| 0,2%-Dehngrenze | $R_{p0{,}2}$ | bei $\varepsilon_{pl}=0{,}2\%$ | Fließbeginn (ohne Plateau) |
+| 0,2%-Dehngrenze | $R_{p0{,}2}$ | $\varepsilon_{pl}=0{,}2\%$ | Fließbeginn |
 | Zugfestigkeit | $R_m$ | $F_{\max}/A_0$ | Maximalbelastung |
 | Bruchdehnung | $A$ | $(L_u-L_0)/L_0$ | Gesamtverformbarkeit  |
 | Brucheinschnürung | $Z$ | $(A_0-A_u)/A_0$ |  Duktilität |
 
 <div class="hinweis">
 
-**Norm:** DIN EN ISO 6892-1 (metallische Werkstoffe, Raumtemperatur) |  DIN EN ISO 6892-2 (erhöhte Temperatur)
+**Norm:** DIN EN ISO 6892-1 (Raumtemperatur), -2 (erhöhte Temperatur)
 
 </div>
 
@@ -210,7 +216,12 @@ $$A =\dfrac{L_u - L_0}{L_0}  \quad [\text{-}]$$
 
 ---
 
+## Was OFAT übersieht
+
 Bei Ölabschreckung wurde t **nie variiert** – die Kombination (t, Öl) wurde nie getestet!
+
+<div class="columns">
+<div>
 
 | Kombination | Gemessen? |
 |---|---|
@@ -221,10 +232,16 @@ Bei Ölabschreckung wurde t **nie variiert** – die Kombination (t, Öl) wurde 
 
 → 4 von 12 wichtigen Kombinationen fehlen völlig.
 
+</div>
+<div>
+
 **Probleme von OFAT:**
-- Wechselwirkungen zwischen Parametern werden **nicht erkannt**
-- Hoher Versuchsaufwand für viele Parameter
-- Optimum liegt möglicherweise **außerhalb** der getesteten Kombinationen
+- Wechselwirkungen werden **nicht erkannt**
+- Hoher Aufwand bei vielen Parametern
+- Optimum liegt evtl. **außerhalb** der getesteten Kombinationen
+
+</div>
+</div>
 
 ---
 
@@ -266,12 +283,11 @@ Statt einen Parameter nach dem anderen zu variieren: **alle relevanten Faktoren 
 | **Faktor** | Veränderbarer Eingangsparameter | Temperatur T |
 | **Stufe** | Eingestellter Wert des Faktors | 800 °C / 1000 °C |
 | **Antwortgröße** | Gemessene Zielgröße | Härte HV |
-| **Haupteffekt** | Mittlere Wirkung eines Faktors allein | Δ HV pro 100 °C |
-| **Wechselwirkung** | Gegenseitige Beeinflussung zweier Faktoren | T × Abkühlmedium |
-| **Versuchsplan** | Alle geplanten Faktorkombinationen | Tabelle mit $2^k$ Zeilen |
+| **Haupteffekt** | Mittlere Wirkung eines Faktors | Δ HV pro 100 °C |
+| **Wechselwirkung** | Faktoren beeinflussen sich | T × Medium |
+| **Versuchsplan** | Alle Faktorkombinationen | $2^k$ Zeilen |
 
-> OFAT schätzt nur Haupteffekte – und das unvollständig.  
-> DoE schätzt Haupteffekte **und** Wechselwirkungen – gleichzeitig, aus denselben Versuchen.
+> OFAT: nur Haupteffekte, unvollständig. DoE: Haupteffekte **und** Wechselwirkungen aus denselben Versuchen.
 
 ---
 
@@ -337,9 +353,8 @@ Bei Öl: t-Effekt groß (steile Linie)
 
 ## OFAT-Optimum vs. DoE-Optimum
 
-<!-- _class: cols-2 -->
-
-<div class="ldiv">
+<div class="columns">
+<div>
 
 **OFAT-Empfehlung:**
 - T = 1000 °C
@@ -349,8 +364,7 @@ Bei Öl: t-Effekt groß (steile Linie)
 - Tatsächliche Härte: **560 HV**
 
 </div>
-
-<div class="rdiv">
+<div>
 
 **DoE-Empfehlung:**
 - T = 1000 °C
@@ -360,18 +374,18 @@ Bei Öl: t-Effekt groß (steile Linie)
 - Tatsächliche Härte: **618 HV** ✓
 
 </div>
+</div>
 
-> **+60 HV Unterschied** – allein durch die Erkenntnis der Wechselwirkung.
-> Gleicher Ofen, gleiches Material, nur die Haltezeit angepasst.
-> OFAT erkennt solche Wechselwirkungen **nicht**. DoE schon.
+> **+60 HV** – gleicher Ofen, gleiches Material, nur die Haltezeit angepasst. Die Wechselwirkung erkennt nur DoE.
 
 ---
 
-# Versuchsraum und Kodierung
+## Versuchsraum und Kodierung
 
-## Normierung der Faktoren
+Faktoren mit unterschiedlichen Einheiten werden **kodiert** (normiert):
 
-Um Faktoren unterschiedlicher Einheiten vergleichbar zu machen, werden sie **kodiert**:
+<div class="columns">
+<div>
 
 $$x_i = \frac{X_i - X_{i,\text{Mitte}}}{X_{i,\text{Spanne}}/2}$$
 
@@ -381,9 +395,15 @@ $$x_i = \frac{X_i - X_{i,\text{Mitte}}}{X_{i,\text{Spanne}}/2}$$
 | Mitte | $x = 0$ |
 | obere Stufe | $x = +1$ |
 
+</div>
+<div>
+
 **Beispiel:** T zwischen 800 °C und 1000 °C → Mitte 900 °C, Spanne 200 °C
 
-$$x_T = \frac{T - 900}{100}$$
+$$x_T = \frac{T - 900\,°\text{C}}{100\,°\text{C}}$$
+
+</div>
+</div>
 
 ---
 
@@ -463,28 +483,33 @@ $$E_T = \frac{1}{4}\left[(y_2 - y_1) + (y_4 - y_3) + (y_6 - y_5) + (y_8 - y_7)\r
 
 ---
 
-## Wechselwirkungsdiagramm
+## Wechselwirkungs&shy;diagramm
 
-Ein Wechselwirkungsdiagramm zeigt die Antwortgröße für alle Kombinationen zweier Faktoren:
+Antwortgröße für alle Kombinationen zweier Faktoren:
 
-![bg right fit](./assets/interaction_plot_T_medium.png)
+![bg right:50% fit](./assets/interaction_plot_T_medium.png)
 
 - **Parallele Linien** → keine Wechselwirkung
-- **Kreuzende oder divergierende Linien** → **Wechselwirkung vorhanden**
+- **Kreuzende/divergierende Linien** → **Wechselwirkung**
 
-> Im Beispiel: Bei Öl wirkt höhere T stärker → divergierende Linien → signifikante T×M-Wechselwirkung
+> Bei Öl wirkt höhere T stärker → T×M-Wechselwirkung
 
 ---
 
-# Teilfaktorieller Versuchsplan $2^{k-p}$
+## Teilfaktorieller Versuchsplan $2^{k-p}$
 
-## Wenn $2^k$ zu aufwändig ist
+Bei 5 Faktoren: $2^5 = 32$ Versuche – **halbfraktionell** $2^{5-1}$: nur **16**.
 
-Bei 5 Faktoren: $2^5 = 32$ Versuche. Mit einem **halbfraktionellen Plan** $2^{5-1}$: nur **16 Versuche**.
+<div class="columns">
+<div>
 
-**Idee:** Höhere Wechselwirkungen (3-fach, 4-fach) sind meist vernachlässigbar klein → man kann Spalten aus dem vollen Plan weglassen.
+**Idee:** Höhere Wechselwirkungen (3-, 4-fach) sind meist vernachlässigbar → Versuche weglassen.
 
-**Preis:** Einige Effekte sind **konfundiert** (aliased) – sie können nicht einzeln geschätzt werden.
+**Preis:** Einige Effekte sind **konfundiert** (aliased) – nicht einzeln schätzbar.
+
+</div>
+<div>
+
 
 | Vollplan | Teilplan | Ersparnis |
 |---|---|---|
@@ -492,42 +517,48 @@ Bei 5 Faktoren: $2^5 = 32$ Versuche. Mit einem **halbfraktionellen Plan** $2^{5-
 | $2^5 = 32$ | $2^{5-2} = 8$ | 75 % |
 | $2^6 = 64$ | $2^{6-3} = 8$ | 87 % |
 
+</div>
+</div>
+
 ---
 
-# Response Surface Methodology (RSM)
+## Response Surface Methodology (RSM)
 
-## Über 2 Stufen hinaus
-
-Mit $2^k$-Plänen kann man nur **lineare Effekte** schätzen. Wenn ein **Optimum** gesucht wird (Kurve, nicht Gerade) → **RSM mit 3 Stufen** oder **Central Composite Design (CCD)**.
-
-**Central Composite Design:** Würfelpunkte + Sternpunkte + Mittelpunkt
+$2^k$-Pläne schätzen nur **lineare Effekte**. Für ein **Optimum** (Kurve) → **3 Stufen** oder **Central Composite Design (CCD)**: Würfel- + Stern- + Mittelpunkt
 
 $$\hat{y} = b_0 + \sum b_i x_i + \sum b_{ij} x_i x_j + \sum b_{ii} x_i^2$$
 
-**Anwendung in der Werkstofftechnik:**
-- Optimierung der Ausscheidungswärmebehandlung (T, t → maximale Härte)
-- Schweißparameteroptimierung (Strom, Geschwindigkeit, Vorwärmung → minimale WEZ)
-- Beschichtungsoptimierung (Schichtdicke, Temperatur → maximale Haftfestigkeit)
+**Anwendungen:**
+- Ausscheidungshärten: T, t → maximale Härte
+- Schweißen: Strom, Geschwindigkeit, Vorwärmung → minimale WEZ
+- Beschichten: Schichtdicke, Temperatur → maximale Haftfestigkeit
 
 ---
 
-# Statistische Auswertung – ANOVA
+## Statistische Auswertung – ANOVA
 
-## Analysis of Variance
-
-Die **Varianzanalyse (ANOVA)** trennt die Gesamtstreuung der Messwerte in:
+Die **Varianzanalyse** (Analysis of Variance) zerlegt die Gesamtstreuung:
 
 $$SS_{\text{gesamt}} = SS_{\text{Faktor A}} + SS_{\text{Faktor B}} + SS_{A \times B} + SS_{\text{Fehler}}$$
 
-**F-Test:** Ist der Effekt eines Faktors signifikant größer als der Messfehler?
+<div class="columns">
+<div>
+
+**F-Test:** Ist der Effekt signifikant größer als der Messfehler?
 
 $$F = \frac{MS_{\text{Faktor}}}{MS_{\text{Fehler}}}$$
 
+</div>
+<div>
+
 | p-Wert | Bedeutung |
 |---|---|
-| p < 0.05 | Effekt **signifikant** (95 % Konfidenz) |
-| p < 0.01 | Effekt **hochsignifikant** |
-| p > 0.05 | Effekt **nicht nachweisbar** |
+| p < 0,05 | Effekt **signifikant** (95 %) |
+| p < 0,01 | Effekt **hochsignifikant** |
+| p > 0,05 | Effekt **nicht nachweisbar** |
+
+</div>
+</div>
 
 > Ohne Replizierung kein Fehlerterm → keine Signifikanzaussage möglich!
 
@@ -559,7 +590,7 @@ Bestätigungsversuche bei der vorhergesagten optimalen Einstellung
 
 ---
 
-# Häufige Fehler in der Versuchsplanung
+## Häufige Fehler in der Versuchsplanung
 
 | Fehler | Folge | Vermeidung |
 |---|---|---|
@@ -705,7 +736,7 @@ Ofen A produzierte **mehr hochlegierte** Proben (die generell fester sind), Ofen
 
 ---
 
-# Mini-Statistik – Zusammenfassung
+## Mini-Statistik – Zusammenfassung
 
 | Konzept | Formel / Werkzeug | Bedeutung in DoE |
 |---|---|---|
@@ -716,12 +747,12 @@ Ofen A produzierte **mehr hochlegierte** Proben (die generell fester sind), Ofen
 | Kausalität | nicht aus $r$ ableitbar | Dritte Variable suchen! |
 | Simpson-Paradox | Trend kehrt sich um | Immer stratifiziert prüfen |
 
-> **Fazit:** Statistische Kenntnisse sind keine Nebensache – sie entscheiden darüber, ob man aus Versuchen **richtige Schlüsse** zieht oder systematisch falsch liegt.
+<!-- Fazit: Statistische Kenntnisse entscheiden darüber, ob man aus Versuchen richtige Schlüsse zieht oder systematisch falsch liegt. -->
 
 ---
 
 ## Fragen?
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 christian.willberg@h2.de

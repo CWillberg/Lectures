@@ -62,8 +62,7 @@ Kontakt: christian.willberg@h2.de
 
 ### Was bestimmt die Stahleigenschaften?
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 | Prozess | Ergebnis |
 |---|---|
@@ -77,8 +76,12 @@ Kontakt: christian.willberg@h2.de
 - **Legierungselemente** → beeinflussen Härtbarkeit, Korrosion, Temperaturbeständigkeit
 - **Wärmebehandlung** → stellt Gefüge und Eigenschaften ein
 
-</div>
-<div>
+
+
+---
+
+### Was bestimmt die Stahleigenschaften?
+
 
 **Systematik**
 
@@ -98,14 +101,12 @@ Stahl
 > **Merke:** Der C-Gehalt legt das Grundpotenzial fest –
 > die **Legierungselemente entscheiden, wie es genutzt werden kann**
 
-</div>
-</div>
+
 
 ---
 
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Unlegierte Stähle**
 - Keiner der Grenzwerte in der Tabelle wird erreicht
@@ -119,8 +120,10 @@ Stahl
 - Mindestens ein Grenzwert erreicht
 - Entsprechen nicht nichtrostenden Stählen
 
-</div>
-<div>
+
+
+---
+
 
 **Grenzwerte (Gew.-%) zur Einteilung:**
 
@@ -135,8 +138,7 @@ Stahl
 > Die Grenzwerte sind **kein Maß für die Wirkung** eines Elements –
 > schon Bruchteile von V oder B können das Gefüge stark verändern
 
-</div>
-</div>
+
 
 ---
 
@@ -149,8 +151,7 @@ Stahl
 
 ## Qualitätsstähle und Edelstähle
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Qualitätsstähle**
 Erfüllen bestimmte **sortenabhängige** Anforderungen, z. B.:
@@ -160,8 +161,12 @@ Erfüllen bestimmte **sortenabhängige** Anforderungen, z. B.:
 
 **Wichtig:** Qualitätsstähle sind i. A. **nicht zum Vergüten** vorgesehen – unzureichende Materialhomogenität würde zu stark schwankenden Eigenschaften führen
 
-</div>
-<div>
+
+
+---
+
+## Qualitätsstähle und Edelstähle
+
 
 **Edelstähle**
 Darüber hinausgehende Qualitätsmerkmale (DIN EN 10020):
@@ -173,8 +178,7 @@ Darüber hinausgehende Qualitätsmerkmale (DIN EN 10020):
 > „Edelstahl" im technischen Sinne bedeutet **hohe Reinheit und Homogenität** –
 > **nicht** „nichtrostender Stahl"!
 
-</div>
-</div>
+
 
 ---
 
@@ -197,8 +201,7 @@ Darüber hinausgehende Qualitätsmerkmale (DIN EN 10020):
 
 ## Warum Legierungselemente?
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Reiner Kohlenstoffstahl kann:**
 - Härtbarkeit und Festigkeit über C-Gehalt einstellen
@@ -208,8 +211,12 @@ Darüber hinausgehende Qualitätsmerkmale (DIN EN 10020):
   - Warmfestigkeit / Warmhärte
   - Zähigkeit bei hoher Festigkeit
 
-</div>
-<div>
+
+
+---
+
+## Warum Legierungselemente?
+
 
 **Legierungselemente lösen genau diese Zielkonflikte:**
 - Verzögern/beschleunigen Phasenumwandlungen
@@ -221,8 +228,7 @@ Darüber hinausgehende Qualitätsmerkmale (DIN EN 10020):
 > **Fe-C-System** – die Zusatzelemente steuern,
 > **wie** sich dieses System verhält
 
-</div>
-</div>
+
 
 ---
 
@@ -290,8 +296,7 @@ Erweitern das γ-Gebiet, drängen α zurück
 
 ## Legierungselemente: Sonderfunktionen
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Korrosions- und Hitzeschutz**
 - **Cr ≥ 10,5 %** → Cr₂O₃-Passivschicht, selbstheilend
@@ -302,8 +307,12 @@ Erweitern das γ-Gebiet, drängen α zurück
 - Ti, Nb, V, Al binden N/C zu feinkörnigen Nitriden/Karbiden
 
 
-</div>
-<div>
+
+
+---
+
+## Legierungselemente: Sonderfunktionen
+
 
 **Unerwünschte / gezielte Begleitelemente**
 - **P, S** → i. d. R. Versprödung, bei Edelstählen streng begrenzt (≤ 0,025 %)
@@ -314,20 +323,19 @@ $$\text{Fe}_3\text{C} < \text{Cr}_{23}\text{C}_6 < \text{Mo}_2\text{C} < \text{V
 
 → erklärt, warum W/Mo/V erst bei Schnellarbeitsstählen nötig sind
 
-</div>
-</div>
+
 
 ---
 
 ## Legierungselemente – Zusammenfassung
 
-| Element | α/γ-Bildner | Härtbarkeit | Karbidbildner | Korrosion/Hitze | Sonstiges |
+| Element | α/γ | Härtbarkeit | Karbide | Korr./Hitze | Sonstiges |
 |---|---|---|---|---|---|
 | C | γ | Basis | ja (Fe₃C) | – | – |
-| Cr | α | ↑↑ | ja | ✓✓ (≥10,5 %) | Standardelement Edelstahl |
-| Ni | γ | – | nein | leicht ↑ | Zähigkeit, kfz-Stabilisator |
+| Cr | α | ↑↑ | ja | ✓✓ (≥ 10,5 %) | Edelstahl |
+| Ni | γ | – | nein | leicht ↑ | Zähigkeit |
 | Mn | γ | ↑ | schwach | – | bindet S |
-| Mo | α | ↑↑ | ja | ✓ | Anlassbeständigkeit |
+| Mo | α | ↑↑ | ja | ✓ | anlassbeständig |
 
 
 ---
@@ -335,13 +343,13 @@ $$\text{Fe}_3\text{C} < \text{Cr}_{23}\text{C}_6 < \text{Mo}_2\text{C} < \text{V
 
 ## Legierungselemente – Zusammenfassung
 
-| Element | α/γ-Bildner | Härtbarkeit | Karbidbildner | Korrosion/Hitze | Sonstiges |
+| Element | α/γ | Härtbarkeit | Karbide | Korr./Hitze | Sonstiges |
 |---|---|---|---|---|---|
 | Si | α | – | nein | ✓ (Zunder) | Streckgrenze ↑ |
-| V, W | α | – | ja (stark) | – | Warmhärte, Kornfeinung |
+| V, W | α | – | ja (stark) | – | Warmhärte |
 | Al, Ti, Nb | α | – | (Nitride) | ✓ (Al) | Kornfeinung |
 | Co | – | – | nein | – | Warmhärte |
-| B | – | ↑↑↑ (Spuren) | nein | – | sehr wirksam, geringe Menge |
+| B | – | ↑↑↑ (Spuren) | nein | – | wirkt in Spuren |
 
 
 
@@ -369,9 +377,8 @@ $$\text{Fe}_3\text{C} < \text{Cr}_{23}\text{C}_6 < \text{Mo}_2\text{C} < \text{V
 
 **Kennzeichen:** C-Gehalt **0,1–0,2 %**
 
-<!-- _class: cols-2 -->
 
-<div class="ldiv">
+
 
 **Warum geringer C-Gehalt?**
 - Beim Härten: kein Verspröden → **Kern bleibt duktil**
@@ -381,8 +388,12 @@ $$\text{Fe}_3\text{C} < \text{Cr}_{23}\text{C}_6 < \text{Mo}_2\text{C} < \text{V
 - **Cr, Mn** (z. B. 16MnCr5) → verzögern Perlitbildung → auch die dünne Randschicht härtet zuverlässig durch
 - **Ni** → zusätzliche Kernzähigkeit bei hochbeanspruchten Bauteilen (z. B. Getriebezahnräder)
 
-</div>
-<div class="rdiv">
+
+
+---
+
+## Einsatzstähle – Prinzip
+
 
 **Prozess: Einsatzhärten**
 
@@ -392,8 +403,7 @@ $$\text{CO} + \text{H}_2 \rightarrow \text{C} + \text{H}_2\text{O}$$
 3. C diffundiert in Randschicht: ~0,1–0,2 mm tief
 4. **Abschrecken:** Randschicht wird martensitisch
 
-</div>
-</div>
+
 
 ---
 
@@ -422,8 +432,7 @@ Bauteilquerschnitt
 
 ## Einsatzstähle – Beispiele
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 | Legierung | WN | $R_e$ [MPa] | $A$ [%] |
 |---|---|---|---|
@@ -434,8 +443,12 @@ Bauteilquerschnitt
 
 > Mechanische Eigenschaften nach dem Einsatzhärten – gemessen im **Kern**
 
-</div>
-<div>
+
+
+---
+
+## Einsatzstähle – Beispiele
+
 
 **Legierungswirkung entlang der Reihe:**
 - C10/C15: unlegiert → nur für kleine Querschnitte geeignet
@@ -445,8 +458,7 @@ Bauteilquerschnitt
 **Lesehilfe 16MnCr5:**
 16/100 = **0,16 % C** | Mn5/4 = **1,25 % Mn** | Cr: Geringmenge (nicht quantifiziert)
 
-</div>
-</div>
+
 
 ---
 
@@ -454,8 +466,7 @@ Bauteilquerschnitt
 
 **Kennzeichen:** C-Gehalt **0,2–0,6 %**
 
-<div class="cols-2" ">
-<div class = "ldiv">
+
 
 **Prozess: Vergüten = Härten + Anlassen**
 
@@ -470,8 +481,12 @@ Bauteilquerschnitt
 - Abbau der Gitterverzerrung
 - → **günstigste Kombination** aus Festigkeit und Duktilität
 
-</div>
-<div>
+
+
+---
+
+## Vergütungsstähle – Prinzip
+
 
 **Rolle der Legierungselemente:**
 - **Cr, Mo** verzögern die Perlitbildung → Martensit auch im Bauteilkern → **große Querschnitte durchhärtbar**
@@ -488,8 +503,7 @@ Festigkeit:  ████  ███   ██
 Duktilität:  █     ██    ████
 ```
 
-</div>
-</div>
+
 
 ---
 
@@ -506,8 +520,7 @@ Duktilität:  █     ██    ████
 
 ## Vergütungsstähle – Beispiele und Härtbarkeit
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 | Legierung | WN | $R_e$ [MPa] | $R_m$ [MPa] | $A_{80}$ [%] |
 |---|---|---|---|---|
@@ -520,8 +533,12 @@ Duktilität:  █     ██    ████
 - **34CrMo4:** große Kurbelwellen, Getriebe­wellen, Schnecken
 - **30CrNiMo8:** höchstbeanspruchte Teile, Ventilfedern
 
-</div>
-<div>
+
+
+---
+
+## Vergütungsstähle – Beispiele und Härtbarkeit
+
 
 **Härtbarkeit und Bauteilgröße:**
 
@@ -529,28 +546,27 @@ Duktilität:  █     ██    ████
 - Legierte Stähle (Cr, Mo, Ni): auch Legierungselemente diffundieren → **verzögerte Perlitbildung** → Martensit auch im Kern
 
 
-</div>
-</div>
+
 
 ---
 
 ## Federstähle, Werkzeugstähle, Wälzlagerstähle – Überblick
 
 
-| Gruppe | C-Gehalt | Anlasstemp. | Max. Einsatztemp. | Hauptziel |
+| Gruppe | C in % | Anlassen in °C | $T_{max}$ | Hauptziel |
 |---|---|---|---|---|
-| Vergütungsstähle | 0,2–0,6 % | 500–650 °C | – | Festigkeit + Duktilität |
-| **Federstähle** | 0,4–1,0 % | 300–475 °C | – | Elastizität, Dauerfestigkeit |
-| **Kaltarbeitsstähle** | 0,6–1,2 % | 175–300 °C | ~200 °C | Härte + Verschleiß |
-| **Warmarbeitsstähle** | 0,6–1,2 % | 175–300 °C | > 200 °C | Hochtemp.-Verschleiß |
+| Vergütungsstähle | 0,2–0,6 | 500–650 | – | Festigkeit + Duktilität |
+| **Federstähle** | 0,4–1,0 | 300–475 | – | Dauerfestigkeit |
+| **Kaltarbeitsstähle** | 0,6–1,2 | 175–300 | ~200 °C | Härte, Verschleiß |
+| **Warmarbeitsstähle** | 0,6–1,2 | 175–300 | > 200 °C | Warmverschleiß |
 
 
 ---
 
-| Gruppe | C-Gehalt | Anlasstemp. | Max. Einsatztemp. | Hauptziel |
+| Gruppe | C in % | Anlassen in °C | $T_{max}$ | Hauptziel |
 |---|---|---|---|---|
-| **Schnellarbeitsstähle** | 0,6–1,2 % | 175–300 °C | ~600 °C | hohe Schnittgeschw. |
-| **Wälzlagerstähle** | 0,8–1,2 % | 100–250 °C | – | maximale Verschleißfest. |
+| **Schnellarbeitsstähle** | 0,6–1,2 | 175–300 | ~600 °C | Schnittgeschw. |
+| **Wälzlagerstähle** | 0,8–1,2 | 100–250 | – | Verschleißfestigkeit |
 
 
 **Zunehmende Anforderungen an Härte und Verschleißbeständigkeit:**
@@ -563,8 +579,7 @@ Duktilität:  █     ██    ████
 
 ## Federstähle
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Anforderungen:**
 - Hohe **Dauerfestigkeit** (zyklische Belastung)
@@ -575,8 +590,12 @@ Duktilität:  █     ██    ████
 - Dehngrenze: **1350 MPa**
 - Bruchdehnung: **6 %**
 
-</div>
-<div>
+
+
+---
+
+## Federstähle
+
 
 **Legierungselemente:**
 - **Si** → erhöht Streckgrenze, verhindert Anlassversprödung
@@ -589,66 +608,58 @@ Duktilität:  █     ██    ████
 
 > Kurzname 56SiCr7: 0,56 % C | Si7/4 = 1,75 % Si | Cr: Geringgehalt
 
-</div>
-</div>
+
 
 ---
 
 ## Werkzeugstähle – Kaltarbeit
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
 
 **Kaltarbeitsstähle (Einsatz < ~200 °C)**
 - Hauptanforderung: Härte + Verschleißbeständigkeit
 - Karbidbildner: **Fe₃C reicht aus**, da niedrige Einsatztemperatur → keine teuren Sonderkarbide nötig
 
-</div>
-<div>
 
 | Legierung | WN | Anwendung |
 |---|---|---|
 | C55 | 1.0535 | Zangen, gering beanspruchtes Werkzeug |
 | C110 | 1.1654 | Spiralbohrer, Gewindebohrer, Walzbacken |
 
-</div>
-</div>
+
 
 ---
 
 ## Werkzeugstähle – Warmarbeit
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
 
 **Warmarbeitsstähle (Einsatz > 200 °C)**
 - Zusätzlich: **Warmhärte** gefordert
 - **Cr, Mo, V** → temperaturstabilere Karbide als Fe₃C, bleiben bis deutlich höheren Temperaturen hart
 
-</div>
-<div>
 
 | Legierung | WN | Anwendung |
 |---|---|---|
 | 56NiCrMoV7 | 1.2714 | Pressstempel, Gesenke |
 | X38CrMoV5-1 | 1.2343 | Druckgießformen, Strangpresswerkzeuge |
 
-</div>
-</div>
+
 
 ---
 
 ## Werkzeugstähle – Schnellarbeit
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Schnellarbeitsstähle (bis ~600 °C)**
 - **W, Mo, V** → hochtemperaturfeste Karbide (WC, MoC, VC)
 - Erhalten Schneidkantenhärte auch bei hohen Schnittgeschwindigkeiten (Reibungswärme!)
 
-</div>
-<div>
+
+
+---
+
+## Werkzeugstähle – Schnellarbeit
+
 
 | Legierung | WN | Anwendung |
 |---|---|---|
@@ -656,8 +667,7 @@ Duktilität:  █     ██    ████
 | HS12-1-4-5 | 1.3202 | Drehmeißel für Automatenarbeit |
 | HS16-1-2-10 | 1.3265 | Hochbeanspruchte Fräser |
 
-</div>
-</div>
+
 
 > Zunehmende Legierung von Kalt- zu Schnellarbeitsstahl:
 > **Fe₃C → Cr/Mo/V-Karbide → W/Mo/V-Karbide (+ Co)**
@@ -666,8 +676,7 @@ Duktilität:  █     ██    ████
 
 ## Wälzlagerstähle
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Höchste Anforderungen an:**
 - **Rollkontakt-Verschleißfestigkeit**
@@ -679,8 +688,12 @@ Duktilität:  █     ██    ████
 - Anlasstemperatur: **100–250 °C** (maximale Härte!)
 - Hohe Reinheit → Edelstahlqualität zwingend
 
-</div>
-<div>
+
+
+---
+
+## Wälzlagerstähle
+
 
 **Rolle des Chroms:**
 - **Cr (~1,5 %)** bildet feine, gleichmäßig verteilte Karbide
@@ -691,8 +704,7 @@ Duktilität:  █     ██    ████
 - WN: 1.2067
 - **weltweit meistverwendeter Wälzlagerstahl**
 
-</div>
-</div>
+
 
 ---
 
@@ -714,8 +726,7 @@ Duktilität:  █     ██    ████
 
 ## Nichtrostende Stähle – Grundprinzip
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Bedingung laut DIN EN 10020:**
 $$\text{Cr-Gehalt} \geq 10{,}5\,\%$$
@@ -725,8 +736,12 @@ $$\text{Cr-Gehalt} \geq 10{,}5\,\%$$
 - Selbstheilend bei Beschädigung (in oxidierenden Medien)
 - Schutz vor Oxidation und korrosivem Angriff
 
-</div>
-<div>
+
+
+---
+
+## Nichtrostende Stähle – Grundprinzip
+
 
 **Drei Anwendungsgruppen:**
 
@@ -736,8 +751,7 @@ $$\text{Cr-Gehalt} \geq 10{,}5\,\%$$
 | Hitzebeständig | Oxidationsschutz bis ~1100 °C |
 | Hochwarmfest | Festigkeit bei Hochtemperatur |
 
-</div>
-</div>
+
 
 ---
 
@@ -865,12 +879,13 @@ Kompromiss
 - Wesentlich höhere Festigkeit als ferritische Stähle
 - Korrosionsbeständigkeit geringer als austenitisch
 - Magnetisch
+
 ---
+
 
 ## Austenitische korrosionsbeständige Stähle
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Wichtigstes Legierungselement: Nickel**
 - Ni stabilisiert kfz-Gitter → **γ-Phase bei Raumtemperatur stabil**
@@ -883,8 +898,12 @@ Kompromiss
 - Selbstheilende Passivschicht (Cr₂O₃)
 - **Nicht magnetisch** (kfz-Struktur)
 
-</div>
-<div>
+
+
+---
+
+## Austenitische korrosionsbeständige Stähle
+
 
 **Wichtigster Vertreter: X5CrNi18-10 (V2A-Stahl)**
 
@@ -895,20 +914,17 @@ Kompromiss
 | Ni-Gehalt | 10 % |
 | Struktur | austenitisch (kfz) |
 
-**Anwendungsbreite:** Kochgeschirr – Chemieapparate – Medizintechnik – Architektur
+**Anwendung:** Kochgeschirr, Chemieapparate, Medizintechnik, Architektur
 
-</div>
-</div>
 
-> bei fehlerhafter Wärmebehandlung → **interkristalline Korrosion**
-> Korrosionsbeständigkeit kommt immer auf das **spezifische korrosive Medium** an!
+
+> Fehlerhafte Wärmebehandlung → **interkristalline Korrosion**; Beständigkeit hängt immer vom **Medium** ab.
 
 ---
 
 ## Hitzebeständige und hochwarmfeste Stähle
 
-<div class="cols-2" style="display:flex; gap:2rem;">
-<div>
+
 
 **Hitzebeständige Stähle (bis ~1100 °C)**
 Ziel: Oxidationsschutz, keine Festigkeitsanforderung
@@ -920,8 +936,12 @@ Ziel: Oxidationsschutz, keine Festigkeitsanforderung
 - 13 % Cr | 1 % Al | 1 % Si
 - Anwendung: Wärmekraftanlagen, Ofenbau, Dampfleitungsrohre
 
-</div>
-<div>
+
+
+---
+
+## Hitzebeständige und hochwarmfeste Stähle
+
 
 **Hochwarmfeste Stähle (bis ~600 °C)**
 Ziel: Festigkeit bei Hochtemperatur
@@ -934,8 +954,7 @@ Ziel: Festigkeit bei Hochtemperatur
 | X20CrMoV12-1 | Dampfturbinenschaufeln |
 | X20CrMoWVNbN10-1-1 | Hochdruckbereich Dampfturbinen |
 
-</div>
-</div>
+
 
 ---
 
@@ -953,41 +972,44 @@ Ziel: Festigkeit bei Hochtemperatur
 
 ## Zusammenfassung: Nichtrostende Stähle
 
-| Typ | Gefüge | Härtbar | Festigkeit | Legierung | Besonderheit |
+| Typ | Gefüge | härtbar | $R_m$ | Legierung | Merkmal |
 |---|---|---|---|---|---|
-| **Ferritisch** | α (krz) | Nein | niedrig | Cr | günstig, magnetisch |
-| **Martensitisch** | Martensit | Ja | hoch | Cr + C | vergütbar, magnetisch |
-| **Austenitisch** | γ (kfz) | Nein | mittel | Cr + Ni | bester Korr.-schutz, nicht magn. |
-| **Hitzebeständig** | α oder γ | – | gering | Cr + Al/Si | bis 1100 °C (Oxidation) |
-| **Hochwarmfest** | γ + Ausscheid. | – | hoch | Cr + Mo/W/V | bis 600 °C |
+| **Ferritisch** | α | nein | niedrig | Cr | magnetisch |
+| **Martensitisch** | M | ja | hoch | Cr, C | vergütbar |
+| **Austenitisch** | γ | nein | mittel | Cr, Ni | beständig |
+| **Hitzebeständig** | α/γ | – | gering | Cr, Al, Si | ≤ 1100 °C |
+| **Hochwarmfest** | γ | – | hoch | Cr, Mo, W, V | ≤ 600 °C |
 
-> **Cr ≥ 10,5 %** ist die notwendige Bedingung für alle nichtrostenden Stähle –
-> **welche weiteren Elemente hinzukommen, entscheidet über den Stahltyp**
+> **Cr ≥ 10,5 %** ist notwendig – die **weiteren Elemente** entscheiden über den Stahltyp
 
 ---
 
 ## Gesamtübersicht: Stahlgruppen (I/II)
 
-| Gruppe | C [%] | Leit-Legierungselemente | Wärmebehandlung | Anwendung |
+| Gruppe | C in % | Legierung | Wärmebehandlung | Anwendung |
 |---|---|---|---|---|
 | Einsatzstahl | 0,1–0,2 | Cr, Mn, Ni | Einsatzhärten | Zahnräder, Wellen |
-| Vergütungsstahl | 0,2–0,6 | Cr, Mo, Ni | Vergüten | Kurbelwellen, Schrauben |
-| Federstahl | 0,4–1,0 | Si, Cr, V | Vergüten (niedrig anl.) | Federn |
-| Werkzeugstahl | 0,6–1,2 | Cr, Mo, V, W | Härten + niedrig anl. | Bohrer, Fräser |
+| Vergütungsstahl | 0,2–0,6 | Cr, Mo, Ni | Vergüten | Kurbelwellen |
+| Federstahl | 0,4–1,0 | Si, Cr, V | Vergüten | Federn |
+| Werkzeugstahl | 0,6–1,2 | Cr, Mo, V, W | Härten + Anlassen | Bohrer, Fräser |
 
 ---
 
 ## Gesamtübersicht: Stahlgruppen (II/II)
 
-| Gruppe | C [%] | Leit-Legierungselemente | Wärmebehandlung | Anwendung |
+| Gruppe | C in % | Legierung | Wärmebehandlung | Anwendung |
 |---|---|---|---|---|
 | Wälzlagerstahl | 0,8–1,2 | Cr | Härten (100–250 °C) | Lager |
-| niro ferritisch | < 0,15 | Cr | keine | Besteck, Haushaltsger. |
-| niro martensitisch | ~0,4 | Cr | Vergüten | Messer, Chirurgieinstr. |
-| niro austenitisch | < 0,1 | Cr, Ni | keine | Apparatebau, Medizin |
+| niro ferritisch | < 0,15 | Cr | keine | Besteck |
+| niro martensitisch | ~0,4 | Cr | Vergüten | Messer |
+| niro austenitisch | < 0,1 | Cr, Ni | keine | Apparatebau |
 
-> **Roter Faden der gesamten Vorlesung:** C-Gehalt bestimmt das Härtepotenzial,
-> Legierungselemente entscheiden über Durchhärtbarkeit, Korrosionsschutz und Temperaturbeständigkeit
+---
+
+## Roter Faden
+
+> **C-Gehalt** → Härtepotenzial
+> **Legierungselemente** → Durchhärtbarkeit, Korrosionsschutz, Temperaturbeständigkeit
 
 ---
 

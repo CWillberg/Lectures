@@ -74,6 +74,9 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
     `col` nur in Spalten. `make figs` warnt, wenn ein Bild größer als seine Fläche ist.
 - **Video = Einzelfolie**: `<!-- _class: video -->`, Überschrift, ein `<iframe src="https://www.youtube.com/embed/ID?start=S">`,
   Quelle. Nichts sonst. Kein `youtu.be`/`watch?v=` im iframe.
+- **ORCID immer am Namen:** Überall, wo „Christian Willberg“ auf einer Folie steht (Titel-, Kontakt-,
+  Fragen-Folie), direkt dahinter `[![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)`
+  (Pfad relativ zum Foliensatz; Größe regelt `themes/h2.css`). Nur `author:`/`title:` im Kopf bleiben ohne.
 - **QR-Code** auf der Titelfolie zeigt auf `https://cwillberg.github.io/Lectures/<Reihe>/<foliensatz>/`.
 - **Überschriften**: `#` einzeilig; bei `bg right`-Folien keine `##`-Untertitel (überlappen).
 - Seminare (wie Engineering_Mechanics): wenig Theorie, Aufgaben mit allen Zahlen und Winkeln,

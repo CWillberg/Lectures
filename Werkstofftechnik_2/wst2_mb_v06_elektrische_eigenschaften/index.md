@@ -57,7 +57,7 @@ img[alt="ORCID"] {
 
 **Werkstofftechnik**
 
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 Hochschule Magdeburg-Stendal
 
 ---
@@ -509,6 +509,9 @@ $$\frac{\lambda}{\sigma T} = L$$
 
 ## Skineffekt
 
+<div class="columns">
+<div>
+
 **Hochfrequenz-Phänomen:**
 - Verdrängung des Stroms an Oberfläche
 - Frequenzabhängig
@@ -518,10 +521,17 @@ $$\frac{\lambda}{\sigma T} = L$$
 
 $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 
+</div>
+<div>
+
 **Bedeutung:**
 - HF-Leitungen
 - Induktive Erwärmung
 - Abschirmung
+
+</div>
+</div>
+
 
 ---
 
@@ -561,10 +571,16 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 
 ## Leitfähige Polymere
 
+<div class="columns">
+<div>
+
 **Konjugierte Polymere:**
 - π-Elektronensystem
 - Dotierbar
 - σ bis 10⁵ S/m möglich
+
+</div>
+<div>
 
 **Beispiele:**
 - Polyacetylen
@@ -576,6 +592,10 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 - Organische Elektronik
 - Antistatische Beschichtungen
 - Elektrochrome Displays
+
+</div>
+</div>
+
 
 ---
 
@@ -596,10 +616,16 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 
 ## Transparente leitfähige Oxide (TCO)
 
+<div class="columns">
+<div>
+
 **Eigenschaften:**
 - Optisch transparent
 - Elektrisch leitend
 - Dünnschichten
+
+</div>
+<div>
 
 **Materialien:**
 - Indium-Zinn-Oxid (ITO)
@@ -610,6 +636,10 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 - Touchscreens
 - Displays
 - Solarzellen
+
+</div>
+</div>
+
 
 ---
 
@@ -675,6 +705,9 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 
 ## Anwendung: Sensoren
 
+<div class="columns">
+<div>
+
 **Resistive Sensoren:**
 - Dehnungsmessstreifen
 - Thermistoren (NTC, PTC)
@@ -685,10 +718,17 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 - Feuchtigkeitssensoren
 - Beschleunigungssensoren
 
+</div>
+<div>
+
 **Piezoelektrische Sensoren:**
 - Kraft, Druck
 - Beschleunigung
 - Akustik
+
+</div>
+</div>
+
 
 ---
 
@@ -812,5 +852,5 @@ $$\delta = \sqrt{\frac{2\rho}{\omega\mu}}$$
 ## Fragen?
 
 **Kontakt:**
-Prof. Dr.-Ing. Christian Willberg
+Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 christian.willberg@h2.de

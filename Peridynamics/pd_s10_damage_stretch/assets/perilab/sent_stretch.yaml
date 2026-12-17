@@ -1,0 +1,100 @@
+PeriLab:
+  Discretization:
+    Type: "Text File"
+    Input Mesh File: "sent.txt"
+    Node Sets:
+      Node Set 1: "ns_bottom.txt"
+      Node Set 2: "ns_top.txt"
+  Physics:
+    Material Models:
+      PMMA:
+        Material Model: "Bond-based Elastic"
+        Symmetry: "isotropic plane stress"
+        Young's Modulus: 3300.0
+        Poisson's Ratio: 0.3333
+    Damage Models:
+      Damage:
+        Damage Model: "Critical Stretch"
+        Critical Value: 7.008e-3
+        Interblock Damage:
+          Interblock Critical Value 2_5: 1.0e-12
+          Interblock Critical Value 5_2: 1.0e-12
+  Blocks:
+    block_1:
+      Material Model: "PMMA"
+      Density: 1.19e-9
+      Horizon: 3.0150
+    block_2:
+      Material Model: "PMMA"
+      Density: 1.19e-9
+      Horizon: 3.0150
+      Damage Model: "Damage"
+    block_3:
+      Material Model: "PMMA"
+      Density: 1.19e-9
+      Horizon: 3.0150
+    block_4:
+      Material Model: "PMMA"
+      Density: 1.19e-9
+      Horizon: 3.0150
+      Damage Model: "Damage"
+    block_5:
+      Material Model: "PMMA"
+      Density: 1.19e-9
+      Horizon: 3.0150
+      Damage Model: "Damage"
+  Boundary Conditions:
+    BC_1:
+      Type: "Displacements"
+      Node Set: "Node Set 1"
+      Coordinate: "y"
+      Value: "-0.15*t/0.001"
+    BC_2:
+      Type: "Displacements"
+      Node Set: "Node Set 2"
+      Coordinate: "y"
+      Value: "0.15*t/0.001"
+    BC_3:
+      Type: "Displacements"
+      Node Set: "Node Set 1"
+      Coordinate: "x"
+      Value: "0"
+    BC_4:
+      Type: "Displacements"
+      Node Set: "Node Set 2"
+      Coordinate: "x"
+      Value: "0"
+  Compute Class Parameters:
+    Force:
+      Compute Class: "Block_Data"
+      Calculation Type: "Sum"
+      Block: "block_3"
+      Variable: "Forces"
+    Opening:
+      Compute Class: "Block_Data"
+      Calculation Type: "Maximum"
+      Block: "block_3"
+      Variable: "Displacements"
+  Solver:
+    Material Models: true
+    Damage Models: true
+    Initial Time: 0.0
+    Final Time: 0.001
+    Numerical Damping: 0.02
+    Verlet:
+      Safety Factor: 0.9
+  Outputs:
+    Output1:
+      Output Filename: "sent"
+      Output File Type: "Exodus"
+      Number of Output Steps: 40
+      Output Variables:
+        Displacements: true
+        Damage: true
+    Output2:
+      Output Filename: "sent_curve"
+      Output File Type: "CSV"
+      Number of Output Steps: 200
+      Output Variables:
+        Force: true
+        Opening: true

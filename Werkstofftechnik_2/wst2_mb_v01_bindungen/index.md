@@ -93,14 +93,14 @@ Kontakt: christian.willberg@h2.de
 
 ## Atommodelle
 
-![bg fit right](../../assets/Figures/wst/Atommodelle.png)
+![bg fit right:45%](../../assets/Figures/wst/Atommodelle.png)
 
-- Rutherford ''*Sonnensystemmodell*''
-    - zu einfaches Modelle
-    - geht von Bewegungen in Bahnen oder Schalen aus
-- Schrödinger ''*Orbitalmodell*''
-    - Bereiche definierter Räume
-    - diese sind Aufenthaltswahrscheinlichkeiten abgeleitet aus Wellenfunktionen
+- Rutherford: *Sonnensystemmodell*
+    - zu einfaches Modell
+    - Elektronen bewegen sich auf Bahnen bzw. Schalen
+- Schrödinger: *Orbitalmodell*
+    - Orbitale = Räume mit hoher Aufenthalts&shy;wahrscheinlichkeit
+    - abgeleitet aus Wellenfunktionen
 
 ---
 
@@ -120,12 +120,7 @@ Kontakt: christian.willberg@h2.de
 ---
 
 ![bg fit](assets/orbitale.png)
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bilder aus "Werkstoffkunde" Vorlesung
-Joachim Rösler, Sebastian Piegert,
-Britta Laux, Michaela Necker
-TU-BS
-</div>
+<div class="quelle">Bilder: J. Rösler, S. Piegert, B. Laux, M. Necker – Vorlesung „Werkstoffkunde“, TU Braunschweig</div>
 
 ![bg fit](assets/energieniveaus.png)
 
@@ -200,11 +195,8 @@ kovalente Bindungen eher rechts
 
 ---
 
-**Coulomb-Anziehung zwischen Ionen:**
-$$F_{an} = \frac{q_1 q_2}{4\pi\varepsilon_0 r^2}$$
-
-**Coulomb-Energie:**
-$$E_{Coulomb} = \frac{q_1 q_2}{4\pi\varepsilon_0 r}$$
+**Coulomb-Anziehung und Coulomb-Energie zwischen Ionen:**
+$$F_{an} = \frac{q_1 q_2}{4\pi\varepsilon_0 r^2} \qquad E_{Coulomb} = \frac{q_1 q_2}{4\pi\varepsilon_0 r}$$
 
 - $q_1, q_2$: atomare Ladungen der Ionen ($\pm e$)
 - $\varepsilon_0$: Dielektrizitätskonstante
@@ -256,9 +248,7 @@ $$U(r) = 4\varepsilon \left[\left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\si
 ![bg right fit](./assets/Bindungsübersicht.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 
 ---
@@ -276,12 +266,7 @@ $$F_i = -\frac{dU}{dr} = k(r_0 - r)$$
 
 ![bg right 80%](../../assets/Figures/wst/federmodell.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Werkstoffkunde" Vorlesung
-Joachim Rösler, Sebastian Piegert,
-Britta Laux, Michaela Necker
-TU-BS
-</div>
+<div class="quelle">Bild: J. Rösler, S. Piegert, B. Laux, M. Necker – Vorlesung „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
@@ -393,7 +378,7 @@ Stärkere Coulomb-Anziehung $F_{an}$ führt zu:
 
 $$F_i = -\frac{dU}{dr} = k(r_0 - r)$$
 
-![bg right 70%](https://upload.wikimedia.org/wikipedia/commons/5/51/12-6-Lennard-Jones-Potential.svg)
+![bg right:40% 95%](https://upload.wikimedia.org/wikipedia/commons/5/51/12-6-Lennard-Jones-Potential.svg)
 
 ---
 
@@ -433,7 +418,9 @@ $$F_i = -\frac{dU}{dr} = k(r_0 - r)$$
 - 4 H-Atome an den Enden
 - **Vier keulenförmige sp³-Hybridorbitale**
 - Tetraedrische Geometrie (109,5° Bindungswinkel)
+
 ---
+
 
 **Elektronenbilanz:**
 - Jedes H-Atom: 2 Elektronen (vollständige K-Schale) 
@@ -445,20 +432,13 @@ $$F_i = -\frac{dU}{dr} = k(r_0 - r)$$
 ## Beispiel: Diamant - Die stärkste Bindung
 
 **Struktur:**
-- Nur Kohlenstoffatome (keine zweite Atomsorte!)
-- Jedes C-Atom bildet **4 keulenförmige Orbitale** aus
-- An jedem Ende: weiteres C-Atom
-- Jedes C-Atom: 4 kovalente Bindungen zu Nachbarn
-- **Dreidimensionales Netzwerk**
+- Nur Kohlenstoffatome (keine zweite Atomsorte)
+- Jedes C-Atom bildet **4 keulenförmige Orbitale** aus, an jedem Ende sitzt ein weiteres C-Atom
+- 4 kovalente Bindungen je Atom → **dreidimensionales Netzwerk**
 
-![bg right 70%](./assets/diamantorbitale.png)
+![bg right:40% 90%](./assets/diamantorbitale.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Werkstoffkunde" Vorlesung
-Joachim Rösler, Sebastian Piegert,
-Britta Laux, Michaela Necker
-TU-BS
-</div>
+<div class="quelle">Bild: J. Rösler, S. Piegert, B. Laux, M. Necker – Vorlesung „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
@@ -470,12 +450,7 @@ TU-BS
 
 ![bg right 70%](./assets/diamantorbitale.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Werkstoffkunde" Vorlesung
-Joachim Rösler, Sebastian Piegert,
-Britta Laux, Michaela Necker
-TU-BS
-</div>
+<div class="quelle">Bild: J. Rösler, S. Piegert, B. Laux, M. Necker – Vorlesung „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
@@ -516,7 +491,7 @@ TU-BS
 ---
 
 
-## Kovalente vs. Ionenbindung - Gemeinsamkeiten
+## Kovalente vs. Ionenbindung – Gemeinsamkeiten
 
 **Beide Bindungstypen:**
 - Basieren auf dem Prinzip **vollständig gefüllter Elektronenschalen**
@@ -525,7 +500,10 @@ TU-BS
 - Kommen in **Keramiken** vor
 - Hohe E-Moduli und Schmelztemperaturen
 
-**Unterschiede:**
+---
+
+## Kovalente vs. Ionenbindung – Unterschiede
+
 | Eigenschaft | Ionenbindung | Kovalente Bindung |
 |-------------|--------------|-------------------|
 | Elektronegativität | Großer Unterschied | Kleiner Unterschied |
@@ -555,7 +533,9 @@ TU-BS
 **Prinzip der Energieminimierung:**
 - Valenzelektronen werden **über den gesamten Kristall delokalisiert**
 - Elektronen gehören **nicht mehr einzelnen Atomen**, sondern dem **gesamten Metallgitter**
-- **"Elektronengas"** oder **"Elektronenwolke"** zwischen den Atomrümpfen
+- **„Elektronengas“** oder **„Elektronenwolke“** zwischen den Atomrümpfen
+
+---
 
 ### Charakteristik der metallischen Bindung
 
@@ -585,15 +565,9 @@ TU-BS
     - Diamant: 4 nächste Nachbarn → 4 starke Bindungen
     - Aluminium: **12 nächste Nachbarn** → 12 schwächere Bindungen
 
+![bg right:40% 90%](./assets/stapelfolge.png)
 
-![bg right 80%](./assets/stapelfolge.png)
-
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Werkstoffkunde" Vorlesung
-Joachim Rösler, Sebastian Piegert,
-Britta Laux, Michaela Necker
-TU-BS
-</div>
+<div class="quelle">Bild: J. Rösler, S. Piegert, B. Laux, M. Necker – Vorlesung „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
@@ -610,18 +584,32 @@ TU-BS
 
 ---
 
-| Bindungsart | Material | Bindungsenergie (eV/Atom) | Schmelztemperatur (°C) |
-|-------------|----------|---------------------------|------------------------|
+## Bindungsenergie und Schmelztemperatur
+
+<div class="columns">
+<div>
+
+| Bindung | Stoff | $E_B$/eV | $T_S$/°C |
+|---|---|---|---|
 | Ionisch | NaCl | 3,30 | 801 |
 | | MgO | 5,20 | 2800 |
 | Kovalent | Si | 4,70 | 1410 |
-| | C (Diamant) | 7,40 | > 3550 |
-| Metallisch || Al | 3,40 | 660 |
+| | Diamant | 7,40 | >&nbsp;3550 |
+
+</div>
+<div>
+
+| Bindung | Stoff | $E_B$/eV | $T_S$/°C |
+|---|---|---|---|
+| Metallisch | Al | 3,40 | 660 |
 | | Fe | 4,20 | 1538 |
 | | W | 8,80 | 3410 |
-| Dipolbindung | Ar | 0,08 | −189 |
+| Dipol | Ar | 0,08 | −189 |
 | | Cl₂ | 0,32 | −101 |
 | | NH₃ | 0,36 | −78 |
+
+</div>
+</div>
 
 
 ---
@@ -748,19 +736,19 @@ TU-BS
 ## Van-der-Waals-Bindung
 
 **Mechanismen:**
-1. **Spontane Ladungsfluktuation:** 
-   - Zufällig entsteht kurzzeitig ein Dipol (δ− auf einer Seite)
-   - Statistische Elektronenverteilung schwankt zeitlich
-   
-2. **Induzierter Dipol:**
-   - Nachbaratom reagiert auf ersten Dipol
-   - Ladungsverschiebung im Nachbaratom
-   - Kurzzeitige **Anziehung**
-![bg right fit](./assets/dipol.png)
+1. **Spontane Ladungsfluktuation:** die Elektronenverteilung schwankt zeitlich, kurzzeitig entsteht ein Dipol (δ− auf einer Seite)
+2. **Induzierter Dipol:** das Nachbaratom reagiert mit einer Ladungsverschiebung → kurzzeitige **Anziehung**
+
+![bg right:45% fit](./assets/dipol.png)
+
 ---
-![bg right fit](./assets/dipol.png)
+
+## Van-der-Waals-Bindung
+
+![bg right:45% fit](./assets/dipol.png)
+
 3. **Zeitlich gemittelt:**
-   - Fluktuationen dauern ~10⁻¹⁵ s
+   - Fluktuationen dauern ~10⁻¹⁵&nbsp;s
    - Ständige Neuorientierung
    - Netto-Anziehung bleibt bestehen
 
@@ -769,12 +757,12 @@ TU-BS
 ---
 
 
-| Bindungstyp | Beispiel | Bindungsenergie | Schmelztemp. | Mechanismus |
-|-------------|----------|-----------------|--------------|-------------|
-| **Wasserstoffbrücke** | H₂O | 0,52 eV | 0°C | Permanenter Dipol |
-| **Dipol (schwächer)** | NH₃ | 0,36 eV | −78°C | Permanenter Dipol |
-| **Van-der-Waals** | Cl₂ | 0,32 eV | −101°C | Fluktuierender Dipol |
-| **Van-der-Waals** | Ar | 0,08 eV | −189°C | Fluktuierender Dipol |
+| Bindungstyp | Stoff | $E_B$ | $T_S$ | Dipol |
+|---|---|---|---|---|
+| **Wasserstoffbrücke** | H₂O | 0,52 eV | 0 °C | permanent |
+| **Dipol (schwächer)** | NH₃ | 0,36 eV | −78 °C | permanent |
+| **Van-der-Waals** | Cl₂ | 0,32 eV | −101 °C | fluktuierend |
+| **Van-der-Waals** | Ar | 0,08 eV | −189 °C | fluktuierend |
 
 **Vergleich mit Primärbindungen:**
 - Ionisch (NaCl): 3,3 eV (Faktor ~6-40× stärker)

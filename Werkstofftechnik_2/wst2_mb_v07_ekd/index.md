@@ -71,20 +71,17 @@ Kontakt: christian.willberg@h2.de
 
 
 
-**δ-Phase** (kubisch raumzentriert, krz)
-- Erstarrt aus Schmelze bei **1536 °C**
-- Stabil bis **1392 °C**
+**δ-Phase** (krz): erstarrt aus der Schmelze bei **1536 °C**, stabil bis **1392 °C**
 
-**γ-Phase = Austenit** (kubisch flächenzentriert, kfz)
-- Umwandlung bei **1392 °C**: krz → kfz
-- Stabil bis **911 °C**
-- Löst bis zu **2.06 % C** (bei 1147 °C)
-- 12 Atome pro Elementarzelle (dicht gepackt)
+**γ-Phase = Austenit** (kfz)
+- Umwandlung bei **1392 °C**: krz → kfz, stabil bis **911 °C**
+- Löst bis zu **2,06 % C** (bei 1147 °C)
+- dicht gepackt (12 nächste Nachbarn)
 
 
 
 
-![bg right fit](./assets/allotrope_modifikation.png)
+![bg right:45% fit](./assets/allotrope_modifikation.png)
 
 
 ---
@@ -100,13 +97,11 @@ Kontakt: christian.willberg@h2.de
 - Unterhalb RT: Löslichkeit sinkt auf ca. $10^{-5}$ %
 
 
-![bg right fit](./assets/allotrope_modifikation.png)
+![bg right:45% fit](./assets/allotrope_modifikation.png)
 
 „Eisen zeigt Allotropie – die verschiedenen Kristallstrukturen heißen allotrope Modifikationen."
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 
@@ -135,7 +130,7 @@ Kontakt: christian.willberg@h2.de
 
 ---
 
-## Die drei Sonderreaktionen – mit Punktbezeichnungen
+## Die drei Sonderreaktionen
 
 
 ### 1. Peritektische Reaktion (1493 °C)
@@ -146,9 +141,9 @@ $$\delta_{MK} + \text{Schmelze} \rightarrow \gamma_{MK}$$
 |---|---|---|
 |C =  0.1% | 0.51 % | 0.16 % |
 
-→ Für **Wärmebehandlungsprozesse von untergeordnetem Interesse**
+→ für Wärmebehandlungen **untergeordnet**
 
-![bg right fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
+![bg right:45% fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
 
 
 ---
@@ -164,7 +159,7 @@ $$\gamma_{MK} \rightarrow \alpha_{MK} + \text{Fe}_3\text{C}$$
 → **Wichtigste Reaktion für Stähle** → Perlit entsteht (0.02% < C < 2.06%)
 
 
-![bg right fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
+![bg right:45% fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
 
 
 ---
@@ -178,12 +173,11 @@ $$\text{Schmelze} \rightarrow \gamma_{MK} + \text{Fe}_3\text{C}$$
 |---|---|---|
 | C = 4.30 % |2.06 % |  6.67 % |
 
-→ Entstehendes Gefüge: **Ledeburit I**
-→ Relevant für **Eisengusswerkstoffe** 
+→ Gefüge: **Ledeburit I**, relevant für **Eisenguss**
 
-> Unterhalb 723 °C scheidet sich aus dem Ferrit noch geringfügig **Tertiärzementit** aus (dritte Form der Zementitausscheidung). Die Löslichkeit sinkt auf ca. $10^{-5}$ % bei RT.
+Unter 723 °C: aus Ferrit scheidet sich **Tertiärzementit** aus.
 
-![bg right fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
+![bg right:45% fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
 
 ---
 
@@ -215,12 +209,13 @@ $$\text{Schmelze} \rightarrow \gamma_{MK} + \text{Fe}_3\text{C}$$
 
 <div class=ldiv>
 
-**Drei Typen:**
-
 **Kohärente Ausscheidung**
 - Kristallgitter von Matrix und Phase stimmen überein
 -  geringe Kohärenzspannungen
 -  hohe Festigkeitssteigerung
+
+
+Löslichkeit ändert sich mit $T$ → **Ausscheidungen** (z. B. Karbide)
 
 </div>
 
@@ -231,11 +226,7 @@ $$\text{Schmelze} \rightarrow \gamma_{MK} + \text{Fe}_3\text{C}$$
 -  größere Kohärenzspannungen
 
 </div>
-<div class=bdiv>
 
-Ausscheidungen entstehen, wenn sich die **Löslichkeit** einer Komponente in fester Lösung mit der Temperatur ändert. Sie sind **sekundäre Phasen** – auch in Stählen (z. B. Karbide).
-
-</div>
 
 ---
 
@@ -244,10 +235,13 @@ Ausscheidungen entstehen, wenn sich die **Löslichkeit** einer Komponente in fes
 <div class=ldiv>
 
 **Inkohärente Ausscheidung**
-- Deutlich verschiedene Gitterstruktur von der Matrix
+- Gitterstruktur deutlich verschieden von der Matrix
 -  größte Kohärenzspannungen
 -  geringster positiver Festigungseffekt pro Teilchen
 
+
+
+Gelöste Atome und Ausscheidungen behindern **Versetzungen** → Festigkeit ↑
 
 </div>
 
@@ -257,16 +251,8 @@ Ausscheidungen entstehen, wenn sich die **Löslichkeit** einer Komponente in fes
 
 </div>
 
-<div class=bdiv>
 
-> Sowohl gelöste Atome als auch Ausscheidungsteilchen stellen **Hindernisse für die Versetzungsbewegung** dar → Festigkeitssteigerung. Das Ausmaß hängt vom Legierungssystem ab.
-</div>
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Werkstoffkunde" Vorlesung
-Joachim Rösler, Sebastian Piegert,
-Britta Laux, Michaela Necker
-TU-BS
-</div>
+<div class="quelle">Bild: J. Rösler, S. Piegert, B. Laux, M. Necker – Vorlesung „Werkstoffkunde“, TU Braunschweig</div>
 
 ---
 
@@ -285,11 +271,11 @@ Legierungselemente beeinflussen:
 <div class=rdiv>
 
 **Austenitbildner** → erweitern das γ-Gebiet
-- A₄-Temperatur wird **angehoben**, A₃ wird **abgesenkt**
+- A₄ wird **angehoben**, A₃ **abgesenkt**
 - Elemente: **Ni, Mn, Co, C, N, Cu, Zn, Au, Re**
 
 **Ferritbildner** → verengen das γ-Gebiet
-- A₄ wird abgesenkt, A₃ wird angehoben
+- A₄ wird abgesenkt, A₃ angehoben
 - Elemente: **Cr, Si, Mo, W, V, Ti, Al, Nb, Ta, Zr**
 
 </div>
@@ -373,9 +359,7 @@ Mit zunehmender Abkühlgeschwindigkeit werden die A₃- und A₁-Temperaturen ab
 
 ![](./assets/Abkuelung_austenit.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 
@@ -405,7 +389,10 @@ Im Bereich der A₁-Temperatur entmischt der γ-Mischkristall örtlich: Kohlenst
 **Phase ②**
 In einem örtlich begrenzten Bereich ist das Gefüge stellenweise stark an Kohlenstoff verarmt und direkt daneben mit Kohlenstoff übersättigt. So können sich C-arme Bereiche in **α-Mischkristall** umwandeln, und direkt daneben bildet sich aufgrund der C-Übersättigung **Fe₃C (Zementit)**.
 
-**Phase ③**
+---
+
+## Perlitbildung – Phase ③
+
 Die Entmischung des Austenits schreitet voran, der Anteil an Perlit nimmt zu. Der Perlit folgt in seiner Entstehung den **vorhandenen Austenitkorngrenzen**.
 
 ---
@@ -443,11 +430,11 @@ Die Entmischung des Austenits schreitet voran, der Anteil an Perlit nimmt zu. De
 
 **Entstehung in drei Phasen:**
 
-**Phase ①** Der Kohlenstoff kann aufgrund zu hoher Abkühlgeschwindigkeit **nicht entmischen**.
+**①** Kohlenstoff kann wegen zu hoher Abkühlgeschwindigkeit **nicht entmischen**.
 
-**Phase ②** Der kfz-Austenit klappt diffusionslos in eine **tetragonal verzerrte raumzentrierte** Phase um. Diese ist mehr oder weniger feinnadelig ausgeprägt.
+**②** kfz-Austenit klappt diffusionslos in eine **tetragonal verzerrte raumzentrierte** Phase um (feinnadelig).
 
-**Phase ③** Nadelförmige Martensitplatten **durchziehen das ehemalige Austenitkorn** von einer Seite zur anderen.
+**③** Martensitplatten **durchziehen das ehemalige Austenitkorn**.
 
 </div>
 
@@ -526,7 +513,7 @@ Entsteht im Temperaturbereich zwischen A₁ und 600–400 °C bei Abkühlgeschwi
 
 **Bildung in drei Phasen:**
 
-**Phase ①** Der Austenit entmischt sich aufgrund der hohen Abkühlgeschwindigkeit nur noch in **sehr kleinen Bereichen** → Kohlenstoff kann nur über **kurze Entfernungen** abdiffundieren.
+**①** Austenit entmischt sich nur noch in **sehr kleinen Bereichen** → C diffundiert nur über **kurze Wege**.
 </div>
 
 
@@ -535,9 +522,9 @@ Entsteht im Temperaturbereich zwischen A₁ und 600–400 °C bei Abkühlgeschwi
 
 
 
-**Phase ②** Durch den lokal abgesenkten Kohlenstoffgehalt erhöht sich die **Ms-Temperatur** in diesen Bereichen lokal.
+**②** Lokal abgesenkter C-Gehalt → **Ms-Temperatur** steigt lokal.
 
-**Phase ③** Die kleinen, C-entmischten Gebiete können **lokal martensitisch umwandeln** (örtlich erhöhte Ms-Temperatur wird unterschritten). Aufgrund der noch hohen Temperaturen werden diese Bereiche sofort wieder angelassen. In den C-angereicherten Bereichen bilden sich **feinste Fe₃C-Ausscheidungen** → das entstandene Gefüge wird als **Zwischenstufengefüge** bezeichnet.
+**③** C-arme Gebiete wandeln **lokal martensitisch** um und werden sofort angelassen; in C-reichen Bereichen **feinste Fe₃C-Ausscheidungen** → **Zwischenstufengefüge**.
 
 </div>
 
@@ -566,8 +553,9 @@ Entsteht im Temperaturbereich zwischen A₁ und 600–400 °C bei Abkühlgeschwi
 - Zwischen den einzelnen Ferritnadeln liegen mehr oder weniger **durchgehende Filme aus Karbiden** parallel zur Nadelachse
 - Erscheinungsbild: **perlitähnlich**
 - Morphologie: Ferritlamellen + Zementit wachsen von Austenitkorngrenzen
-- rechts Carbidausscheidung im oberen Bainit
-![bg right fit](https://upload.wikimedia.org/wikipedia/commons/c/c5/Bainit_Karbidausscheidung.gif)
+- Bild: Karbidausscheidung im oberen Bainit
+
+![bg right:40% fit](https://upload.wikimedia.org/wikipedia/commons/c/c5/Bainit_Karbidausscheidung.gif)
 
 ---
 
@@ -630,19 +618,14 @@ Fe-C-Diagramm gilt nur für **Gleichgewichtszustände** (sehr langsame Abkühlun
 
 **Austenitisiert:** 850 °C, Haltezeit 10 min
 
-- A-Gebiet: Austenit (stabil)
-- F: Ferrit-Bildungsbeginn
-- P: Perlit-Bildungsbeginn
-- Zw: Zwischenstufengefüge (Bainit)
+- A: Austenit · F: Ferrit-, P: Perlit-Bildungsbeginn · Zw: Bainit
 - **A₃ = 873 °C, A₁ = 723 °C, Ms = 410 °C**
-- Zahlen in Kreisen = **Härteangaben HV**
+- Zahlen in Kreisen = **Härte HV**
 
-![bg right fit](./assets/isothermesZTU.png)
+![bg right:50% fit](./assets/isothermesZTU.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 
@@ -655,9 +638,7 @@ Fe-C-Diagramm gilt nur für **Gleichgewichtszustände** (sehr langsame Abkühlun
 ![bg right fit](./assets/isothermesZTU.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 
@@ -673,9 +654,7 @@ Fe-C-Diagramm gilt nur für **Gleichgewichtszustände** (sehr langsame Abkühlun
 
 ![bg right fit](./assets/kontinuierlichesZTU.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 - Felder zeigen Gefügebestandteile in Abhängigkeit der **Abkühlgeschwindigkeit**
@@ -686,9 +665,7 @@ Fe-C-Diagramm gilt nur für **Gleichgewichtszustände** (sehr langsame Abkühlun
 **Typische Anwendungen:** Beurteilung von Umwandlungsvorgängen, Bewertung der **Schweißeignung**
 
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 
@@ -716,9 +693,7 @@ Klassische ZTU-Diagramme für Wärmebehandlungen können **nicht auf schweißtec
 
 ![w:500](./assets/schweissZTU.png)
 
-<div style="position: absolute; bottom: 10px; left: 120px; color: black; font-size: 20px;"> 
-    Bild aus "Internationaler Schweissfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen"
-</div>
+<div class="quelle">Bild aus „Internationaler Schweißfachingenieurlehrgang H2 - Werkstoffe und ihr Verhalten beim Schweißen“</div>
 
 ---
 
@@ -758,14 +733,14 @@ $$t_{8/5} = \text{Zeit zum Abkühlen von 800 °C auf 500 °C}$$
 ## Einfluss von Legierungselementen auf ZTU-Diagramme
 
 
-ZTU-Diagramme werden grundsätzlich nur unter **genau definierten Austenitisierungsbedingungen** aufgestellt. Aufheizgeschwindigkeit, Austenitisierungstemperatur und Haltedauer beeinflussen das Diagramm maßgebend.
+ZTU-Diagramme gelten nur für **definierte Austenitisierungsbedingungen** (Aufheizgeschwindigkeit, Temperatur, Haltedauer).
 
 **Einfluss auf die Perlitnase (P-Gebiet):**
 
 | Verschiebung | Ursache | Elemente |
 |---|---|---|
-| Nase nach **rechts** (verzögert) | geringe Keimzahl, grobes Austenitkorn, langes Halten, hohe Härtetemperatur, C bis 0.9 % | Mn, Ni, Mo, Cr, V |
-| Nase nach **links** (beschleunigt) | hohe Keimzahl, feines Austenitkorn, langes Halten, niedrige Härtetemperatur, C über 0.9 % | Mn, Ni, Cr |
+| **rechts** (verzögert) | geringe Keimzahl, grobes Korn, langes Halten, hohe Härtetemp., C bis 0,9 % | Mn, Ni, Mo, Cr, V |
+| **links** (beschleunigt) | hohe Keimzahl, feines Korn, niedrige Härtetemp., C über 0,9 % | Mn, Ni, Cr |
 
 ---
 
@@ -822,18 +797,16 @@ Wärmeeinbringen ↑
 
 ### Wärmebehandlungsverfahren im ZTU-Diagramm
 
-Temperatur-Zeit-Verläufe wichtiger **Wärmebehandlungsverfahren** lassen sich in das kontinuierliche ZTU-Diagramm einzeichnen:
-
 | Verfahren | T-t-Verlauf | Ziel |
 |---|---|---|
-| **Härten** | schnelle Abkühlung (rechts an Nase vorbei) | Martensit |
-| **Gebrochenes Härten** | zweistufige Abkühlung | gleichmäßigere Martensitbildung |
-| **Warmbad-Härten** | Abschrecken + isotherm halten | Bainit (Zwischenstufe) |
-| **Zwischenstufenvergüten** | Halten im Bainitgebiet | Bainit + gute Zähigkeit |
-| **Patentieren** | kontrollierte Abkühlung auf Perlitstufe | feinstreifiger Perlit (Drähte) |
-| **Normalisieren** | langsame Abkühlung an Luft | homogenes fein-perlitisches Gefüge |
+| **Härten** | schnell, links an der Nase vorbei | Martensit |
+| **Gebrochenes Härten** | zweistufig abkühlen | gleichmäßiger Martensit |
+| **Warmbadhärten** | abschrecken + isotherm halten | Bainit |
+| **Zwischenstufenvergüten** | Halten im Bainitgebiet | Bainit, zäh |
+| **Patentieren** | geregelt auf Perlitstufe | feiner Perlit (Drähte) |
+| **Normalisieren** | langsam an Luft | fein-perlitisch |
 
-> ZTU-Diagramme eignen sich hervorragend zur **stahlsorten- und chargenspezifischen** Wärmebehandlungstechnologieentwicklung: Gewünschtes Gefüge → Eigenschaften ablesen → Abkühlkurve festlegen.
+<!-- Notiz: Gewünschtes Gefüge → Eigenschaften → Abkühlkurve festlegen (stahlsorten- und chargenspezifisch). -->
 
 ---
 
@@ -925,12 +898,12 @@ Temperatur-Zeit-Verläufe wichtiger **Wärmebehandlungsverfahren** lassen sich i
 
 | Verfahren | T [°C] | Ziel |
 |---|---|---|
-| **Spannungsarmglühen** | 550–650 | Eigenspannungen abbauen, Gefüge unverändert |
+| **Spannungsarmglühen** | 550–650 | Eigenspannungen abbauen |
 | **Rekristallisationsglühen** | 550–700 | Kaltverfestigung aufheben |
 | **Normalglühen** | A₃ + 30–50 K | homogenes fein-perlitisches Gefüge |
-| **Weichglühen** | knapp unter A₁ | Zementit kugelt ab → optimale Zerspanbarkeit |
-| **Grobkornglühen** | A₃ + 100–200 K | grobes Korn (Zerspanung bei best. Stählen) |
-| **Diffusionsglühen** | 1000–1200 | Seigerungen abbauen (Gussblöcke) |
+| **Weichglühen** | knapp unter A₁ | kugeliger Zementit, zerspanbar |
+| **Grobkornglühen** | A₃ + 100–200 K | grobes Korn (Zerspanung) |
+| **Diffusionsglühen** | 1000–1200 | Seigerungen abbauen |
 
 ---
 
@@ -984,9 +957,7 @@ Temperatur-Zeit-Verläufe wichtiger **Wärmebehandlungsverfahren** lassen sich i
 
 ## Randschichthärten
 
-**Ziel:** Lokale Härtung der Oberfläche ohne Änderung der chemischen Zusammensetzung
-
-**Verfahren:**
+**Ziel:** Oberfläche lokal härten, chemische Zusammensetzung unverändert
 
 | Verfahren | Wärmequelle | Besonderheit |
 |---|---|---|
@@ -995,7 +966,9 @@ Temperatur-Zeit-Verläufe wichtiger **Wärmebehandlungsverfahren** lassen sich i
 | **Laserstrahlhärten** | Laserstrahl | sehr präzise, minimaler Verzug |
 | **Elektronenstrahlhärten** | Elektronenstrahl | im Vakuum, sehr lokal |
 
-**Prozessschritte (Beispiel Induktionshärten):**
+---
+
+## Randschichthärten – Prozessschritte (Induktionshärten)
 
 **①** Oberfläche wird **lokal** und schnell auf Austenitisiertemperatur erwärmt (Kern bleibt kalt)
 
@@ -1010,14 +983,16 @@ Temperatur-Zeit-Verläufe wichtiger **Wärmebehandlungsverfahren** lassen sich i
 ---
 
 
-| Verfahren | Härte (Rand) | Zähigkeit (Kern) | C-Gehalt Stahl | Typische Anwendung |
+## Wärmebehandlungen im Vergleich
+
+| Verfahren | Härte Rand | Zähigkeit Kern | C in % | Anwendung |
 |---|---|---|---|---|
-| Härten + Anlassen | mittel–hoch | mittel | 0.3–0.6 % | Werkzeuge, Maschinenteile |
-| Vergüten | mittel | hoch | 0.3–0.6 % | Wellen, Schrauben, Zahnräder |
-| Einsatzhärten | sehr hoch | hoch | < 0.25 % | Getriebewellen, Nocken |
-| Randschichthärten | hoch | hoch | 0.35–0.6 % | Kurbelwellen, Zahnräder |
-| Normalglühen | niedrig | mittel | beliebig | Ausgangszustand, Halbzeug |
-| Weichglühen | sehr niedrig | hoch | beliebig | Zerspanung, Umformung |
+| Härten&nbsp;+&nbsp;Anlassen | hoch | mittel | 0,3–0,6 | Werkzeuge |
+| Vergüten | mittel | hoch | 0,3–0,6 | Wellen |
+| Einsatzhärten | sehr hoch | hoch | < 0,25 | Getriebewellen |
+| Randschichthärten | hoch | hoch | 0,35–0,6 | Kurbelwellen |
+| Normalglühen | niedrig | mittel | beliebig | Halbzeug |
+| Weichglühen | gering | hoch | beliebig | Zerspanung |
 
 ---
 
