@@ -1,0 +1,12 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Schrumpfrisse: Matrix reißt beim Aushärten zwischen eng liegenden Fasern (dicke Bögen = Risse)
+\begin{tikzpicture}[scale=1.4]
+  \def\R{0.42}
+  \foreach \p in {(2.34,3.55),(0.39,2.87),(4.33,2.56),(4.48,0.65),(2.36,-0.12),(-0.09,1.31),(3.43,-0.21),(1.21,3.73),(0.12,0.42),(3.38,3.39),(1.17,0.10),(4.59,1.59),(-0.55,2.22)} \draw[line width=1pt, fill=white] \p circle (\R);
+  \foreach \a in {0,60,...,300} {
+    \draw[line width=1pt, fill=lightaccent!50] ({2.15+0.86*cos(\a)},{1.75+0.86*sin(\a)}) circle (\R);
+    \draw[line width=3pt, mainblue] ({2.15+0.86*cos(\a)+\R*cos(\a+180-55)},{1.75+0.86*sin(\a)+\R*sin(\a+180-55)}) arc ({\a+180-55}:{\a+180+55}:\R);}
+\end{tikzpicture}
+\end{document}

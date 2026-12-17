@@ -15,7 +15,7 @@ Jede Reihe: `<Reihe>/<foliensatz>/index.md` + `assets/`, alle PDFs in `<Reihe>/p
 make check S=Werkstofftechnik_2            # Pfade, Auflösung, QR, Videos, Überlauf
 make figs  S=Werkstofftechnik_2            # TikZ (assets/*.tex) -> PNG
 make pdf   S=Werkstofftechnik_2            # alle PDFs nach Werkstofftechnik_2/pdf/
-make deck  S=Werkstofftechnik_2 D=wst2_mb_w1_bindungen
+make deck  S=Werkstofftechnik_2 D=wst2_mb_v01_bindungen
 ```
 
 Regeln und Ablauf für Claude: `.claude/skills/vorlesung/SKILL.md`, Vorlage: `tools/lecture/vorlage/index.md`.

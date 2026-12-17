@@ -1,0 +1,26 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Freigeschnittenes Balkenelement dx mit Schnittgrößen
+\colorlet{qcol}{highlight}\colorlet{fqcol}{red!70!black}\colorlet{flcol}{teal!80!black}
+\begin{tikzpicture}
+  \draw[line width=1.3pt, mainblue] (0,0) rectangle (4,-0.9);
+  % Linienlast q(x), gekrümmt
+  \draw[qcol, line width=1pt] plot[domain=0:4, samples=30] (\x,{0.9+0.35*sin(45*\x)});
+  \foreach \x in {0.3,0.75,...,3.9} \draw[-{Stealth[length=2mm]}, qcol, line width=0.8pt] (\x,{0.9+0.35*sin(45*\x)}) -- (\x,0.04);
+  \node[qcol] at (2,1.6) {$q(x)$};
+  % Querkraft
+  \draw[-{Stealth[length=3mm]}, fqcol, line width=1.2pt] (0,-0.45) -- (0,1.05); \node[fqcol, left] at (0,1.05) {$F_q$};
+  \draw[-{Stealth[length=3mm]}, fqcol, line width=1.2pt] (4,-0.45) -- (4,-2.0); \node[fqcol, right] at (4.05,-1.9) {$F_q + \mathrm dF_q$};
+  % Längskraft
+  \draw[-{Stealth[length=3mm]}, flcol, line width=1.2pt] (-0.15,-0.45) -- (-1.6,-0.45); \node[flcol, left] at (-1.6,-0.45) {$F_L$};
+  \draw[-{Stealth[length=3mm]}, flcol, line width=1.2pt] (4.15,-0.45) -- (5.6,-0.45); \node[flcol, right] at (5.6,-0.45) {$F_L + \mathrm dF_L$};
+  % Biegemoment
+  \draw[moment] (-0.25,-0.0) arc (110:250:0.45); \node[mainblue, left] at (-0.45,0.25) {$M_b$};
+  \draw[moment] (4.25,-0.9) arc (-70:70:0.45); \node[mainblue, right] at (4.5,0.25) {$M_b + \mathrm dM_b$};
+  % Koordinaten
+  \draw[-{Stealth[length=2mm]}, line width=0.8pt] (0.15,-0.45) -- (0.9,-0.45) node[right] {$x$};
+  \draw[-{Stealth[length=2mm]}, line width=0.8pt] (0.15,-0.45) -- (0.15,-1.4) node[below] {$z$};
+  \draw[dimline] (0,-1.5) -- (3.7,-1.5); \node[below] at (1.85,-1.5) {$\mathrm dx$};
+\end{tikzpicture}
+\end{document}

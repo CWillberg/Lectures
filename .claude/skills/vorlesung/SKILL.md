@@ -30,6 +30,7 @@ Muster für eine fertige Reihe: `Engineering_Mechanics/` (Seminar-Stil). Pilot: 
 | `make figs S=… [D=…]` | `assets/*.tex` → PNG (300 dpi); Namen über `% png: a, b` oder `%% PNG: name` vor jedem Bild; warnt bei falscher Bildfläche |
 | `make deck S=… D=…` / `make pdf S=…` | PDF(s) nach `<Reihe>/pdf/` (Videos werden im PDF zum Link-Kasten) |
 | `make check S=… D=… ` + `--online` direkt am Skript | prüft zusätzlich, ob die QR-URL erreichbar ist |
+| `python3 tools/lecture/aufloesung.py [<Reihe> …] --md Bildaufloesung.md` | **Bildschärfe**: angezeigte Breite auf der Folie / echte Bildbreite (erkennt auch hochskalierte Dateien), Typ Diagramm/Foto, Liste nach Datei (läuft auch mit Python 3.8, ohne `node`) |
 
 Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nutzen – Marp wartet sonst auf stdin.
 
@@ -73,11 +74,45 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
     `col` nur in Spalten. `make figs` warnt, wenn ein Bild größer als seine Fläche ist.
 - **Video = Einzelfolie**: `<!-- _class: video -->`, Überschrift, ein `<iframe src="https://www.youtube.com/embed/ID?start=S">`,
   Quelle. Nichts sonst. Kein `youtu.be`/`watch?v=` im iframe.
+- **ORCID immer am Namen:** Überall, wo „Christian Willberg“ auf einer Folie steht (Titel-, Kontakt-,
+  Fragen-Folie), direkt dahinter `[![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)`
+  (Pfad relativ zum Foliensatz; Größe regelt `themes/h2.css`). Nur `author:`/`title:` im Kopf bleiben ohne.
 - **QR-Code** auf der Titelfolie zeigt auf `https://cwillberg.github.io/Lectures/<Reihe>/<foliensatz>/`.
 - **Überschriften**: `#` einzeilig; bei `bg right`-Folien keine `##`-Untertitel (überlappen).
 - Seminare (wie Engineering_Mechanics): wenig Theorie, Aufgaben mit allen Zahlen und Winkeln,
   Lösungsbild = Freikörperbild passend zu den Gleichungen.
 - Häberle-Hinweise nicht anfassen. Altlasten im Root-Verzeichnis nicht verschieben/löschen.
+
+## Bildschärfe (seit 2026-12-16)
+
+- **Kein verpixeltes Bild auf der Folie.** Maß: Faktor = angezeigte Breite (1280-px-Folie) / echte Bildbreite,
+  geprüft mit `tools/lecture/aufloesung.py`. Ziel ≤ 1 (scharf); 1–1,5 leicht unscharf (bei Gelegenheit ersetzen);
+  > 1,5 verpixelt, > 2,5 stark verpixelt → **ersetzen**. Auf dem Full-HD-Beamer wirkt alles 1,5-mal stärker.
+- **Diagramme, Plots, Skizzen selbst neu erstellen:** Plots mit Daten/Kurven als TikZ/pgfplots oder matplotlib
+  (`figstyle`), Prinzipskizzen als TikZ – nie ein unscharfes Bildschirmfoto eines Diagramms übernehmen.
+  Quelle der Daten/Idee bleibt als `<div class="quelle">nach: …</div>` stehen.
+- **Fotos/Mikroskopie** bleiben Rasterbilder: höher aufgelöste Quelle suchen oder kleiner anzeigen
+  (`bg right:30%`, `w:`), nie künstlich hochskalieren (hochskalierte Dateien erkennt das Skript als unscharf).
+- Ein Bild, das in mehreren Reihen liegt (`assets/Figures/…`), einmal neu erstellen und an allen Stellen
+  ersetzen – Arbeitsliste „Nach Datei“ in `Bildaufloesung.md`.
+
+## Vorlesung und Seminar trennen (seit 2026-12-16)
+
+- **Ordner:** `<präfix>_vNN_<thema>` = Vorlesung, `<präfix>_sNN_<thema>` = Seminar zur Vorlesung `NN`
+  (gleiche Nummer, zweistellig; `<thema>` kurz, klein, ASCII, `_` statt Leerzeichen, z. B. `ud_elastizitaet`).
+  Muster: `Faserverbundwerkstoffe/` (`composites_v06_ud_elastizitaet` ↔ `composites_s06a_ud_elastizitaet`).
+- **Praxis-Seminare ohne eigene Vorlesung** (Labor, CAD, 3D-Druck, Vortrag …): `<präfix>_pNN_<thema>`,
+  Kopfzeile `'<Reihe> – Praxis-Seminar PNN: <Thema>'`. Muster: `Werkstofftechnik_2/` (`wst2_mb_p01_normen`).
+- Vorlesungen fortlaufend nummerieren (`v00` = Kursübersicht erlaubt); die Woche steht nur in `PLAN.md`.
+- **Kopfzeile:** `header: '<Reihe> – Vorlesung NN: <Thema>'` bzw. `'<Reihe> – Seminar NN: <Thema>'`.
+- **Vorlesung:** Theorie, Herleitungen, Anschauungsbeispiele. **Keine Übungsaufgaben mit Lösung** –
+  Rechenbeispiele gehören ins Seminar.
+- **Seminar:** nur Aufgaben mit Lösungen (`.aufgabe`/`.loesung`); Theorie höchstens 1–2 Folien
+  Formelübersicht (`.eq`/`.merke`) mit Verweis auf die Vorlesung.
+- **Höchstens ein Seminar pro Vorlesung.** Übergangsweise `sNNa`/`sNNb`, bis zusammengeführt.
+- **Umbenennen** immer mit `git mv`; danach QR-URL im Foliensatz, Eintrag im Pages-Workflow,
+  `PLAN.md` (Tabelle + Zuordnung alt → neu) und ggf. `pdf/<alt>.pdf` mitziehen. Alte URLs und gedruckte
+  QR-Codes werden ungültig – im Status-Log vermerken.
 
 ## Fragenkatalog (Theoriefragen zur Klausur)
 

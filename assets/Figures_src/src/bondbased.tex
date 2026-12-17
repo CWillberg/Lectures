@@ -1,0 +1,12 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+\input{_pdcubes}
+\begin{tikzpicture}
+  \pdpair
+  \draw[force] (1.2,0.9) -- (3.0,0.9);
+  \draw[force] (8.15,0.9) -- (6.35,0.9);
+  \node[above] at (2.6,1.0) {$\underline{\mathbf F}_{12} = \boldsymbol f$};
+  \node[above] at (6.6,1.0) {$\underline{\mathbf F}_{21} = \boldsymbol f$};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,28 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Korngrenzenätzung: geätzte Korngrenzen werfen das Licht seitlich ab (erscheinen dunkel)
+\begin{tikzpicture}
+  \begin{scope}
+    \clip (0,0) rectangle (7,4.2);
+    \def\r{1.15}
+    \foreach \i in {-1,...,4} \foreach \j in {-1,...,3} {
+      \pgfmathsetmacro{\cx}{\i*1.5*\r} \pgfmathsetmacro{\cy}{\j*sqrt(3)*\r + mod(\i,2)*sqrt(3)/2*\r}
+      \draw[line width=9pt, black!40, line join=round] ({\cx+\r},\cy) -- ++(120:\r) -- ++(180:\r) -- ++(240:\r) -- ++(300:\r) -- ++(0:\r) -- cycle;
+}
+  \end{scope}
+  % Oberfläche mit Ätzgruben an den Korngrenzen
+  \fill[white] (-0.1,4.2) rectangle (7.1,4.6);
+  \draw[line width=1.3pt] (0,0) rectangle (7,4.2);
+\fill[white] (0.845,4.22) -- (1.025,3.95) -- (1.205,4.22) -- cycle; \draw[line width=1.1pt] (0.845,4.2) -- (1.025,3.95) -- (1.205,4.2);
+\fill[white] (2.245,4.22) -- (2.425,3.95) -- (2.605,4.22) -- cycle; \draw[line width=1.1pt] (2.245,4.2) -- (2.425,3.95) -- (2.605,4.2);
+\fill[white] (4.295,4.22) -- (4.475,3.95) -- (4.655,4.22) -- cycle; \draw[line width=1.1pt] (4.295,4.2) -- (4.475,3.95) -- (4.655,4.2);
+\fill[white] (5.695,4.22) -- (5.875,3.95) -- (6.055,4.22) -- cycle; \draw[line width=1.1pt] (5.695,4.2) -- (5.875,3.95) -- (6.055,4.2);
+\draw[force] (1.085,5.6) -- (1.085,4.0);
+\draw[force] (1.085,4.05) -- (0.025,5.0);
+\draw[force] (1.605,5.6) -- (1.605,4.25);
+\draw[force] (1.845,4.25) -- (1.845,5.6);
+\node[right, align=left] at (2.025,5.3) {Korn: Licht zurück\\(hell)};
+\node[left, align=right] at (-0.025,5.25) {Korngrenze:\\Licht abgelenkt (dunkel)};
+\end{tikzpicture}
+\end{document}

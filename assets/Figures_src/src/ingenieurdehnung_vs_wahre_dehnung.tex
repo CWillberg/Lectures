@@ -1,0 +1,22 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Lineare (technische) vs. logarithmische (wahre) Dehnung
+\begin{tikzpicture}
+  \begin{axis}[width=12cm, height=8cm, xmin=0.4, xmax=3.1, ymin=-0.8, ymax=2.1,
+      axis lines=box, grid=major, grid style={lightaccent},
+      xlabel={Streckungsverhältnis $\lambda = l/l_0$}, ylabel={Dehnung},
+      title={Lineare vs. logarithmische Dehnung},
+      xtick={0.5,1,...,3}, legend style={at={(0.97,0.03)}, anchor=south east, draw=accent, font=\sffamily}]
+    \addplot[mainblue, line width=1.5pt, domain=0.5:3, samples=2] {x-1};
+    \addlegendentry{lineare Dehnung $\varepsilon = \lambda - 1$}
+    \addplot[highlight, line width=1.5pt, dashed, domain=0.5:3, samples=80] {ln(x)};
+    \addlegendentry{logarithmische Dehnung $\varepsilon_{\ln} = \ln\lambda$}
+    \addplot[black, dotted, line width=0.8pt] coordinates {(1,-0.8) (1,2.1)};
+    \addlegendentry{$\lambda = 1$ (unverformt)}
+    \addplot[black, line width=0.5pt, forget plot] coordinates {(0.4,0) (3.1,0)};
+    \node[mainblue, anchor=west] at (axis cs:2.6,1.35) {$\lambda - 1$};
+    \node[highlight, anchor=north west] at (axis cs:2.4,0.85) {$\ln\lambda$};
+  \end{axis}
+\end{tikzpicture}
+\end{document}

@@ -11,6 +11,8 @@
 
 Aufruf: check.py <Reihe> [<deck>] [--no-overflow] [--online]
 """
+from __future__ import annotations
+
 import json
 import os
 import re
@@ -177,6 +179,9 @@ def overflow(decks: list[Path], reports: dict):
                 if line.strip().startswith(f"Hinweis {h}:"):
                     reports[d].warn(line.split(":", 1)[1].strip())
             for hit in data.get(str(h), []):
+                if hit["what"].startswith("Überschrift"):
+                    reports[d].err(f"Folie {hit['slide']}: {hit['what']} ({hit['dy']}px)")
+                    continue
                 side = "unten" if hit["dy"] >= hit["dx"] else "rechts"
                 reports[d].err(f"Folie {hit['slide']}: ragt {max(hit['dx'], hit['dy'])}px "
                                f"{side} heraus: {hit['what']}")

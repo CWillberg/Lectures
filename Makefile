@@ -4,7 +4,7 @@
 #   make pdf  S=Engineering_Mechanics
 #   make figs S=...     TikZ (assets/*.tex) -> PNG
 #   make check S=...    Pfade, Bildaufloesung, QR, Videos, Ueberlauf
-#   make check S=... D=wst2_mb_w1_bindungen   nur ein Foliensatz
+#   make check S=... D=wst2_mb_v01_bindungen   nur ein Foliensatz
 #   make deck S=... D=...                     PDF nur eines Foliensatzes
 #
 # Die PDFs landen in <S>/pdf/<foliensatz>.pdf (in git eingecheckt).

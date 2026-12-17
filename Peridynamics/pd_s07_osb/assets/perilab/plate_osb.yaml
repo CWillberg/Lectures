@@ -1,0 +1,71 @@
+PeriLab:
+  Discretization:
+    Type: "Text File"
+    Input Mesh File: "plate.txt"
+    Node Sets:
+      Node Set 1: "ns_left.txt"
+      Node Set 2: "ns_right.txt"
+      Node Set 3: "ns_pin.txt"
+  Physics:
+    Material Models:
+      Mat:
+        Material Model: "PD Solid Elastic"
+        Symmetry: "isotropic plane stress"
+        Young's Modulus: 70000.0
+        Poisson's Ratio: 0.25
+  Blocks:
+    block_1:
+      Material Model: "Mat"
+      Density: 2.7e-9
+      Horizon: 3.015
+    block_2:
+      Material Model: "Mat"
+      Density: 2.7e-9
+      Horizon: 3.015
+    block_3:
+      Material Model: "Mat"
+      Density: 2.7e-9
+      Horizon: 3.015
+  Boundary Conditions:
+    BC_1:
+      Type: "Displacements"
+      Node Set: "Node Set 1"
+      Coordinate: "x"
+      Value: "0"
+    BC_2:
+      Type: "Displacements"
+      Node Set: "Node Set 3"
+      Coordinate: "y"
+      Value: "0"
+    BC_3:
+      Type: "Displacements"
+      Node Set: "Node Set 2"
+      Coordinate: "x"
+      Value: "0.05*min(t/2.0e-4, 1.0)"
+  Compute Class Parameters:
+    Reaction:
+      Compute Class: "Block_Data"
+      Calculation Type: "Sum"
+      Block: "block_1"
+      Variable: "Forces"
+  Solver:
+    Material Models: true
+    Initial Time: 0.0
+    Final Time: 3.5e-4
+    Numerical Damping: 0.05
+    Verlet:
+      Safety Factor: 0.9
+  Outputs:
+    Output1:
+      Output Filename: "plate"
+      Output File Type: "Exodus"
+      Number of Output Steps: 20
+      Output Variables:
+        Displacements: true
+        Forces: true
+    Output2:
+      Output Filename: "plate_curve"
+      Output File Type: "CSV"
+      Number of Output Steps: 20
+      Output Variables:
+        Reaction: true

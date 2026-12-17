@@ -1,0 +1,23 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+% Local continuum - peridynamics - molecular dynamics (englisch wie das Original): Einflussbereich (Horizont) eines Punktes
+\colorlet{hor}{red!75}
+\newcommand{\kidney}{plot[smooth cycle, tension=0.8] coordinates {(0,2.2) (0.9,1.7) (1.05,0.7) (0.6,-0.1) (0.95,-1.1) (0.75,-2.0) (0,-2.25) (-0.8,-1.8) (-1.15,-0.6) (-1.05,0.9) (-0.6,1.95)}}
+\newcommand{\panel}[3]{% Verschiebung, Horizontradius, Titel
+  \begin{scope}[shift={#1}]
+    \begin{scope}\clip \kidney;
+      \foreach \x in {-1.2,-0.9,...,1.2} \foreach \y in {-2.4,-2.1,...,2.4} \fill[black!60] (\x,\y) circle (0.03);
+    \end{scope}
+    \draw[line width=0.8pt] \kidney;
+    \draw[hor, line width=1pt] (-0.15,0) circle (#2);
+    \fill[hor] (-0.15,0) circle (0.04);
+    \draw[-{Stealth[length=2mm]}, line width=1pt] (-0.15,0) -- ++(45:#2) node[pos=0.6, above left, inner sep=1pt] {$\delta$};
+    \node[below, align=center] at (0,-2.4) {#3};
+  \end{scope}}
+\begin{tikzpicture}
+  \panel{(0,0)}{0.32}{Continuum Mechanics\\Local Model}
+  \panel{(4.0,0)}{1.0}{Peridynamics\\Non-local Model}
+  \panel{(8.6,0)}{2.4}{Molecular Dynamics}
+\end{tikzpicture}
+\end{document}

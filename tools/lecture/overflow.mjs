@@ -80,6 +80,15 @@ try {
           const det = el.closest("details:not([open])");
           if (det && !el.closest("summary") && el !== det) return;
           // sichtbarer Bereich = Box geschnitten mit allen Vorfahren, die abschneiden
+          // Tabellen/Code mit overflow:auto werden abgeschnitten statt überzustehen
+          if (/^(TABLE|PRE)$/.test(el.tagName) && (cs.overflowX !== "visible" || cs.overflowY !== "visible")) {
+            const cx = el.scrollWidth - el.clientWidth, cy = el.scrollHeight - el.clientHeight;
+            if (cx > TOL || cy > TOL) {
+              const txt = (el.textContent || "").trim().replace(/\s+/g, " ");
+              hits.push({ slide: i + 1, dx: Math.max(0, cx), dy: Math.max(0, cy),
+                          what: `<${el.tagName.toLowerCase()}> abgeschnitten: ${txt.slice(0, 50)}` });
+            }
+          }
           const b = el.getBoundingClientRect();
           const r = { left: b.left, right: b.right, top: b.top, bottom: b.bottom };
           for (let a = el.parentElement; a && a !== sec; a = a.parentElement) {
@@ -108,6 +117,45 @@ try {
             const txt = (el.alt || el.getAttribute("src") || el.textContent || "").trim().replace(/\s+/g, " ");
             hits.push({ slide: i + 1, dx: Math.round(dx), dy: Math.round(dy),
                         what: `<${el.tagName.toLowerCase()}> ${txt.slice(0, 60)}` });
+          }
+        });
+        // Absolut positionierte Überschrift (h1 im Theme h2) darf keinen Inhalt überdecken.
+        // Verglichen werden die Zeilen-Boxen von Text und Bildern, nicht die Element-Rahmen.
+        const inkRects = (root) => {
+          const rs = [];
+          const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+          const rg = document.createRange();
+          for (let n = w.nextNode(); n; n = w.nextNode()) {
+            if (!n.textContent.trim() || n.parentElement.closest(".katex-mathml,style,script")) continue;
+            rg.selectNodeContents(n);
+            // Zeilenbox ohne Durchschuss (oben/unten je 20 %) ≈ sichtbare Glyphen
+            for (const r of rg.getClientRects()) if (r.width > 1 && r.height > 1)
+              rs.push({ left: r.left, right: r.right, top: r.top + 0.2 * r.height, bottom: r.bottom - 0.2 * r.height });
+          }
+          root.querySelectorAll("img,svg,.katex-display").forEach((e) => {
+            const r = e.getBoundingClientRect(); if (r.width > 1 && r.height > 1) rs.push(r);
+          });
+          return rs;
+        };
+        sec.querySelectorAll(":scope > h1").forEach((h) => {
+          if (getComputedStyle(h).position !== "absolute") return;
+          const hrs = inkRects(h);
+          for (const c of sec.children) {
+            if (c === h || /^(HEADER|FOOTER|H1|STYLE|SCRIPT)$/.test(c.tagName)) continue;
+            const ccs = getComputedStyle(c);
+            if (ccs.position === "absolute" || ccs.display === "none") continue;
+            let ov = 0;
+            for (const cr of inkRects(c)) for (const hr of hrs) {
+              const oy = (Math.min(hr.bottom, cr.bottom) - Math.max(hr.top, cr.top)) / s;
+              const ox = (Math.min(hr.right, cr.right) - Math.max(hr.left, cr.left)) / s;
+              if (ox > TOL && oy > TOL) ov = Math.max(ov, oy);
+            }
+            if (ov > TOL) {
+              const txt = (c.textContent || "").trim().replace(/\s+/g, " ");
+              hits.push({ slide: i + 1, dx: 0, dy: Math.round(ov),
+                          what: `Überschrift (#) überdeckt <${c.tagName.toLowerCase()}> ${txt.slice(0, 40)}` });
+              break;
+            }
           }
         });
         hits.sort((a, b) => b.dx + b.dy - (a.dx + a.dy));

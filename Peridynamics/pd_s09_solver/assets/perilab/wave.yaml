@@ -1,0 +1,71 @@
+PeriLab:
+  Discretization:
+    Type: "Text File"
+    Input Mesh File: "bar.txt"
+    Node Sets:
+      Node Set 1: "ns_left.txt"
+      Node Set 2: "ns_right.txt"
+  Physics:
+    Material Models:
+      Aluminium:
+        Material Model: "Bond-based Elastic"
+        Symmetry: "isotropic plane stress"
+        Young's Modulus: 70000.0
+        Poisson's Ratio: 0.3333
+  Blocks:
+    block_1:
+      Material Model: "Aluminium"
+      Density: 2.7e-9
+      Horizon: 3.015
+    block_2:
+      Material Model: "Aluminium"
+      Density: 2.7e-9
+      Horizon: 3.015
+    block_3:
+      Material Model: "Aluminium"
+      Density: 2.7e-9
+      Horizon: 3.015
+  Boundary Conditions:
+    BC_1:
+      Type: "Displacements"
+      Node Set: "Node Set 1"
+      Coordinate: "x"
+      Value: "0"
+    BC_2:
+      Type: "Displacements"
+      Node Set: "Node Set 2"
+      Coordinate: "x"
+      Value: "0.01"
+  Compute Class Parameters:
+    Reaction:
+      Compute Class: "Block_Data"
+      Calculation Type: "Sum"
+      Block: "block_1"
+      Variable: "Forces"
+    Displacement:
+      Compute Class: "Block_Data"
+      Calculation Type: "Maximum"
+      Block: "block_3"
+      Variable: "Displacements"
+  Solver:
+    Material Models: true
+    Initial Time: 0.0
+    Final Time: 4.0e-5
+    Verlet:
+      Safety Factor: 0.9
+  Outputs:
+    Output1:
+      Output Filename: "wave"
+      Output File Type: "Exodus"
+      Number of Output Steps: 80
+      Output Variables:
+        Displacements: true
+        Forces: true
+        Number of Neighbors: true
+    Output2:
+      Output Filename: "wave_curve"
+      Output File Type: "CSV"
+      Number of Output Steps: 80
+      Output Variables:
+        Reaction: true
+        Displacement: true

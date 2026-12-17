@@ -1,0 +1,51 @@
+% png: bond_crack, damage_index
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\begin{document}
+
+% ---------- Bonds crossing a crack surface ----------
+\begin{tikzpicture}
+  \fill[lightaccent] (-5.5,-3.8) rectangle (1.6,3.8);
+  \draw[highlight, line width=2pt] (-5.5,0.6) -- (0.2,0.6);
+  \node[highlight, anchor=south] at (-4.4,0.65) {crack};
+  \coordinate (x) at (-2.2,-0.6);
+  \draw[mainblue, dashed, line width=0.8pt] (x) circle (2.8);
+  \foreach \a/\r in {20/2.5, 50/2.2, 75/2.6, 100/1.9, 130/2.4, 160/2.0, 200/2.4, 250/1.8, 290/2.5, 330/2.1, 10/1.4, 115/1.1} {
+    \path (x) ++(\a:\r) coordinate (p);
+    \pgfmathsetmacro{\yy}{-0.6+\r*sin(\a)}
+    \pgfmathsetmacro{\xx}{-2.2+\r*cos(\a)}
+    \pgfmathparse{(\yy>0.6 && \xx<0.2) ? 1 : 0}
+    \ifnum\pgfmathresult=1
+      \draw[accent, dashed, line width=1pt] (x) -- (p);
+    \else
+      \draw[mainblue, line width=1pt] (x) -- (p);
+    \fi
+    \fill[mainblue] (p) circle (0.09);
+  }
+  \fill[mainblue] (x) circle (0.15);
+  \node[anchor=north east] at (x) {$\mathbf{x}$};
+  \draw[dim] (x) -- ++(-40:2.8) node[midway, below left] {$\delta$};
+  \draw[mainblue, line width=1pt] (2.1,1.0) -- (2.9,1.0) node[right, black] {intact, $\mu=1$};
+  \draw[accent, dashed, line width=1pt] (2.1,0.2) -- (2.9,0.2) node[right, black] {broken, $\mu=0$};
+  \figcanvas{col}
+\end{tikzpicture}
+
+% ---------- Damage index phi ----------
+\begin{tikzpicture}
+  \foreach \i in {0,...,14} { \foreach \j in {0,...,8} {
+    \pgfmathsetmacro{\px}{\i*0.7-4.9}
+    \pgfmathsetmacro{\py}{\j*0.7-2.8}
+    \pgfmathsetmacro{\d}{abs(\py+0.35)}
+    \pgfmathsetmacro{\phi}{(\px<1.0) ? max(0,0.5-0.35*\d) : 0}
+    \pgfmathsetmacro{\pc}{100*\phi/0.5}
+    \fill[highlight!\pc!lightaccent, draw=mainblue, line width=0.3pt] (\px,\py) circle (0.24);
+  }}
+  \draw[highlight, line width=2pt] (-5.3,-0.35) -- (1.0,-0.35);
+  \node[anchor=west, fill=white, inner sep=2pt] at (1.05,-0.35) {crack tip};
+  \shade[left color=lightaccent, right color=highlight] (-4.2,-3.8) rectangle (0.8,-3.5);
+  \node[anchor=east] at (-4.3,-3.65) {$\varphi = 0$};
+  \node[anchor=west] at (0.9,-3.65) {$\varphi \approx 0.5$};
+  \figcanvas{col}
+\end{tikzpicture}
+
+\end{document}

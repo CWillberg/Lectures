@@ -238,6 +238,8 @@ Wahl des Verfahrens hängt ab von
 ![bg right 90%](../assets/Figures/gewebearten.png)
 ![bg  80%](../assets/Figures/honeycomb.png)
 
+<div class="quelle">nach: Wikimedia Commons, CC BY-SA 2.5</div>
+
 ---
 
 ## Fertigung

@@ -736,6 +736,8 @@ The energy production of a wind turbine is proportional to the swept rotor area 
 ![bg right 90%](../assets/Figures/gewebearten.png)
 ![bg 80%](../assets/Figures/honeycomb.png)
 
+<div class="quelle">after: Wikimedia Commons, CC BY-SA 2.5</div>
+
 ---
 
 ## Manufacturing Processes - Overview

@@ -1,0 +1,14 @@
+\documentclass[tikz,12pt,border=4pt]{standalone}
+\input{_pre}
+\begin{document}
+\input{_lens}
+\begin{tikzpicture}
+  \lensaxes{Fe}{Pb}{Pb}
+  \draw[line width=1.2pt, black!45] (1.8,0) -- (1.8,6.3);
+  \draw[diagram] (0,4.6) -- (9,4.6);  \node[above right] at (0.1,4.6) {1536\,°C};
+  \draw[diagram] (0,1.45) -- (9,1.45); \node[above left] at (8.9,1.45) {327\,°C};
+  \node at (4.8,5.4) {$S_{\mathrm{Fe}} + S_{\mathrm{Pb}}$};
+  \node at (4.8,3.0) {Fe (fest) + $S_{\mathrm{Pb}}$};
+  \node at (4.8,0.7) {Fe (fest) + Pb (fest)};
+\end{tikzpicture}
+\end{document}
