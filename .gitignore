@@ -75,3 +75,4 @@ FractureFatigue/FF_seminar_VII/assets/model_vertical_crack/result_v.e
 # Planungsnotizen (lokal, nicht versioniert)
 PLAN.md
 SEMINAR_PLAN.md
+__pycache__/

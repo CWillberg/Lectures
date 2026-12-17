@@ -1,0 +1,56 @@
+\documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
+\input{figstyle}
+\usetikzlibrary{decorations.pathmorphing}
+% png: fig_zem_chain, fig_bb_fem, fig_hourglass
+\begin{document}
+
+%% PNG: fig_zem_chain  -- 1D-Kette, Sägezahn-Mode, m = 1
+\begin{tikzpicture}
+  \foreach \i/\s in {0/1,1/-1,2/1,3/-1,4/1,5/-1,6/1} {
+    \pgfmathsetmacro{\x}{1.6*\i}
+    \draw[guide] (\x,0) -- (\x,-0.9);
+    \fill[mainblue] (\x+0.35*\s,-0.9) circle (4pt);
+    \draw[force] (\x,-1.55) -- ++(0.35*\s*1.6,0);
+  }
+  \foreach \i in {0,...,6} \fill[accent] (1.6*\i,0) circle (4pt);
+  \node[above] at (4.8,0.15) {$i$};
+  \node[above] at (3.2,0.15) {$i-1$};
+  \node[above] at (6.4,0.15) {$i+1$};
+  \node[left] at (-0.4,0) {reference};
+  \node[left] at (-0.4,-0.9) {deformed};
+  \node[left] at (-0.4,-1.55) {$u_j=(-1)^j a$};
+  \draw[dimline] (3.2,0.9) -- (6.4,0.9) node[midway,above] {horizon of $i$, $m=1$};
+  \node[align=left, anchor=north west] at (-0.4,-2.4)
+    {$F_i-1=\dfrac{\eta_{i,i+1}\,\Delta x+\eta_{i,i-1}\,(-\Delta x)}{2\Delta x^2}
+      =\dfrac{u_{i+1}-u_{i-1}}{2\Delta x}=0$};
+  \figcanvas{col}
+\end{tikzpicture}
+
+%% PNG: fig_bb_fem  -- BB mit m = 1: nur direkte Nachbarn = Stabelemente
+\begin{tikzpicture}
+  \foreach \i in {0,...,4} \fill[mainblue] (2.4*\i,0) circle (4pt);
+  \foreach \i in {0,...,3} {
+    \draw[decorate, decoration={zigzag, segment length=6pt, amplitude=4pt}, line width=1pt, mainblue]
+      (2.4*\i+0.2,0) -- (2.4*\i+2.2,0);
+  }
+  \foreach \i/\n in {0/{i-2},1/{i-1},2/i,3/{i+1},4/{i+2}} \node[below=6pt] at (2.4*\i,0) {$\n$};
+  \draw[dimline] (4.8,0.7) -- (7.2,0.7) node[midway,above] {$\delta=\Delta x$};
+  \draw[guide] (4.8,0) circle (2.45);
+  \node[align=center] at (4.8,-3.4)
+    {$k_{\text{bond}}=\dfrac{c\,V^2}{\Delta x}=\dfrac{EA}{\Delta x}$ \quad (FE bar element)};
+  \figcanvas{col}
+\end{tikzpicture}
+
+%% PNG: fig_hourglass  -- 2D-Gitter, Schachbrett-Mode
+\begin{tikzpicture}
+  \foreach \i in {0,...,5} \foreach \j in {0,...,3} {
+    \pgfmathsetmacro{\s}{mod(\i+\j,2)==0 ? 1 : -1}
+    \fill[accent!60] (1.6*\i,1.6*\j) circle (3pt);
+    \draw[force] (1.6*\i,1.6*\j) -- ++(0.3*\s,0.3*\s);
+  }
+  \draw[guide] (4.8,3.2) circle (1.75);
+  \node[align=center, anchor=north] at (4.0,-0.7)
+    {$\mathbf{u}_{ij}=(-1)^{i+j}\,a\,(1,1)$: $\mathbf{F}=\mathbf{I}$ at every point};
+  \figcanvas{col}
+\end{tikzpicture}
+\end{document}

@@ -1,24 +1,26 @@
 ---
 marp: true
 theme: h2
-header: 'Peridynamics – Seminar 03: Bar in Tension'
+header: 'Peridynamics – Seminar 06: Bar in Tension'
 footer: ''
 paginate: false
-title: Peridynamics – Seminar 03
+title: Peridynamics – Seminar 06
 author: Christian Willberg
 math: katex
 ---
 
-## Seminar 03 – Bar in Tension (Bond-based)
+<style scoped>h2 { max-width: 780px; }</style>
+
+## Seminar 06 – Bar in Tension (Bond-based)
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 
 <div style="position: absolute; top: 200px; left: 850px;">
-<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_s03_bar/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
+<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_s06_bar/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 
@@ -183,7 +185,7 @@ c) – **Surface effect:** points within $\delta$ of the free edges $y = 0$, $y 
 
 <div class="merke">
 
-Without the hold phase (end of ramp): $E_\text{eff} = 65\,900$ MPa – inertia, not material. Seminar 05 and 09 quantify both effects.
+Without the hold phase (end of ramp): $E_\text{eff} = 65\,900$ MPa – inertia, not material. Seminars 08 and 09 quantify both effects.
 
 </div>
 

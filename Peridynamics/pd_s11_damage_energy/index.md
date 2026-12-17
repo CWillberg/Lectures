@@ -9,6 +9,8 @@ author: Christian Willberg
 math: katex
 ---
 
+<style scoped>h2 { max-width: 780px; }</style>
+
 ## Seminar 11 – Damage II: Critical Energy and Loading Rate
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
@@ -18,7 +20,7 @@ Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvect
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 
@@ -123,7 +125,7 @@ a) Pre-crack forms at once ($\varphi = 0.39$ on the faces). Crack starts at $u =
 
 b) $F_\text{max} = 435$ N – **60–100 % above** LEFM.
 
-c) $\delta/a = 0.3$ is not small (refine at fixed $m$); stiffness +5 % from the grid (Seminar 5); loading rate (run with $2T$); calibration of the energy criterion (compare with a DCB test, Seminar 12).
+c) $\delta/a = 0.3$ is not small (refine at fixed $m$); stiffness +5 % from the grid (Seminar 8); loading rate (run with $2T$); calibration of the energy criterion (compare with a DCB test, Seminar 12).
 
 </div>
 

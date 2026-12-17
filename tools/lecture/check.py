@@ -8,6 +8,7 @@
   WARNUNG  Rasterbild mit geringer Auflösung (< MIN_PX an der längeren Seite)
   WARNUNG  Video-Folie enthält weiteren Inhalt / youtube-Link nicht als embed
   FEHLER   Inhalt ragt über den Folienrand (headless Chrome, siehe overflow.mjs)
+  FEHLER   Text/Bild/Formel/Kasten überdeckt sich gegenseitig oder das h2-Logo (overlap.mjs)
 
 Aufruf: check.py <Reihe> [<deck>] [--no-overflow] [--online]
 """
@@ -185,6 +186,16 @@ def overflow(decks: list[Path], reports: dict):
                 side = "unten" if hit["dy"] >= hit["dx"] else "rechts"
                 reports[d].err(f"Folie {hit['slide']}: ragt {max(hit['dx'], hit['dy'])}px "
                                f"{side} heraus: {hit['what']}")
+        r = subprocess.run(["node", str(TOOLS / "overlap.mjs"), *[str(h) for _, h in htmls]],
+                           capture_output=True, text=True, timeout=120 + 90 * len(htmls))
+        if r.returncode != 0:
+            print(f"Überlappungsprüfung fehlgeschlagen: {r.stderr.strip()[:300]}")
+            return
+        data = json.loads(r.stdout)
+        for d, h in htmls:
+            for hit in data.get(str(h), []):
+                reports[d].err(f"Folie {hit['slide']}: Überlappung {hit['w']}x{hit['h']}px: "
+                               f"[{hit['a']}] / [{hit['b']}]")
     finally:
         for _, h in htmls:
             h.unlink(missing_ok=True)

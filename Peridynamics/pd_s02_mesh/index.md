@@ -9,6 +9,8 @@ author: Christian Willberg
 math: katex
 ---
 
+<style scoped>h2 { max-width: 780px; }</style>
+
 ## Seminar 02 – Mesh and Input
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
@@ -18,7 +20,7 @@ Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvect
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 
@@ -144,7 +146,7 @@ d) $\delta = 2.015$: centre **12**, corners **5**, edge centres 8 – identical 
 
 <div class="aufgabe">
 
-For Seminar 3 you need a strip $100 \times 10$ mm, $\Delta x = 1$ mm, with three blocks:
+For Seminar 6 you need a strip $100 \times 10$ mm, $\Delta x = 1$ mm, with three blocks:
 block 1: $x < 3$ mm (clamp), block 3: $x > 97$ mm (load), block 2: rest.
 
 a) How many points does each block contain?
@@ -182,4 +184,4 @@ c) A point interacts with all points within $\delta \approx 3\,\Delta x$. A boun
 - You can predict the number of neighbours for a given $\delta/\Delta x$
 - You know why BCs are applied on a layer of thickness $\delta$
 
-**Seminar 03:** the strip in tension – hand calculation vs. PeriLab.
+**Seminar 03:** correspondence – deformation gradient by hand, then the plate in PeriLab.

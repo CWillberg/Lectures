@@ -9,6 +9,8 @@ author: Christian Willberg
 math: katex
 ---
 
+<style scoped>h2 { max-width: 780px; }</style>
+
 ## Seminar 09 – Explicit Solver, Waves and Time Step
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
@@ -18,7 +20,7 @@ Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvect
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 
@@ -64,7 +66,7 @@ $$\Delta t_\text{crit} = \min_i \sqrt{\frac{2\rho}{\sum_j \dfrac{c\,V_j}{|\xi_{i
 
 <div class="aufgabe">
 
-Strip from Seminar 3: $E = 70\,000$ MPa, $\nu = 1/3$ ($K = 70\,000$ MPa), $\rho = 2.7\cdot10^{-9}$ t/mm³, $\Delta x = 1$ mm, $V_j = 1$ mm³, $\delta = 3.015$ mm.
+Strip from Seminar 6: $E = 70\,000$ MPa, $\nu = 1/3$ ($K = 70\,000$ MPa), $\rho = 2.7\cdot10^{-9}$ t/mm³, $\Delta x = 1$ mm, $V_j = 1$ mm³, $\delta = 3.015$ mm.
 
 a) Compute $c_w$ and the "CFL" estimate $\Delta x / c_w$.
 b) An interior point has 28 neighbours; $\sum_j 1/|\xi_{ij}| = 15.15\ \text{mm}^{-1}$. Compute $c$ and $\Delta t_\text{crit}$.
@@ -138,7 +140,7 @@ c) No damping: the step contains all frequencies. PD is **dispersive** (short wa
 
 <div class="aufgabe">
 
-Seminar 3: ramp to $u = 0.1$ mm in $T = 3\cdot10^{-4}$ s, then hold, damping 0.05.
+Seminar 6: ramp to $u = 0.1$ mm in $T = 3\cdot10^{-4}$ s, then hold, damping 0.05.
 
 a) How many wave transits $L/c_w$ fit into $T$?
 b) Remove the hold: `"0.1*t/4.0e-4"`, `Final Time: 4.0e-4`. Compare $E_\text{eff}$ at the end.

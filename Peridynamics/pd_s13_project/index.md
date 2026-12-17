@@ -9,6 +9,8 @@ author: Christian Willberg
 math: katex
 ---
 
+<style scoped>h2 { max-width: 780px; }</style>
+
 ## Seminar 13 – Project: Set-up and Plausibility
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
@@ -18,7 +20,7 @@ Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvect
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 

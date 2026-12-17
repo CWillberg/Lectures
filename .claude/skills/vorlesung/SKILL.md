@@ -26,7 +26,7 @@ Muster für eine fertige Reihe: `Engineering_Mechanics/` (Seminar-Stil). Pilot: 
 
 | Befehl | Wirkung |
 |---|---|
-| `make check S=<Reihe> [D=<foliensatz>]` | Bildpfade (inkl. Groß-/Kleinschreibung), Bildauflösung, QR-Ziel, Pages-Workflow, Video-Folien, **Überlauf** (headless Chrome) |
+| `make check S=<Reihe> [D=<foliensatz>]` | Bildpfade (inkl. Groß-/Kleinschreibung), Bildauflösung, QR-Ziel, Pages-Workflow, Video-Folien, **Überlauf** und **Überlappung** (Text/Bild/Formel/Kasten/`![bg]` untereinander und mit dem h2-Logo; headless Chrome, `overlap.mjs`) |
 | `make figs S=… [D=…]` | `assets/*.tex` → PNG (300 dpi); Namen über `% png: a, b` oder `%% PNG: name` vor jedem Bild; warnt bei falscher Bildfläche |
 | `make deck S=… D=…` / `make pdf S=…` | PDF(s) nach `<Reihe>/pdf/` (Videos werden im PDF zum Link-Kasten) |
 | `make check S=… D=… ` + `--online` direkt am Skript | prüft zusätzlich, ob die QR-URL erreichbar ist |
@@ -47,7 +47,8 @@ Bei Hintergrund-Aufrufen immer `< /dev/null` anhängen bzw. `marp --no-stdin` nu
 
 ## Folienregeln
 
-- **Kein Inhalt außerhalb der Folie.** Lieber auf zwei Folien teilen als Schrift verkleinern.
+- **Kein Inhalt außerhalb der Folie, nichts überlappt** (auch nicht Titel/QR-Code auf der Titelfolie oder das h2-Logo).
+  Lieber auf zwei Folien teilen als Schrift verkleinern. Titelfolie mit QR-Code: `<style scoped>h2 { max-width: 780px; }</style>`.
   Gleichungen lieber zweizeilig als kleiner.
 - **2 Spalten** als Standard für Text + Bild:
   `<div class="columns"><div>…Text…</div><div>…Bild…</div></div>`

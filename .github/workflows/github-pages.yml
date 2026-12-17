@@ -79,12 +79,12 @@ jobs:
           - Peridynamics/pd_v05_multiphysics
           - Peridynamics/pd_s01_setup
           - Peridynamics/pd_s02_mesh
-          - Peridynamics/pd_s03_bar
-          - Peridynamics/pd_s04_stiffness
-          - Peridynamics/pd_s05_discretization
-          - Peridynamics/pd_s06_plate_bb
-          - Peridynamics/pd_s07_osb
-          - Peridynamics/pd_s08_correspondence
+          - Peridynamics/pd_s03_correspondence
+          - Peridynamics/pd_s04_zero_energy
+          - Peridynamics/pd_s05_osb
+          - Peridynamics/pd_s06_bar
+          - Peridynamics/pd_s07_stiffness
+          - Peridynamics/pd_s08_discretization
           - Peridynamics/pd_s09_solver
           - Peridynamics/pd_s10_damage_stretch
           - Peridynamics/pd_s11_damage_energy

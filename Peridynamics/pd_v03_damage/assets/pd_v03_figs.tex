@@ -1,4 +1,4 @@
-% png: bond_crack, damage_index
+% png: bond_crack, damage_index, crack_energy
 \documentclass[tikz,12pt,border=0pt,multi=tikzpicture]{standalone}
 \input{figstyle}
 \begin{document}
@@ -46,6 +46,33 @@
   \node[anchor=east] at (-4.3,-3.65) {$\varphi = 0$};
   \node[anchor=west] at (0.9,-3.65) {$\varphi \approx 0.5$};
   \figcanvas{col}
+\end{tikzpicture}
+
+
+%% crack_energy -- Bonds, die eine Rissfläche kreuzen (Herleitung G_c)
+\begin{tikzpicture}
+  \def\d{4.2}
+  % Rissebene
+  \fill[lightaccent] (-5.5,0) rectangle (5.5,0.12);
+  \draw[highlight, line width=1.6pt] (-5.5,0) -- (5.5,0) node[right, black] {crack};
+  % Punkt x im Abstand z unter dem Riss
+  \coordinate (x) at (0,-1.6);
+  \draw[guide] (x) circle (\d);
+  % Kappe oberhalb der Rissebene
+  \begin{scope}
+    \clip (-5.5,0) rectangle (5.5,3);
+    \fill[highlight!25] (x) circle (\d);
+  \end{scope}
+  \foreach \a in {-60,-40,-20,0,20,40,60}
+    \draw[mainblue, line width=0.8pt] (x) -- ++(90+\a:{\d*0.93});
+  \fill[mainblue] (x) circle (4pt) node[below left] {$\mathbf{x}$};
+  \draw[dimline] (-0.3,-1.6) -- (-0.3,0) node[midway,left] {$z$};
+  \draw[dim] (x) ++(90:1.0) arc (90:50:1.0) node[midway,above right=-2pt] {$\phi$};
+  \node[mainblue] at ({4.2*cos(50)*0.75+0.4},{-1.6+4.2*sin(50)*0.75}) {$\xi$};
+  \draw[dimline] (x) -- ++(-150:\d) node[midway,below right] {$\delta$};
+  \node[align=left, anchor=north west] at (-5.5,-6.1)
+    {bond crosses the crack if $\xi\cos\phi>z$};
+  \figcanvas{half}
 \end{tikzpicture}
 
 \end{document}

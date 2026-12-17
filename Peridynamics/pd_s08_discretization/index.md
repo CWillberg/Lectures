@@ -1,24 +1,26 @@
 ---
 marp: true
 theme: h2
-header: 'Peridynamics – Seminar 05: Discretization Study'
+header: 'Peridynamics – Seminar 08: Discretization Study'
 footer: ''
 paginate: false
-title: Peridynamics – Seminar 05
+title: Peridynamics – Seminar 08
 author: Christian Willberg
 math: katex
 ---
 
-## Seminar 05 – Discretization: $m$, $\Delta x$ and the Surface Effect
+<style scoped>h2 { max-width: 780px; }</style>
+
+## Seminar 08 – Discretization: $m$, $\Delta x$ and the Surface Effect
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 
 <div style="position: absolute; top: 200px; left: 850px;">
-<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_s05_discretization/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
+<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_s08_discretization/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 

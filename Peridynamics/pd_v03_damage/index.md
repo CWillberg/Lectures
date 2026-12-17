@@ -9,6 +9,8 @@ author: Christian Willberg
 math: katex
 ---
 
+<style scoped>h2 { max-width: 780px; }</style>
+
 ## Peridynamics – Damage and Fracture
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
@@ -18,7 +20,7 @@ Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvect
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 
@@ -30,7 +32,7 @@ Kontakt: christian.willberg@h2.de
 
 - Explain why cracks need **no special treatment** in peridynamics
 - Define bond breakage $\mu$ and the damage index $\varphi$
-- Derive the **critical stretch** $s_c$ from the fracture energy $G_c$
+- Derive the **energy** of all bonds crossing a crack and from it $s_c$ and $w_c$
 - Distinguish **stretch-based** and **energy-based** damage criteria
 - Judge the influence of horizon $\delta$ and grid spacing $\Delta x$ on crack results
 
@@ -123,34 +125,124 @@ $$\varphi(\mathbf{x},t) = 1 - \frac{\int_{\mathcal{H}} \mu(\boldsymbol{\xi},t)\,
 
 ---
 
-## Critical stretch from fracture energy
+## Energy to open a crack – the idea
 
-Idea: the energy to break **all bonds crossing a unit crack area** equals $G_c$.
+![bg right fit](./assets/crack_energy.png)
+
+Griffith: opening a crack of area $\Delta A$ costs $G_c\,\Delta A$.
+
+In PD a crack opens when **all bonds that cross** the crack surface are broken. Breaking a bond releases its stored energy
+
+$$w_c(\xi) = \tfrac12\,c\,s_c^2\,\xi \quad (\text{BB, at } s = s_c)$$
+
+<div class="merke">
+
+$G_c$ = sum of $w_c$ over all bonds crossing a **unit** area of the crack surface.
+
+</div>
+
+---
+
+## Derivation in 3D – step 1: count the bonds
 
 <div class="columns">
 <div>
 
-Bond-based, micro-potential $w = \tfrac{1}{2}\,c\,s^2\,|\boldsymbol{\xi}|$:
+Point $\mathbf{x}$ at distance $z \in [0,\delta]$ below a unit crack area (volume $dz$).
 
-$$G_c = \int_0^{\delta}\!\!\int_z^{\delta}\!\!\int_0^{2\pi}\!\!\int_0^{\cos^{-1}(z/\xi)} w_c\,\xi^2 \sin\phi\;d\phi\,d\theta\,d\xi\,dz$$
+Its bonds of length $\xi$ cross if $\xi\cos\phi > z$, i.e. $\phi < \arccos(z/\xi)$.
 
-$$\Rightarrow\; G_c = \frac{\pi\,c\,s_c^2\,\delta^5}{10}$$
+Volume element of the partners: $\xi^2\sin\phi\,d\phi\,d\theta\,d\xi$
 
 </div>
 <div>
 
 <div class="eq">
 
-$$s_c^{3\text{D}} = \sqrt{\frac{5\,G_c}{9\,K\,\delta}} \qquad s_c^{2\text{D}} = \sqrt{\frac{4\pi\,G_c}{9\,E\,\delta}}$$
+$$G_c = \int_0^{\delta}\!\!\int_z^{\delta}\!\!\int_0^{2\pi}\!\!\int_0^{\arccos(z/\xi)} w_c(\xi)\;\xi^2\sin\phi\;d\phi\,d\theta\,d\xi\,dz$$
 
 </div>
 
-with $c^{3\text{D}} = \dfrac{18K}{\pi\delta^4}$, $\ c^{2\text{D}} = \dfrac{9E}{\pi t\,\delta^3}$ (plane stress, $t$ thickness)
+Inner integrals: $\displaystyle\int_0^{2\pi} d\theta = 2\pi$ and $\displaystyle\int_0^{\arccos(z/\xi)}\sin\phi\,d\phi = 1 - \frac{z}{\xi}$
+
+$$G_c = 2\pi\int_0^{\delta}\!\!\int_z^{\delta} w_c(\xi)\,\xi^2\Bigl(1 - \frac{z}{\xi}\Bigr)d\xi\,dz$$
 
 </div>
 </div>
 
-<div class="quelle">Silling, Askari: Comput. Struct. 83 (2005) 1526–1535; Ha, Bobaru: Int. J. Fract. 162 (2010) 229–244</div>
+<div class="quelle">Silling, Askari: Comput. Struct. 83 (2005) 1526–1535</div>
+
+---
+
+## Derivation in 3D – step 2: integrate
+
+<div class="columns">
+<div>
+
+Swap the order: $\;0 \le z \le \xi \le \delta$
+
+$$G_c = 2\pi\int_0^{\delta} w_c(\xi)\int_0^{\xi}\bigl(\xi^2 - z\,\xi\bigr)\,dz\;d\xi = \pi\int_0^{\delta} w_c(\xi)\,\xi^3\,d\xi$$
+
+**Bond-based**, $w_c = \tfrac12 c\,s_c^2\,\xi$:
+
+$$G_c = \frac{\pi\,c\,s_c^2}{2}\int_0^\delta \xi^4\,d\xi = \frac{\pi\,c\,s_c^2\,\delta^5}{10}$$
+
+</div>
+<div>
+
+With $c = 18K/(\pi\delta^4)$:
+
+<div class="eq">
+
+$$s_c^{3\text{D}} = \sqrt{\frac{5\,G_c}{9\,K\,\delta}}$$
+
+</div>
+
+**Constant bond energy** $w_c$ (energy criterion):
+
+<div class="eq">
+
+$$G_c^{3\text{D}} = \pi\,w_c\int_0^\delta \xi^3\,d\xi = \frac{\pi\,w_c\,\delta^4}{4}$$
+
+</div>
+
+</div>
+</div>
+
+---
+
+## Derivation in 2D (plate, thickness $t$)
+
+<div class="columns">
+<div>
+
+Partners in the plane: $dV' = t\,\xi\,d\phi\,d\xi$, angle $-\arccos(z/\xi) \dots +\arccos(z/\xi)$
+
+$$G_c = \int_0^{\delta}\!\!\int_z^{\delta} 2\arccos\frac{z}{\xi}\;w_c(\xi)\,t\,\xi\,d\xi\,dz$$
+
+Swap the order, $\int_0^{\xi}\arccos(z/\xi)\,dz = \xi$:
+
+$$G_c = 2t\int_0^{\delta} w_c(\xi)\,\xi^2\,d\xi$$
+
+</div>
+<div>
+
+**Bond-based**, $c = 9E/(\pi t\delta^3)$:
+
+$$G_c = t\,c\,s_c^2\int_0^\delta\xi^3\,d\xi = \frac{9E\,s_c^2\,\delta}{4\pi}$$
+
+<div class="eq">
+
+$$s_c^{2\text{D}} = \sqrt{\frac{4\pi\,G_c}{9\,E\,\delta}}$$
+
+</div>
+
+**Constant** $w_c$: $\;G_c^{2\text{D}} = \dfrac{2\,t\,w_c\,\delta^3}{3}$
+
+</div>
+</div>
+
+<div class="quelle">Ha, Bobaru: Int. J. Fract. 162 (2010) 229–244</div>
 
 ---
 
@@ -193,9 +285,9 @@ $$w(\boldsymbol{\xi},t) \ge w_c \;\Rightarrow\; \mu = 0$$
 
 </div>
 
-Constant $w_c$ for all bonds:
+Constant $w_c$ for all bonds (derivation above):
 
-$$G_c^{3\text{D}} = \frac{\pi\,w_c\,\delta^4}{4},\qquad G_c^{2\text{D}} = \frac{2\,w_c\,\delta^3}{3}$$
+$$w_c^{3\text{D}} = \frac{4\,G_c}{\pi\,\delta^4},\qquad w_c^{2\text{D}} = \frac{3\,G_c}{2\,t\,\delta^3}$$
 
 </div>
 <div>
@@ -285,7 +377,7 @@ PeriLab: assign the damage model only to blocks where cracks may grow (`Damage M
 - Crack = broken bonds, $\mu \in \{0,1\}$, irreversible
 - Damage index $\varphi$ visualizes cracks, $\varphi \approx 0.5$ at crack faces
 - $s_c$ follows from $G_c$: $s_c^{2\text{D}} = \sqrt{4\pi G_c/(9E\delta)}$
-- Energy criterion: $G_c^{2\text{D}} = 2 w_c\delta^3/3$ – works for all material models
+- Energy criterion: $G_c^{2\text{D}} = 2 t\, w_c\delta^3/3$ – works for all material models
 - $\delta$ and $\Delta x$ control crack zone width and path resolution
 
 </div>

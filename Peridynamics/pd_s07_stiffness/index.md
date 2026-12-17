@@ -1,24 +1,26 @@
 ---
 marp: true
 theme: h2
-header: 'Peridynamics – Seminar 04: Stiffness Matrix and FEM'
+header: 'Peridynamics – Seminar 07: Stiffness Matrix and FEM'
 footer: ''
 paginate: false
-title: Peridynamics – Seminar 04
+title: Peridynamics – Seminar 07
 author: Christian Willberg
 math: katex
 ---
 
-## Seminar 04 – Stiffness Matrix and FEM Comparison
+<style scoped>h2 { max-width: 780px; }</style>
+
+## Seminar 07 – Stiffness Matrix and FEM Comparison
 
 Prof. Dr.-Ing. Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 
 <div style="position: absolute; top: 200px; left: 850px;">
-<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_s04_stiffness/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
+<img src="https://quickchart.io/qr?text=https://cwillberg.github.io/Lectures/Peridynamics/pd_s07_stiffness/&light=0000&size=300&centerImageUrl=https://raw.githubusercontent.com/CWillberg/Lectures/main/assets/QR/h2.png"
      style="height:380px;width:auto;vertical-align:top;background-color:transparent;">
 </div>
 
-Kontakt: christian.willberg@h2.de
+Contact: christian.willberg@h2.de
 
 ---
 
@@ -35,7 +37,7 @@ Static, linearized bond-based PD:
 
 $$\mathbf{K}\,\mathbf{u} = \mathbf{F}$$
 
-$$K_{ij} = -\frac{1}{2}\,\frac{c}{|\xi_{ij}|}\,\omega_{ij}\,V_j \quad (i \ne j)$$
+$$K_{ij} = -\frac{c}{|\xi_{ij}|}\,\omega_{ij}\,V_j \quad (i \ne j)$$
 
 $$K_{ii} = -\sum_{j \ne i} K_{ij}$$
 
@@ -44,7 +46,7 @@ $$K_{ii} = -\sum_{j \ne i} K_{ij}$$
 </div>
 <div>
 
-- Factor $\tfrac12$: each bond is counted from both points
+- $c$ from **discrete** energy equivalence (Lecture 02): $c = \dfrac{2E}{A\,\Delta x^2\,m(m+1)}$
 - Multiply by $V_i$ to get forces instead of force densities
 - Row sum zero → rigid body mode, matrix singular without BC
 - Bandwidth = number of neighbours on one side ($\approx m$ in 1D)
@@ -58,9 +60,9 @@ $$K_{ii} = -\sum_{j \ne i} K_{ij}$$
 
 <div class="aufgabe">
 
-1D chain of 4 points, spacing $L = 1$, $E = 1$, $V = 1$, horizon $\delta = 1$ (nearest neighbours only), $c = 2E/\delta^2$, factor $\tfrac12$ in the assembly.
+1D chain of 4 points, spacing $\Delta x = 1$, $E = 1$, $A = 1$, $V = 1$, horizon $\delta = 1$ (nearest neighbours only, $m = 1$).
 
-a) Compute $c$ and the off-diagonal entries.
+a) Compute the discrete $c$ and the off-diagonal entries.
 b) Assemble the $4\times4$ matrix $\mathbf{K}$.
 c) What is the rank of $\mathbf{K}$? Interpret the zero eigenvalue.
 
@@ -72,7 +74,7 @@ c) What is the rank of $\mathbf{K}$? Interpret the zero eigenvalue.
 
 <div class="loesung">
 
-a) $c = 2$; $\ K_{i,i\pm1} = -\tfrac12 \cdot \tfrac{2}{1}\cdot 1 = -1$
+a) $c = 2/(1\cdot1\cdot1\cdot2) = 1$; $\ K_{i,i\pm1} = -\tfrac{1}{1}\cdot 1 = -1$
 
 b) $\mathbf{K} = \begin{bmatrix} 1 & -1 & 0 & 0\\ -1 & 2 & -1 & 0\\ 0 & -1 & 2 & -1\\ 0 & 0 & -1 & 1\end{bmatrix}$
 
@@ -88,9 +90,9 @@ c) Rank 3. Eigenvector $(1,1,1,1)^T$ with eigenvalue 0: **rigid body translation
 
 <div class="aufgabe">
 
-Bar: $E = 210$ GPa, $A = 50\ \text{mm}^2$, $L = 0.5$ m. Two points, $\delta = L$, $\omega = 1$, $V = AL$, $c^{1\text{D}} = 2E/(A\delta^2)$.
+Bar: $E = 210$ GPa, $A = 50\ \text{mm}^2$, $L = 0.5$ m. Two points, $\Delta x = \delta = L$ ($m = 1$), $\omega = 1$, $V = AL$.
 
-a) Compute $c$ with the factor $\tfrac12$.
+a) Compute the discrete $c$. Compare with the integral value $2E/(A\delta^2)$.
 b) Compute $K_{12}$ as force density and convert to force (multiply by $V$).
 c) Compare with the FE stiffness $EA/L$.
 
@@ -98,7 +100,7 @@ c) Compare with the FE stiffness $EA/L$.
 
 <div class="loesung">
 
-a) $\tfrac12 c = \dfrac{E}{AL^2} = \dfrac{210\cdot10^9}{50\cdot10^{-6}\cdot0.25} = 1.68\cdot10^{16}\ \text{N/m}^6$
+a) $c = \dfrac{E}{AL^2} = \dfrac{210\cdot10^9}{50\cdot10^{-6}\cdot0.25} = 1.68\cdot10^{16}\ \text{N/m}^6$ – half the integral value
 
 b) $K_{12} = -\dfrac{1.68\cdot10^{16}}{0.5}\cdot 25\cdot10^{-6} = -8.4\cdot10^{11}\ \text{N/m}^4$; $\ \cdot V$: $\ -2.1\cdot10^{7}$ N/m
 
@@ -112,9 +114,9 @@ c) $EA/L = \dfrac{210\cdot10^9 \cdot 50\cdot10^{-6}}{0.5} = 2.1\cdot10^7$ N/m �
 
 <div class="aufgabe">
 
-Chain of 5 points, spacing $1$, $\delta = 2$ (two neighbours on each side), $\omega = 1$, $V = 1$, $c = 2$.
+Chain of 5 points, spacing $1$, $\delta = 2$ ($m = 2$, two neighbours on each side), $E = A = V = \omega = 1$.
 
-a) Which entries of row 3 (middle point) are non-zero? Compute them.
+a) Compute the discrete $c$. Which entries of row 3 (middle point) are non-zero? Compute them.
 b) What is the bandwidth of $\mathbf{K}$ for $\delta = 1$ and $\delta = 2$?
 c) What does this mean for the cost of a static solver?
 
@@ -122,7 +124,7 @@ c) What does this mean for the cost of a static solver?
 
 <div class="loesung">
 
-a) $K_{32} = K_{34} = -\tfrac12\cdot\tfrac{2}{1} = -1$, $\ K_{31} = K_{35} = -\tfrac12\cdot\tfrac{2}{2} = -0.5$, $\ K_{33} = 3$
+a) $c = 2/(1\cdot2\cdot3) = 1/3$; $\ K_{32} = K_{34} = -\tfrac13$, $\ K_{31} = K_{35} = -\tfrac16$, $\ K_{33} = 1$
 
 b) $\delta = 1$: 1 (tridiagonal); $\delta = 2$: 2 (pentadiagonal) – in general $\approx m$
 
@@ -164,7 +166,7 @@ c) $\{3,4\}$ is not supported → no static solution (singular system); dynamica
 
 <div class="aufgabe">
 
-Strip from Seminar 3 ($E = 70\,000$ MPa, $\Delta x = 1$ mm, $t = 1$ mm) with $\delta = 1.015$ mm ($m \approx 1$).
+Strip from Seminar 6 ($E = 70\,000$ MPa, $\Delta x = 1$ mm, $t = 1$ mm) with $\delta = 1.015$ mm ($m \approx 1$).
 
 a) How many neighbours does an interior point have? Which directions?
 b) PeriLab uses $c = \dfrac{9E}{\pi t \delta^3}$. Estimate $E_\text{eff}$ from the energy of the two $x$-bonds per point: $W = \tfrac12 \cdot 2 \cdot \tfrac12 c\,\varepsilon^2 |\xi| V$.

@@ -69,6 +69,8 @@ Kontakt: christian.willberg@h2.de
 
 <!--paginate: true-->
 
+<style scoped>ul { max-width: 700px; }</style>
+
 ## Lecture
 
 - Analytical part by [Prof. Dr.-Ing. habil. Konstantin Naumenko](mailto:konstantin.naumenko@ovgu.de)
@@ -95,6 +97,8 @@ Kontakt: christian.willberg@h2.de
 ![bg fit](../../assets/Figures/Anisotropic_Scan.png)
 
 ---
+
+<!-- _header: "" -->
 
 ![bg fit vertical](../../assets/Figures/cracksurfaces_PMMA.png)
 
@@ -142,6 +146,8 @@ no derivative exists at the position, where $A_1$ becomes $A_2$
 
 
 ---
+
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/Strukturebene_Metall-2.jpg)
 
@@ -203,23 +209,23 @@ $\int_{\mathcal{H}}(\underline{\textbf{T}}(\textbf{x},t)-
 
 ---
 
-<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/Dogbone?step=36&variable=von%20Mises%20Stress" width="1150" height="600"></iframe>
+<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/Dogbone?step=36&variable=von%20Mises%20Stress" width="1050" height="560"></iframe>
 
 
 ---
 
 
-<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/DCB?step=65&variable=Damage&displFactor=200" width="1150" height="600"></iframe>
+<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/DCB?step=65&variable=Damage&displFactor=200" width="1050" height="560"></iframe>
 
 
 ---
 
-<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/RVE?step=1&variable=Damage&displFactor=20" width="1150" height="600"></iframe>
+<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/RVE?step=1&variable=Damage&displFactor=20" width="1050" height="560"></iframe>
 
 
 ---
 
-<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/Additive?step=1&variable=Temperature" width="1150" height="600"></iframe>
+<iframe src="https://perilab-results.nimbus-extern.dlr.de/models/Additive?step=1&variable=Temperature" width="1050" height="560"></iframe>
 
 ---
 
