@@ -352,67 +352,24 @@ What are materials?
 
 
 ---
-## Application areas
+## Material Groups at a Glance
 
-- Metals
-  - Iron, steel, cast iron
-  - Non-ferrous metals
-- Plastics
-- Ceramics
-- Composite materials
+<style scoped>section{font-size:24px;}</style>
+
+| Group | Examples | Typical strengths | Lecture |
+|---|---|---|---|
+| Ferrous materials | steel, cast iron | strong, tough, cheap, well recyclable | 6, 7 |
+| Non-ferrous metals | Al, Cu, Mg, Ti, Ni | light, conductive, corrosion resistant | 11 |
+| Plastics | PE, PP, epoxy, rubber | light, easy to shape | 11 |
+| Glasses, ceramics | window glass, Al₂O₃, SiC | hard, heat and chemical resistant, brittle | 11 |
+| Composites | GFRP, CFRP, wood | very high specific stiffness and strength | 12 |
+
+This is only the map – each group is covered in depth in the lecture given.
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/material_verbrauch.png)
-
----
-
-## Cast iron - steel
-
-![bg 60% right](https://upload.wikimedia.org/wikipedia/commons/b/bf/Gu%C3%9Fteil_2007.gif)
-
-![bg 60% vertical](https://upload.wikimedia.org/wikipedia/commons/2/2e/LPD_22_MAR_2010.jpg)
-
----
-
-## Non-ferrous metals
-
-- Copper is a very good electrical and thermal conductor
-
-![bg right 70%](https://images-of-elements.com/copper.jpg)
-
----
-
-- Magnesium is used in lightweight construction
-- Titanium and titanium alloys
-    - high strength and heat resistance
-    - corrosion resistant
-- Nickel
-    - corrosion resistance
-    - high heat resistance
-
-![bg right 30%](https://images-of-elements.com/magnesium.jpg)
-![bg right 30% vertical](https://images-of-elements.com/titanium-crystal.jpg)
-![bg right 30%](https://images-of-elements.com/nickel.jpg)
-
----
-
-## Ceramics
-
-![bg right](https://upload.wikimedia.org/wikipedia/commons/c/ca/Langstab-Isolator_110_kV.jpg)
-
-
----
-
-## Glasses
-
-![bg right fit](https://upload.wikimedia.org/wikipedia/commons/1/15/Magnifying_Glass_Photo.jpg)
-
----
-
-## Fibre composites
-
-![bg right fit](../../assets/Figures/FKV_Beispiele.png)
 
 ---
 

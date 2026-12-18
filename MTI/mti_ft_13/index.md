@@ -48,14 +48,17 @@ Kontakt: christian.willberg@h2.de
 
 <!--paginate: true-->
 
-# Überblick
+# Inhalt
 
-- Nicht-Eisenmetalle
+Aus dem Überblick in Vorlesung 1 bekannt, hier vertieft:
+
+- Nichteisenmetalle
 - Kunststoffe
 - Gläser und Keramiken
-- Metamaterialien und Smart Materials
+- Metamaterialien, Smart Materials
 - Naturwerkstoffe
-- Faserverbundkunststoffe
+
+Faserverbunde → VL 16, Recycling und CO₂ → VL 18
 
 ![bg right](../../assets/Figures/crack.jpg)
 
@@ -126,7 +129,8 @@ Nicht-Eisenmetalle spielen trotz geringerer Produktionsmengen eine entscheidende
 
 ## Aluminium - Herstellung
 
-<style scoped>section{font-size:25px;}</style>
+<div class="columns">
+<div>
 
 **Schmelzflusselektrolyse**
 - Ausgangsmaterial: Bauxit (Al₂O₃)
@@ -134,11 +138,19 @@ Nicht-Eisenmetalle spielen trotz geringerer Produktionsmengen eine entscheidende
 - Lösung: Elektrolyse in geschmolzenem Kryolith
 - Kryolith: Mineral aus Natrium, Aluminium und Fluor
 
+</div>
+<div>
+
+![w:360](https://www.maschinenbau-wissen.de/bilder/skripte/werkstofftechnik/aluminium-herstellung-05.PNG)
+
 **Energiebilanz:**
 - Primärproduktion: sehr energieintensiv
-- Recycling: nur 5% der Primärenergie
+- Recycling: nur 5 % der Primärenergie
 
-![bg right fit](https://www.maschinenbau-wissen.de/bilder/skripte/werkstofftechnik/aluminium-herstellung-05.PNG)
+</div>
+</div>
+
+<div class="quelle">Bild: maschinenbau-wissen.de</div>
 
 ---
 
@@ -176,11 +188,14 @@ Nicht-Eisenmetalle spielen trotz geringerer Produktionsmengen eine entscheidende
 
 ## Kupfer - Herstellung
 
-<style scoped>section{font-size:23px;}</style>
-
 **Prozess aus Kupferstein:**
 
-$$\begin{aligned}6\text{CuFeS}_2 + 10\text{O}_2 \rightarrow\ & 3\text{Cu}_2\text{S} + 2\text{FeS}\\ & + 2\text{Fe}_2\text{O}_3 + 7\text{SO}_2\end{aligned}$$
+$$
+\begin{aligned}
+6\,\text{CuFeS}_2 + 10\,\text{O}_2 \rightarrow\ & 3\,\text{Cu}_2\text{S} + 2\,\text{FeS}\\
+& + 2\,\text{Fe}_2\text{O}_3 + 7\,\text{SO}_2
+\end{aligned}
+$$
 
 **Endreaktion:**
 
@@ -208,7 +223,8 @@ $\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \rightarrow 6\text{Cu} + \text{SO}_2
 
 ## Weitere Nicht-Eisenmetalle II
 
-<style scoped>section{font-size:27px;}</style>
+<div class="columns" style="grid-template-columns: 1fr 1fr 0.6fr;">
+<div>
 
 **Nickel**
 - Korrosionsbeständigkeit
@@ -219,14 +235,25 @@ $\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \rightarrow 6\text{Cu} + \text{SO}_2
 - Korrosionsschutz (Verzinkung)
 - Witterungsbeständige Bleche
 
+</div>
+<div>
+
 **Blei**
 - Leicht gießbar
 - Chemisch beständig
 - Batterien, Lager, Lote
 
-![bg right 30%](https://images-of-elements.com/nickel.jpg)
-![bg right 30% vertical](https://images-of-elements.com/zinc.jpg)
-![bg right 30%](https://images-of-elements.com/lead.jpg)
+</div>
+<div>
+
+![h:140](https://images-of-elements.com/nickel.jpg)
+![h:140](https://images-of-elements.com/zinc.jpg)
+![h:140](https://images-of-elements.com/lead.jpg)
+
+</div>
+</div>
+
+<div class="quelle">Bilder: images-of-elements.com</div>
 
 ---
 
@@ -273,21 +300,6 @@ $\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \rightarrow 6\text{Cu} + \text{SO}_2
 - Leiterplatten
 - Automobilbau
 - Medizintechnik
-
----
-
-## Umweltaspekte
-
-**Aktuelle Situation:**
-- >70% Deponierung
-- ~9% Recycling
-- Rest: thermische Verwertung
-
-**Mikroplastik-Problematik:**
-- Bewusste Nutzung (z.B. Kosmetika)
-- Entstehung durch mechanische Zerstörung
-- Anreicherung in Nahrungsketten
-- Langzeitfolgen noch nicht vollständig erforscht
 
 ---
 
@@ -353,8 +365,6 @@ Polyethylen (PE), Polypropylen (PP), Polystyrol (PS), Polycarbonat (PC)
 
 ## Duroplaste
 
-<style scoped>section{font-size:27px;}</style>
-
 **Eigenschaften:**
 - Engmaschig vernetzte Struktur
 - Nicht mehr aufschmelzbar nach Aushärtung
@@ -365,7 +375,7 @@ Polyethylen (PE), Polypropylen (PP), Polystyrol (PS), Polycarbonat (PC)
 - Stabile Zwischenprodukte (Oligomere)
 - Finale Vernetzung zu Makromolekülen
 
-![bg right 60%](https://upload.wikimedia.org/wikipedia/commons/0/02/Polymerstruktur-engmaschig_vernetzt.svg)
+![bg right:40% 80%](https://upload.wikimedia.org/wikipedia/commons/0/02/Polymerstruktur-engmaschig_vernetzt.svg)
 
 ---
 
@@ -396,10 +406,7 @@ Epoxidharze, vernetzbare Polyurethane, ungesättigte Polyesterharze
 - Glastemperatur unterhalb Einsatztemperatur
 - Thermoelastisches Verhalten (Rückstellvermögen)
 
-**Materialquellen:**
-- Synthetisch hergestellt
-- Naturkautschuk (Kautschukbaum)
-- Neue Quelle: Russischer Löwenzahn
+**Materialquellen:** synthetisch, Naturkautschuk (Kautschukbaum), neu: Russischer Löwenzahn
 
 ![bg right 50%](https://upload.wikimedia.org/wikipedia/commons/7/71/Polymer_picture.svg)
 
@@ -473,10 +480,7 @@ Epoxidharze, vernetzbare Polyurethane, ungesättigte Polyesterharze
 
 # 4. Keramiken
 
-**Herstellungsprozess:**
-1. Aufbereiten und Mischen der Pulver
-2. Formgebung
-3. Brennen (Sintern)
+**Herstellung:** Pulver aufbereiten → formen → brennen (sintern)
 
 **Mechanische Eigenschaften:**
 - Sehr hohe Druckfestigkeit (10× höher als Zugfestigkeit)
@@ -521,8 +525,6 @@ Epoxidharze, vernetzbare Polyurethane, ungesättigte Polyesterharze
 
 ## Keramiken - Elektrische E.
 
-<style scoped>section{font-size:27px;}</style>
-
 **Vorteile:**
 - Hohe Kriechstromfestigkeit
 - Hoher Durchgangswiderstand
@@ -532,10 +534,9 @@ Epoxidharze, vernetzbare Polyurethane, ungesättigte Polyesterharze
 - Unempfindlich gegen klimatische Einflüsse
 - Resistent gegen Salznebel, Industriegase, UV-Strahlung
 
-**Anwendungen:**
-Stecker, Klemmleisten, Schalter, Isolatoren
+**Anwendungen:** Stecker, Klemmleisten, Schalter, Isolatoren
 
-![bg right fit](../../assets/Figures/isolator.jpg)
+![bg right:40%](../../assets/Figures/isolator.jpg)
 
 ---
 
@@ -743,499 +744,6 @@ PP-Naturfaser: PP + Hanf/Flachs/Jute/Kenaf | PP-GF: PP + Glasfasern
 
 ---
 
-# 8. Faserverbundkunststoffe (FKV)
-
----
-<!-- _header: "" -->
-
-![bg fit](../../assets/Figures/FKV_Beispiele.png)
-
----
-
-## Was ist ein Faserverbundkunststoff?
-
-**Definition:**
-- Mehrphasen-/Mischwerkstoff
-- Hauptkomponenten: Faser + Matrix
-- Gesamtwerkstoff > Summe der Einzelkomponenten
-- Material und Eigenschaften entstehen in der Fertigung
-
-**Prinzip:**
-Kombination von Vorteilen verschiedener Materialien
-
----
-
-## FKV - Industrieller Fokus
-
-**Luft- und Raumfahrt**
-- Festigkeits-/Steifigkeits-Gewichts-Verhältnis
-- Schadens- und Korrosionstoleranz
-- Wartbarkeit/Reparierbarkeit
-
-**Bauwesen**
-- Umweltbeständigkeit
-- Langlebigkeit
-
----
-
-## FKV - Weitere Anwendungsbereiche
-
-
-
-<!-- _class: cols-2-1 -->
-
-<div class=ldiv>
-
-**Schifffahrt**
-- Salzwasserbeständigkeit
-- Schlagschadenstoleranz
-- Lange Lebensdauer
-
-**Landtransport**
-- Kosteneffizienz
-- Fertigbarkeit
-
-</div>
-<div class=rdiv>
-
-
-**Weitere Anwendungen**
-- Dichtheit (Tanks, Rohre)
-- Sportgeräte
-- Medizintechnik
-
-</div>
-
-
-
-
-
----
-
-## FKV-Komponenten: Matrix
-
-**Aufgaben der Matrix:**
-- Formgebung
-- Schutz und Stabilisierung der Fasern
-- Spannungsübertragung an Fasern
-
-![bg right 75%](../../assets/Figures/FKV_struktur.png)
-
----
-
-## FKV-Komponenten: Faser
-
-**Aufgaben der Faser:**
-- Lasttragend (hohe Steifigkeit/Festigkeit)
-- Geringes Gewicht
-- Begrenzte thermische Dehnung
-
-**Weitere Bestandteile (optional):**
-- Faserbeschichtungen
-- Füllstoffe
-- Hybridfasersysteme
-
-![bg right 75%](../../assets/Figures/FKV_struktur.png)
-
----
-
-## Fasertypen nach Länge
-
-**Kurzfasern**
-- Wirre Anordnung (geringe Anisotropie)
-- Oft recycelte Fasern
-- Kostengünstig
-
-**Langfasern**
-- Länge: mehrere mm bis cm
-- Geringere Verarbeitungsanforderungen
-
-![bg right 35%](https://balticcarbon.de/wp-content/uploads/1-4.jpg)
-![bg vertical 35%](https://shop.flachs.de/wp-content/uploads/sites/2/2013/05/LangflachsGebleichZopfShop.jpg)
-
----
-
-## Fasertypen: Endlosfasern
-
-**Eigenschaften:**
-- Höchste Festigkeiten und Steifigkeiten
-- Höhere Verarbeitungs- und Lageranforderungen
-- Gerichtete Verstärkung
-
-![bg right 35% vertical](https://img.directindustry.de/images_di/photo-mg/193131-12102231.jpg)
-
----
-
-## Fasermaterialien - Übersicht
-
-**Naturfasern:**
-Haare, Wolle, Seide, Baumwolle, Flachs, Sisal, Hanf, Jute, Ramie, Bananenfasern
-
-**Organische Fasern:**
-Polyethylen (PE), Polypropylen (PP), Polyamid (PA), Polyester (PES), Aramid, Kohlenstoff
-
-**Anorganische Fasern:**
-Glas, Basalt, Quarz, SiC, Al₂O₃, Bor
-
-**Metallfasern:**
-Stahl, Aluminium, Kupfer, Nickel, Wolfram
-
----
-
-![](../../assets/Figures/faservergleich.png)
-
----
-
-## Glasfaser
-
-**Vorteile:**
-- Hohe Längs-Zug- und Druckfestigkeit und Bruchdehnung
-- Gute Drapierbarkeit (niedrige Fasersteifigkeit)
-- Vollkommen unbrennbar
-- Sehr geringe Feuchtigkeitsaufnahme
-- Gute chemische und mikrobiologische Beständigkeit
-- Kostengünstig
-
-![bg right fit](https://plasticker.de/images/news/11441_f.03.jpg)
-
----
-
-## Glasfaser - Nachteile
-
-**Limitierungen:**
-- Für viele Strukturbauteile zu niedriger E-Modul
-- Unverrottbar (Vor- und Nachteil)
-- Geringere spezifische Steifigkeit als C-Faser
-
-![bg right fit](https://plasticker.de/images/news/11441_f.03.jpg)
-
----
-
-## Kohlenstofffaser (C-Faser)
-
-**Vorteile:**
-- Sehr geringe Dichte: ρf ≈ 1,8 g/cm³ (Glas: 2,54 g/cm³)
-- Extrem hohe Festigkeiten
-- Sehr hohe Elastizitätsmodule
-- Einstellbare mechanische Eigenschaften bei Herstellung
-- Exzellente Ermüdungsfestigkeit
-
-![bg right fit](https://airbus-h.assetsadobe2.com/is/image/content/dam/products-and-solutions/structure/A350_forward_fuselage.jpg?wid=1920&fit=fit,1&qlt=85,0)
-
----
-
-## Kohlenstofffaser - Nachteile
-
-**Limitierungen:**
-- Geringere Druckfestigkeit in Faserrichtung
-- Schlechtere Drapierbarkeit
-- Hohe Kosten
-- Starke Anisotropie (Vor- und Nachteil)
-
-![bg right fit](https://airbus-h.assetsadobe2.com/is/image/content/dam/products-and-solutions/structure/A350_forward_fuselage.jpg?wid=1920&fit=fit,1&qlt=85,0)
-
----
-<!-- _header: "" -->
-
-![bg fit](https://cdn1.vogel.de/unsafe/fit-in/1000x0/images.vogel.de/vogelonline/bdb/320000/320032/original.jpg)
-
----
-
-## Matrixmaterialien
-
-**Hinweis:**
-Faserverbunde können auch Metall, Beton, etc. als Matrix nutzen
-
-![](https://www.bau-linke.de/wp-content/uploads/2019/02/AdobeStock_195047858-870x436.jpeg)
-
----
-
-## Matrix-Typen
-
-**Duroplastische Reaktionsharze**
-- Epoxidharze, Phenolharze, Polyesterharze, Vinylesterharze
-- Mischung mit Reaktionsmittel zur Aushärtung
-- Prepregs (vorimprägnierte Fasern)
-- Exotherme, volumenändernde Aushärtung
-
-**Thermoplaste**
-- Polypropylen, Polyamid, Polyarylensulfide
-- Schmelztemperatur: 55-155 °C
-- Teurer, aber recyclebar
-- Anspruchsvollere Verarbeitung
-
----
-
-## Verbundaufbau und Eigenschaften
-
-**Symmetrien:**
-- Transversale Isotropie (2-3 Richtung gleich)
-- Orthotropie
-- Anisotropie
-
-**Faservolumenanteil φ:**
-
-$\rho = \varphi \rho_f + (1-\varphi) \rho_m$
-
-Bestimmt Steifigkeiten und Festigkeiten (Mischungsregel)
-
-![bg right fit](../../assets/Figures/FKV_eigenschaften.png)
-
----
-<!-- _header: "" -->
-
-![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
-
----
-
-## FKV-Fertigung - Auswahlkriterien
-
-**Einflussfaktoren:**
-- Konkrete Anwendung
-- Einsatzbedingungen
-- Grundmaterial (Faser, Matrix)
-- Stückzahl
-- Kosten
-- Betriebssicherheit
-- Oberflächenqualität
-
----
-
-## FKV-Fertigung - Prozessschritte
-
-**Hauptschritte:**
-1. Erstellen von Formwerkzeugen
-2. Zuschnitt und Ablage von Vorprodukten
-3. Aushärtung des Harzsystems
-4. Nachbearbeitung des Bauteils
-
----
-
-## Formwerkzeuge
-
-**Materialien:**
-- Gips (Prototypen)
-- Kunststoff
-- Metalle
-- Faserverbunde
-
-**Wichtig:**
-Thermische Ausdehnung sollte mit Bauteil kompatibel sein
-
-![bg right fit](../../assets/Figures/formwerkzeug.png)
-![bg vertical fit](https://leichtbau.dlr.de/wp-content/uploads/2023/06/Instrumentierung-1-1072x536.jpg)
-
----
-
-## Halbzeuge
-
-**Vorteile:**
-- Verbesserte Handhabbarkeit
-- Verringerte Fertigungstiefe
-- Erhöhte Qualität
-
-**Beispiele:**
-- Gewebe
-- Gelege
-- Vliese, Matten
-- Kernmaterialien
-- Flechtschläuche
-
-![bg right 90%](../../assets/Figures/gewebearten.png)
-![bg 80%](../../assets/Figures/honeycomb.png)
-
-<div class="quelle">nach: Wikimedia Commons, CC BY-SA 2.5</div>
-
----
-
-## Fertigungsverfahren - Übersicht
-
-
-<!-- _class: cols-2-1 -->
-
-<div class=ldiv>
-
-**Manuelle Verfahren:**
-- Handlaminieren
-- Faserablage
-
-**Semi-automatisiert:**
-- Wickeln
-- Spritzverfahren
-- Pultrusion
-</div>
-<div class=rdiv>
-
-
-**Automatisiert:**
-- Pressen
-- RTM (Resin Transfer Moulding)
-- Automatisierte Faserablage (AFP)
-</div>
-
-
-
-
----
-
-## Handlaminieren
-
-![bg right 90%](../../assets/Figures/manuell_ablage.png)
-
-**Charakteristik:**
-- Einfachstes Verfahren
-- Geringe Investitionskosten
-- Arbeitsintensiv
-- Für Prototypen und Kleinserien
-
----
-
-## Wickelverfahren
-
-![bg right 90%](../../assets/Figures/wickeln.png)
-
-**Charakteristik:**
-- Rotationssymmetrische Bauteile
-- Hoher Automatisierungsgrad
-- Druckbehälter, Rohre
-- Präzise Faserausrichtung
-
----
-
-## Autoklav-Verfahren
-
-![bg right 90%](../../assets/Figures/autoklav.png)
-
-**Charakteristik:**
-- Hohe Bauteilqualität
-- Prepreg-Verarbeitung
-- Druck und Temperatur
-- Luft- und Raumfahrt
-
----
-
-## Automatisierte Faserablage (AFP)
-
-![bg right 90%](../../assets/Figures/afp.png)
-
-**Charakteristik:**
-- Höchste Präzision
-- Komplexe Geometrien
-- Hohe Reproduzierbarkeit
-- Hohe Investitionskosten
-
----
-
-## Schäden in FKV
-
-**Klassifizierung nach Heslehurst:**
-52 Fehlertypen in drei Kategorien
-
-**Nach Lebenszyklus:**
-- Materialprozess
-- Komponentenfertigung
-- In-Service-Nutzung
-
-**Nach Größe:**
-- Mikroskopisch
-- Makroskopisch
-
----
-
-## Delaminationen
-
-<style scoped>section{font-size:28px;}</style>
-
-**Ursachen:**
-- Hohe interlaminare Spannungen
-- Querkontraktionseffekte
-- Unterschiedliche Wärmedehnung
-- Kanten, Mikrorisse, Poren
-- Trennfolien, Verschmutzungen
-
-**Auswirkungen:**
-- Trennung zwischen Lagen
-- Feuchtigkeitseintritt
-- Lebensdauerreduktion
-- Stabilitätsverlust
-
-![bg right fit](../../assets/Figures/delamination.png)
-
----
-
-## Ablösungen
-
-**Ursachen:**
-- Schlechte Prozesskontrolle
-- Schlechte Passung
-- Trennfilm-Einschlüsse
-- Unzureichende Oberflächenbehandlung
-
-**Kritische Bereiche:**
-- Kernanbindungen
-- Verklebungen
-
-![bg right fit](../../assets/Figures/abloesung_klebung.png)
-
----
-
-## Bohrungsschäden
-
-**Typische Defekte:**
-- Übermäßiges Anzugmoment
-- Oberflächenschädigung
-- Lokale Lagenbeschädigung
-- Austrittsdelaminationen
-- Splitterungen
-- Faserausrisse
-
-![bg right fit](../../assets/Figures/Bohrungen.png)
-
----
-
-## Porosität
-
-<style scoped>section{font-size:26px;}</style>
-
-**Ursachen:**
-- Schlechte Material-/Prozesskontrolle
-- Überaltertes Material
-- Feuchtigkeit im Prepreg
-- Autoklav-Fehlfunktion
-
-**Auswirkungen:**
-- Verschlechterte Lageneigenschaften
-- Reduzierte Ermüdungslebensdauer
-- Porenkonzentration kritischer als Größe
-- Beeinträchtigte Dichtheit
-
-![bg right fit](../../assets/Figures/Poren.png)
-
----
-
-## FKV - Vor- und Nachteile
-
-**Vorteile:**
-- Hervorragende spezifische Eigenschaften
-- Weitgehend elastisches Verhalten
-- Hohe Festigkeiten/Steifigkeiten in Faserrichtung
-- "Maßgeschneidertes" Material
-- Alterungs- und Korrosionsbeständigkeit
-
----
-
-## FKV - Nachteile
-
-**Herausforderungen:**
-- Große Variantenvielfalt
-- Geringe Querfestigkeit
-- Komplexe Prüfung und Qualitätssicherung
-- Eingeschränkte Recyclebarkeit
-- Spezielle Verarbeitungsverfahren erforderlich
-- Höhere Materialkosten
-
----
-
 ## Zusammenfassung
 
 Nicht-Eisen-Werkstoffe bieten ein breites Spektrum an Eigenschaften für verschiedenste Anwendungen:
@@ -1243,10 +751,12 @@ Nicht-Eisen-Werkstoffe bieten ein breites Spektrum an Eigenschaften für verschi
 - **Metalle:** Leichtbau, Leitfähigkeit, Korrosionsschutz
 - **Kunststoffe:** Formvielfalt, Kosteneffizienz
 - **Keramiken/Gläser:** Hochtemperatur, Härte, Chemikalienbeständigkeit
-- **Verbundwerkstoffe:** Optimierte spezifische Eigenschaften
+- **Naturwerkstoffe:** nachwachsend, gute spezifische Eigenschaften
 - **Smart Materials:** Zusätzliche Funktionalität
 
 Die Werkstoffwahl erfordert Abwägung von Eigenschaften, Kosten und Nachhaltigkeit.
+
+Weiter mit Faserverbundkunststoffen in Vorlesung 16.
 
 ---
 

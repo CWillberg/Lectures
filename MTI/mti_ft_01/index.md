@@ -184,68 +184,24 @@ Was sind Werkstoffe?
 
 
 ---
-## Anwendunggebiete
+## Werkstoffgruppen im Überblick
 
-- Metalle
-  - Eisen, Stahl, Gusseisen
-  - Nicht Eisen
-- Kunststoffe
-- Keramiken
-- Verbundwerkstoffe
+<style scoped>section{font-size:24px;}</style>
+
+| Gruppe | Beispiele | typische Stärken | Vorlesung |
+|---|---|---|---|
+| Eisenwerkstoffe | Stahl, Gusseisen | fest, zäh, günstig, gut recycelbar | 7 |
+| Nichteisenmetalle | Al, Cu, Mg, Ti, Ni | leicht, leitfähig, korrosionsbeständig | 13 |
+| Kunststoffe | PE, PP, Epoxid, Gummi | leicht, gut formbar | 13 |
+| Gläser, Keramiken | Fensterglas, Al₂O₃, SiC | hart, temperatur- und chemisch beständig, spröde | 13 |
+| Verbundwerkstoffe | GFK, CFK, Holz | sehr hohe spezifische Steifigkeit und Festigkeit | 16 |
+
+Hier nur die Landkarte – die Gruppen werden in den genannten Vorlesungen vertieft.
 
 ---
 <!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/material_verbrauch.png)
-
----
-
-## Gußeisen - Stahl
-
-![bg 60% right](https://upload.wikimedia.org/wikipedia/commons/b/bf/Gu%C3%9Fteil_2007.gif)
-
-![bg 60% vertical](https://upload.wikimedia.org/wikipedia/commons/2/2e/LPD_22_MAR_2010.jpg)
-
----
-
-## Nicht Eisen Metalle
-
-- Kupfer ist ein sehr guter elektrischer und thermischer Leiter
-
-![bg right 70%](https://images-of-elements.com/copper.jpg)
-
----
-
-- Magnesium findet im Leichtbau Anwendung 
-- Titan und Titanlegierungen 
-    - hohe Festigkeit und Warmfestigkeit
-    - Korrosionsbeständig
-- Nickel
-    - Korrosionsbeständigkeit
-    - hohe Warmfestigkeit
-
-![bg right 30%](https://images-of-elements.com/magnesium.jpg)
-![bg right 30% vertical](https://images-of-elements.com/titanium-crystal.jpg)
-![bg right 30%](https://images-of-elements.com/nickel.jpg)
-
----
-
-## Keramiken
-
-![bg right](https://upload.wikimedia.org/wikipedia/commons/c/ca/Langstab-Isolator_110_kV.jpg)
-
-
----
-
-## Gläser
-
-![bg right fit](https://upload.wikimedia.org/wikipedia/commons/1/15/Magnifying_Glass_Photo.jpg)
-
----
-
-## Faserverbundwerkstoffe
-
-![bg right fit](https://leichtbau.dlr.de/wp-content/uploads/2022/03/boom_blank_be.png)
 
 ---
 
