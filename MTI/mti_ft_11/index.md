@@ -87,6 +87,8 @@ Kontakt: christian.willberg@h2.de
 
 <!--paginate: true-->
 
+<style scoped>h1,h2,p,ul,ol{max-width:740px;}</style>
+
 # Inhalte
 
 <style scoped>section{font-size:26px;}</style>
@@ -165,6 +167,7 @@ Nach dieser Vorlesung können Sie ...
 Was sind Modelle und wozu braucht man sie?
 
 ---
+<!-- _header: "" -->
 
 ![bg fit 60%](https://upload.wikimedia.org/wikipedia/commons/6/62/Ratte-Vache.jpeg)
 
@@ -188,7 +191,7 @@ Was sind Modelle und wozu braucht man sie?
 
 ## Prüfpyramide
 
-![bg fit 60%](../../assets/Figures/Testpyramide.png)
+![center h:540](../../assets/Figures/Testpyramide.png)
 
 <!--
 Von unten nach oben: viele billige Coupon-Tests, wenige teure Bauteil- und Gesamtstrukturversuche.
@@ -573,17 +576,15 @@ Kontrolle für isotrope Werkstoffe: $G = \frac{E}{2(1+\nu)}$, für Stahl $G \app
 
 ## Bestimmung der Zähigkeit
 
-- Widerstand eines Werkstoffs gegen Bruch oder Rissausbreitung
-- Fähigkeit zur Absorption von mechanischer Energie bei plastischer Verformung
-
-$Z = \int_0^{\varepsilon_{B}}\sigma\, d \varepsilon$
-
-- Energiefreisetzungsrate $G = \frac{Z}{A_{Bruch}}$
+- Widerstand gegen Bruch oder Rissausbreitung
+- Absorption mechanischer Energie bei plastischer Verformung:
+  $Z = \int_0^{\varepsilon_{B}}\sigma\, d \varepsilon$
+- Energiefreisetzungsrate $G = Z/A_{Bruch}$
 - Einfluss der Belastungsgeschwindigkeit
 
 ![bg right 90%](../../assets/Figures/varying_storedElastic_energy.svg)
 
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;">
+<div class="quelle">
     <a href="https://doi.org/10.1007/s00466-021-02017-1" style="color: blue;">Bildreferenz</a>
 </div>
 
@@ -1277,7 +1278,7 @@ $\omega = 2\pi f = \sqrt{\frac{c}{m}}$
 
 ---
 
-![](https://upload.wikimedia.org/wikipedia/commons/0/07/Overview_Seismic_Waves.jpg)
+![center h:500](https://upload.wikimedia.org/wikipedia/commons/0/07/Overview_Seismic_Waves.jpg)
 
 ---
 
@@ -1384,7 +1385,7 @@ $SNR = \frac{P_{Signal}}{P_{Rauschen}}$
 
 ![bg right 95%](../../assets/Figures/csm_STD_HP_Ultraschall_03_18_07ef793d11.jpg)
 
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;">
+<div class="quelle">
     <a href="http://std-partners.de/fileadmin/_processed_/csm_STD_HP_Ultraschall_03_18_07ef793d11.jpg" style="color: blue;">Bildreferenz</a>
 </div>
 

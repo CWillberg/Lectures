@@ -223,6 +223,7 @@ $Cu_2 S+ 2Cu_2 O\rightarrow 6Cu+SO_2$
 ![bg right fit](https://images-of-elements.com/tungsten-rod.jpg)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
 
@@ -463,6 +464,7 @@ The raw material is in powder form
 [Source](https://d2wg98g6yh9seo.cloudfront.net/users/153243/153243_waVatuLaxuyiroRu6233471439296793.png)
 
 ---
+<!-- _header: "" -->
 
 
 
@@ -524,10 +526,12 @@ The goal of metamaterials is to "engineer" properties through tailored microstru
 [Source](https://doi.org/10.1002/adem.201800864)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/metamaterial.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/poisson.png)
 
@@ -605,18 +609,22 @@ Divided into living (organic) and non-living (inorganic) substances.
   - MDF board.
 
 ---
+<!-- _header: "" -->
 
 ![bg 70%](https://upload.wikimedia.org/wikipedia/commons/8/86/Furniererzeugung.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg 40%](https://upload.wikimedia.org/wikipedia/commons/0/09/Particle_board_close_up-vertical-f22_PNr%C2%B00100.jpg)
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/f/fe/Spruce_plywood.JPG)
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/7/74/STEICO_flex_Natural_Wood_Fibre_Insulation.jpg)
 

@@ -88,15 +88,15 @@ Warming Stripes: <a href="https://showyourstripes.info/">showyourstripes.info</a
 
 ## Das Klima - Deutschland
 
-- Jahresmitteltemperatur seit 1881: **ca. +1,8 °C** - also stärker als der globale Mittelwert
+- Jahresmittel seit 1881: **ca. +1,8 °C**, stärker als global
 - Rekord: **41,2 °C** (Lingen, Juli 2019)
-- Heiße Tage (≥ 30 °C): von ca. 3 pro Jahr (1950er) auf rund 10 pro Jahr heute
-- Mehr Starkregen, längere Trocken- und Hitzeperioden
+- Heiße Tage (≥ 30 °C): ca. 3 pro Jahr (1950er) → rund 10 heute
+- mehr Starkregen, längere Trocken- und Hitzeperioden
 
 ![bg right fit](https://assets.weforum.org/editor/O0kfISVKT3B1KgiiJecM2jpNSGbWr4ZEFo8s4huwCFs.png)
 
 
-<div style="position: absolute; bottom: 10px; left: 10px; font-size: 14px;">
+<div class="quelle">
 Quellen: <a href="https://www.dwd.de/DE/klimaumwelt/klimawandel/klimawandel_node.html">Deutscher Wetterdienst</a> |
 <a href="https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung">Umweltbundesamt - Klimafolgen</a>
 </div>
@@ -194,6 +194,7 @@ Was sind Werkstoffe?
 - Verbundwerkstoffe
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/material_verbrauch.png)
 
@@ -252,6 +253,7 @@ Was sind Werkstoffe?
 **Welche gibt es?**
 
 ---
+<!-- _header: "" -->
 
 
 
@@ -492,7 +494,7 @@ $\varepsilon_v = \frac{\Delta V}{V_0} = \varepsilon_1 + \varepsilon_2 + \varepsi
 </details>
 
 ![bg fit right:50%](../../assets/Figures/IWES_test.jpg)
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
+<div class="quelle"> 
     <a href="https://doi.org/10.3390/en14092451" style="color: blue;">Bildreferenz</a>
 </div>
 

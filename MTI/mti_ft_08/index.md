@@ -199,6 +199,7 @@ Trennen ist das Herstellen geometrisch bestimmter fester Körper mittels Werkzeu
   - Plan-, Rund-, Schrauben-/Gewinde-, Profil-, Freiformflächen
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/1/1e/L%C3%A4ngs-Rund-Drehen.jpg)
 ![bg 90%](https://upload.wikimedia.org/wikipedia/commons/4/43/Fraisage_surfacage.svg)
@@ -240,6 +241,7 @@ $$\alpha + \beta + \gamma = 90°$$
 </div>
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/d/db/Spanbildung.png)
 
@@ -681,6 +683,7 @@ Wasserstrahl
 Laserschneiden
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/c/cc/Laserschema.svg)
 

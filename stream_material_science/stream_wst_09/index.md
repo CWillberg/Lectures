@@ -88,6 +88,8 @@ Contact: christian.willberg@h2.de
 
 <!--paginate: true-->
 
+<style scoped>h1,h2,p,ul,ol{max-width:740px;}</style>
+
 # Contents
 
 <style scoped>section{font-size:26px;}</style>
@@ -166,6 +168,7 @@ After this lecture you can ...
 What are models and why do we need them?
 
 ---
+<!-- _header: "" -->
 
 ![bg fit 60%](https://upload.wikimedia.org/wikipedia/commons/6/62/Ratte-Vache.jpeg)
 
@@ -189,7 +192,7 @@ What are models and why do we need them?
 
 ## Test Pyramid
 
-![bg fit 60%](../../assets/Figures/Testpyramide.png)
+![center h:540](../../assets/Figures/Testpyramide.png)
 
 <!--
 Bottom to top: many cheap coupon tests, few expensive component and full-scale tests.
@@ -574,17 +577,15 @@ Check for isotropic materials: $G = \frac{E}{2(1+\nu)}$, for steel $G \approx 81
 
 ## Determination of Toughness
 
-- resistance of a material against fracture or crack propagation
-- ability to absorb mechanical energy through plastic deformation
-
-$Z = \int_0^{\varepsilon_{B}}\sigma\, d \varepsilon$
-
-- energy release rate $G = \frac{Z}{A_{fracture}}$
+- resistance against fracture or crack propagation
+- absorption of mechanical energy through plastic deformation:
+  $Z = \int_0^{\varepsilon_{B}}\sigma\, d \varepsilon$
+- energy release rate $G = Z/A_{fracture}$
 - influence of the loading rate
 
 ![bg right 90%](../../assets/Figures/varying_storedElastic_energy.svg)
 
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;">
+<div class="quelle">
     <a href="https://doi.org/10.1007/s00466-021-02017-1" style="color: blue;">Image reference</a>
 </div>
 
@@ -1278,7 +1279,7 @@ $\omega = 2\pi f = \sqrt{\frac{c}{m}}$
 
 ---
 
-![](https://upload.wikimedia.org/wikipedia/commons/0/07/Overview_Seismic_Waves.jpg)
+![center h:500](https://upload.wikimedia.org/wikipedia/commons/0/07/Overview_Seismic_Waves.jpg)
 
 ---
 
@@ -1385,7 +1386,7 @@ $SNR = \frac{P_{signal}}{P_{noise}}$
 
 ![bg right 95%](../../assets/Figures/csm_STD_HP_Ultraschall_03_18_07ef793d11.jpg)
 
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;">
+<div class="quelle">
     <a href="http://std-partners.de/fileadmin/_processed_/csm_STD_HP_Ultraschall_03_18_07ef793d11.jpg" style="color: blue;">Image reference</a>
 </div>
 

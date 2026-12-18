@@ -28,6 +28,8 @@ img[alt="ORCID"] {
 </style>
 
 
+<style scoped>h1,h2,p,ul,ol{max-width:740px;}</style>
+
 ##  Reale Strukturen und Eigenschaften
 Prof. Dr.-Ing.  Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvector.png)](https://orcid.org/0000-0003-2433-9183)
 

@@ -101,6 +101,7 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://upload.wikimedia.org/wikipedia/commons/0/00/Periodensystem_Einfach.svg)
 
@@ -131,6 +132,7 @@ Besteht aus
 
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](../../assets/Figures/Bindungskraefte_zwischen_Atome.svg)
 
@@ -904,7 +906,7 @@ Unpolar:  ⊕ ⊖
 
 ---
 
-## Eigenschaften von Stoffen mit Sekundärbindungen
+## Stoffe mit Sekundärbindungen: Eigenschaften
 
 <style scoped>section{column-count:2;column-gap:2.5em;font-size:26px;} section h1, section h2, section header{column-span:all;} section p{break-after:avoid;} section ul{break-before:avoid;}</style>
 

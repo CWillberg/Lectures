@@ -321,7 +321,7 @@ Battery and corrosion are **the same process**. In corrosion the component itsel
 
 ## Electroplating: the Reverse Process
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - an **external voltage source** drives the reaction in the opposite direction
@@ -423,9 +423,9 @@ The area with **less** oxygen is attacked: the cause of crevice and pitting corr
 
 ## Galvanic Series in Seawater
 
-<style scoped>section{font-size:21px;}</style>
+<style scoped>section{font-size:21px;} td,th{padding:3px 10px;}</style>
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 | Material | approx. potential vs. SCE |
@@ -505,7 +505,7 @@ The area with **less** oxygen is attacked: the cause of crevice and pitting corr
 
 ## Area Rule
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - anodic and cathodic current are equal: $I_A = I_C$
@@ -647,7 +647,7 @@ The **localised** forms are the most dangerous: little mass loss, hard to see, s
 
 ## Uniform Corrosion
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - anodes and cathodes constantly change position → the loss is nearly **uniform** over the surface
@@ -832,14 +832,14 @@ The **localised** forms are the most dangerous: little mass loss, hard to see, s
 
 ## Selective Corrosion: Dezincification of Brass
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - one alloying element is **preferentially dissolved**
-- brass (CuZn) in water: zinc goes into solution, porous red copper without strength remains
-- the shape is preserved → damage hard to detect
-- related: graphitic corrosion of grey cast iron (iron dissolves, graphite skeleton remains)
-- remedy: dezincification-resistant brass (DZR, with As), gunmetal, plastic
+- brass (CuZn) in water: zinc dissolves, porous copper without strength remains
+- shape is preserved → damage hard to detect
+- related: graphitic corrosion of grey cast iron (graphite skeleton remains)
+- remedy: dezincification-resistant brass (DZR), gunmetal
 
 </div>
 <div>
@@ -1009,7 +1009,9 @@ $\text{PREN} = \%\text{Cr} + 3.3 \cdot \%\text{Mo} + 16 \cdot \%\text{N}$
 
 ## Atmospheric Corrosivity
 
-<style scoped>section{font-size:23px;}</style>
+<style scoped>section{font-size:23px;} td,th{padding:2px 10px;}</style>
+
+The category determines the thickness and build-up of the corrosion protection and thus its durability.
 
 | Category | Corrosivity | Example (outdoor) | zinc loss µm/year | steel loss µm (1st year) |
 |---|---|---|---|---|
@@ -1019,8 +1021,6 @@ $\text{PREN} = \%\text{Cr} + 3.3 \cdot \%\text{Mo} + 16 \cdot \%\text{N}$
 | C4 | high | industrial, coast with moderate salt | 2.1–4.2 | 50–80 |
 | C5 | very high | industrial with high humidity, coast | 4.2–8.4 | 80–200 |
 | CX | extreme | offshore, tropics | 8.4–25 | 200–700 |
-
-The category determines the thickness and build-up of the corrosion protection and thus its durability.
 
 <div class="quelle">after ISO 9223 and ISO 12944-2</div>
 

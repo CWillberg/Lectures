@@ -37,6 +37,8 @@ Kontakt: christian.willberg@h2.de
 
 ---
 
+<style scoped>h1,h2,p,ul,ol{max-width:720px;}</style>
+
 # Definition
 Unter [Beschichten](https://de.wikipedia.org/wiki/Beschichten) (englisch coating) ist das Aufbringen einer festhaftenden Schicht aus formlosem Stoff auf die Oberfläche eines Werkstückes. 
 
@@ -101,10 +103,13 @@ Birgit Awiszus et al. (2007) "Grundlagen der Fertigungstechnik"
 # Faserverbundwerkstoffe
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/FKV_Beispiele.png)
 
 ---
+
+<style scoped>h1,h2,p,ul,ol{max-width:720px;}</style>
 
 ## Was ist ein Faserkunstoffverbund (FKV)
 
@@ -304,6 +309,7 @@ Steifigkeiten und Festigkeiten
 ![bg right fit](../../assets/Figures/FKV_eigenschaften.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
 
@@ -349,10 +355,9 @@ Wahl des Verfahrens hängt ab von
 - Beispiele:
   - Gewebe
   - Gelege
-  - Fliese, Matten
+  - Vliese, Matten
   - Kernmaterialien
   - Flechtschläuche
-  - …
 
 ![bg right 90%](../../assets/Figures/gewebearten.png)
 ![bg  80%](../../assets/Figures/honeycomb.png)

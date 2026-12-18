@@ -85,9 +85,7 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 
 ---
 
-# Korrosion
 
----
 
 ## Lernziele
 
@@ -343,7 +341,7 @@ Batterie und Korrosion sind **derselbe Vorgang**. Bei der Korrosion ist das Baut
 
 ## Galvanisieren: die Umkehrung
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - eine **äußere Spannungsquelle** treibt die Reaktion in umgekehrter Richtung
@@ -445,9 +443,9 @@ Die Stelle mit **weniger** Sauerstoff wird angegriffen: Ursache von Spalt- und L
 
 ## Praktische Spannungsreihe in Meerwasser
 
-<style scoped>section{font-size:21px;}</style>
+<style scoped>section{font-size:21px;} td,th{padding:3px 10px;}</style>
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 | Werkstoff | ca. Potential gegen SCE |
@@ -527,7 +525,7 @@ Die Stelle mit **weniger** Sauerstoff wird angegriffen: Ursache von Spalt- und L
 
 ## Flächenregel
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - Anoden- und Kathodenstrom sind gleich groß: $I_A = I_K$
@@ -669,7 +667,7 @@ Gefährlich sind vor allem die **örtlichen** Arten: wenig Masseverlust, schwer 
 
 ## Gleichmäßige Flächenkorrosion
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - Anoden und Kathoden wechseln ständig ihren Ort → der Abtrag ist über die Fläche nahezu **gleichmäßig**
@@ -852,14 +850,14 @@ Gefährlich sind vor allem die **örtlichen** Arten: wenig Masseverlust, schwer 
 
 ## Selektive Korrosion: Entzinkung von Messing
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - ein Legierungsbestandteil wird **bevorzugt herausgelöst**
-- Messing (CuZn) in Wasser: Zink geht in Lösung, zurück bleibt poröses, rotes Kupfer ohne Festigkeit
-- Form bleibt erhalten → Schaden schwer zu erkennen
-- verwandt: Spongiose bei Grauguss (Eisen wird gelöst, Graphitgerüst bleibt)
-- Abhilfe: entzinkungsbeständiges Messing (DZR, mit As), Rotguss, Kunststoff
+- Messing (CuZn) in Wasser: Zink geht in Lösung, poröses Kupfer ohne Festigkeit bleibt
+- Form bleibt → Schaden schwer erkennbar
+- verwandt: Spongiose bei Grauguss (Graphitgerüst bleibt)
+- Abhilfe: entzinkungsbeständiges Messing (DZR), Rotguss
 
 </div>
 <div>
@@ -1020,7 +1018,9 @@ $\text{PREN} = \%\text{Cr} + 3{,}3 \cdot \%\text{Mo} + 16 \cdot \%\text{N}$
 
 ## Atmosphärische Korrosivität
 
-<style scoped>section{font-size:23px;}</style>
+<style scoped>section{font-size:23px;} td,th{padding:2px 10px;}</style>
+
+Die Kategorie bestimmt Schichtdicke und Aufbau des Korrosionsschutzes und damit die Schutzdauer.
 
 | Kategorie | Korrosivität | Beispiel (außen) | Zinkabtrag µm/Jahr | Stahlabtrag µm (1. Jahr) |
 |---|---|---|---|---|
@@ -1030,8 +1030,6 @@ $\text{PREN} = \%\text{Cr} + 3{,}3 \cdot \%\text{Mo} + 16 \cdot \%\text{N}$
 | C4 | stark | Industrie, Küste mit mäßig Salz | 2,1–4,2 | 50–80 |
 | C5 | sehr stark | Industrie mit hoher Feuchte, Küste | 4,2–8,4 | 80–200 |
 | CX | extrem | Offshore, Tropen | 8,4–25 | 200–700 |
-
-Die Kategorie bestimmt Schichtdicke und Aufbau des Korrosionsschutzes und damit die Schutzdauer.
 
 <div class="quelle">nach DIN EN ISO 9223 und DIN EN ISO 12944-2</div>
 

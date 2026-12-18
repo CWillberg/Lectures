@@ -397,6 +397,7 @@ Ausscheidung aus dem Ferrit (Linie PQ)
 </div>
 
 ---
+<!-- _header: "" -->
 
 ![bg 60%](https://upload.wikimedia.org/wikipedia/commons/a/ac/Primaerzementit.jpg)
 
@@ -415,6 +416,7 @@ Ausscheidung aus dem Ferrit (Linie PQ)
 ![bg right fit](https://upload.wikimedia.org/wikipedia/de/c/c8/Perlit.png)
 
 ---
+<!-- _header: "" -->
 ![bg fit](https://www.tec-science.com/wp-content/uploads/2021/02/de-eisen-kohlenstoff-diagramm-anteile-vollstaendig.jpg)
 
 ---
@@ -474,6 +476,7 @@ $$\gamma_{0.8\%C} \rightarrow \alpha_{0.02\%C} + Fe_3C_{6.67\%C}$$
   -  Der Perlit entsteht durch den eutektoiden Zerfall des Austenits aus dem Ledeburit I bei 723 °C. 
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://www.tec-science.com/wp-content/uploads/2021/02/de-eisen-kohlenstoff-diagramm-anteile-vollstaendig.jpg)
 
@@ -649,6 +652,7 @@ $$Schmelze_{4.3\%C} \rightarrow \gamma_{2.06\%C} + Fe_3C_{6.67\%C}$$
 **Merke**: Schnellere Abkühlung → härteres, spröderes Gefüge
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
 
@@ -866,6 +870,7 @@ $$Fe_3C \rightarrow 3Fe + C_{Graphit}$$
 - gut zerspanbar; gute Dämpfung
 
 ---
+<!-- _header: "" -->
 
 ![bg ](https://www.tec-science.com/wp-content/uploads/2021/03/de-druckversuch-druckspannung-stauchungs-diagramm.jpg)
 

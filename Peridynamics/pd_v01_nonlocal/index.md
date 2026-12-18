@@ -163,7 +163,7 @@ no derivative exists at the position, where $A_1$ becomes $A_2$
 
 # Peridynamics (PD)
 
-![bg 80%](../../assets/Figures/model_comp.png)
+![bg 70%](../../assets/Figures/model_comp.png)
 
 
 ---

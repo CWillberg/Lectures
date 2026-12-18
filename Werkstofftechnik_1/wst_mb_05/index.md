@@ -228,6 +228,7 @@ den Phasen (an bzw. zwischen den Phasengrenzlinien) einstellen kann.
 </div>
 
 ---
+<!-- _header: "" -->
 
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/02/de-legierungstypen-einteilung-loeslich-unloeslich.jpg)
@@ -461,6 +462,7 @@ Es können folgende ZSDs auftauchen:
 ![bg 70%](../../assets/Figures/Eutektikum.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/02/de-legierungstypen-einteilung-loeslich-unloeslich.jpg)
 
@@ -687,6 +689,7 @@ $S + \alpha \rightarrow \beta$
 
 
 ---
+<!-- _header: "" -->
 ![bg fit](https://upload.wikimedia.org/wikipedia/commons/b/b9/Peritektikum.svg)
 
 ---

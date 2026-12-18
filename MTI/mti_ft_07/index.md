@@ -102,6 +102,8 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 
 <!--paginate: true-->
 
+<style scoped>h1,h2,p,ul,ol{max-width:740px;}</style>
+
 # Inhalte
 - Stahl im Überblick: Mengen, Verwendung, Klima, Mensch
 - Rückblick: Stahl oder Gusseisen?

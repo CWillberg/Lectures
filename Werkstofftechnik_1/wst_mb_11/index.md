@@ -295,6 +295,7 @@ $\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \rightarrow 6\text{Cu} + \text{SO}_2
 ![bg right fit](https://images-of-elements.com/tungsten-rod.jpg)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
 
@@ -550,7 +551,7 @@ Epoxidharze, vernetzbare Polyurethane, ungesättigte Polyesterharze
 
 # Keramiken - Härte
 
-![bg 50%](../../assets/Figures/haerte_Keramik.png)
+![center h:540](../../assets/Figures/haerte_Keramik.png)
 
 ---
 
@@ -613,6 +614,7 @@ Gezieltes "Design" von Materialeigenschaften durch Mikrostrukturdesign
 ![bg right](https://upload.wikimedia.org/wikipedia/commons/a/ab/Pentamode.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/metamaterial.png)
 
@@ -620,7 +622,7 @@ Gezieltes "Design" von Materialeigenschaften durch Mikrostrukturdesign
 
 # Beispiel: Negativer Poisson-Effekt
 
-![bg 60%](../../assets/Figures/poisson.png)
+![center h:540](../../assets/Figures/poisson.png)
 
 ---
 
@@ -707,18 +709,22 @@ Gezieltes "Design" von Materialeigenschaften durch Mikrostrukturdesign
 - Faserdämmplatten, Hartfaserplatten, MDF
 
 ---
+<!-- _header: "" -->
 
 ![bg 70%](https://upload.wikimedia.org/wikipedia/commons/8/86/Furniererzeugung.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg 40%](https://upload.wikimedia.org/wikipedia/commons/0/09/Particle_board_close_up-vertical-f22_PNr%C2%B00100.jpg)
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/f/fe/Spruce_plywood.JPG)
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](https://upload.wikimedia.org/wikipedia/commons/7/74/STEICO_flex_Natural_Wood_Fibre_Insulation.jpg)
 
@@ -787,6 +793,7 @@ PP-Naturfaser: PP + Hanf/Flachs/Jute/Kenaf | PP-GF: PP + Glasfasern
 # 8. Faserverbundkunststoffe (FKV)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/FKV_Beispiele.png)
 
@@ -975,6 +982,7 @@ Stahl, Aluminium, Kupfer, Nickel, Wolfram
 ![bg right fit](https://airbus-h.assetsadobe2.com/is/image/content/dam/products-and-solutions/structure/A350_forward_fuselage.jpg?wid=1920&fit=fit,1&qlt=85,0)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://cdn1.vogel.de/unsafe/fit-in/1000x0/images.vogel.de/vogelonline/bdb/320000/320032/original.jpg)
 
@@ -1021,6 +1029,7 @@ Bestimmt Steifigkeiten und Festigkeiten (Mischungsregel)
 ![bg right fit](../../assets/Figures/FKV_eigenschaften.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
 

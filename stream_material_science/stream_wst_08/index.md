@@ -214,6 +214,7 @@ In all cases the stress was **below the yield strength**. With the S-N curve, no
 
 
 ---
+<!-- _header: "" -->
 
 
 ![bg 60%](https://leichtbau.dlr.de/wp-content/uploads/2021/11/Abbildung-2_Innovationsbericht_Wasserstofftank_CG06.png)
@@ -251,7 +252,7 @@ In all cases the stress was **below the yield strength**. With the S-N curve, no
 
 ## The Wöhler Test
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 **August Wöhler** (1819–1914) investigated railway axle failures from 1858 on
@@ -436,6 +437,7 @@ $$\sigma_a = \frac{\sigma_o - \sigma_u}{2} = \frac{200-(-100)}{2} = 150 \text{ M
 **Interpretation:** Fully reversed loading with tensile mean stress
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://www.ing-hanke.de/wp-content/uploads/2022/05/Fatigue_Bereiche.jpg)
 

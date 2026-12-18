@@ -12,11 +12,18 @@
   --footer-text-color: #fff;
 }
 
+/* Überschrift im Textfluss (nicht absolut): der Inhalt beginnt darunter und kann
+   sie nicht überdecken; rechts frei für das h2-Logo (x > 1158 px). */
 h1 {
-  position: absolute;
-  top: 60px;
-  left: 75px;
-  right: 75px;
+  position: static;
+  margin-top: 0;
+  padding-right: 50px;
+}
+/* Folien mit #-Überschrift oben beginnen (wie bisher mit der absoluten Überschrift),
+   nicht vertikal zentrieren */
+section:has(> h1) {
+  align-content: start !important;
+  padding-top: 74px !important;   /* unter der (auch zweizeiligen) Kopfzeile */
 }
 footer {
   position: absolute;
@@ -100,11 +107,13 @@ section.cols-2 {
   display: grid;
   gap: 1.5rem;
   grid-template-columns: 50% 45%;
-  grid-template-rows: 10% 90%;
+  /* Titelzeile wächst mit zweizeiligen Titeln (sonst überdeckt der Inhalt sie) */
+  grid-template-rows: minmax(10%, auto) 1fr;
   grid-template-areas:
     "slideheading slideheading"
     "leftpanel    rightpanel";
 }
+section.cols-2 h1,
 section.cols-2 h2 {
   grid-area: slideheading;
 }
@@ -148,6 +157,7 @@ section.cols-2-1 {
     "slidefooter slidefooter";
 }
 
+section.cols-2-1 h1,
 section.cols-2-1 h2,
 section.cols-2-1 h3 {
   grid-area: slideheading;

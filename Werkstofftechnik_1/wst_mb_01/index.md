@@ -59,7 +59,7 @@ Hochschule Magdeburg-Stendal
 Kontakt: christian.willberg@h2.de
 Teile des Skripts sind von \
 Prof. Dr.-Ing. Jürgen Häberle übernommen
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
+<div class="quelle"> 
     <a href="https://doi.org/10.1007/s42102-021-00079-6" style="color: blue;">Bildreferenz</a>
 </div>
 
@@ -688,7 +688,7 @@ $\varepsilon_v = \frac{\Delta V}{V_0} = \varepsilon_1 + \varepsilon_2 + \varepsi
 </details>
 
 ![bg fit right:50%](../../assets/Figures/IWES_test.jpg)
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
+<div class="quelle"> 
     <a href="https://doi.org/10.3390/en14092451" style="color: blue;">Bildreferenz</a>
 </div>
 

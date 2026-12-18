@@ -287,10 +287,12 @@ $$m_{Ni} = 0.25\,n \cdot A_{Ni} \cdot u \approx 0.235\text{ kg} \qquad m_{Cu} = 
 
 # Phase Examples
 
+<style scoped>.container{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;width:530px;font-size:0.9em;} .container .col{padding:8px 12px;} .container h3{margin:0 0 4px;} .container li{margin:2px 0;}</style>
+
 <div class="container">
 <div class="col box-a">
 
-## Single-phase
+### Single-phase
 - Pure aluminum
 - Pure iron
 - Liquid water
@@ -299,11 +301,11 @@ $$m_{Ni} = 0.25\,n \cdot A_{Ni} \cdot u \approx 0.235\text{ kg} \qquad m_{Cu} = 
 </div>
 <div class="col box-b">
 
-## Two-phase
+### Two-phase
 - Fog (water + air)
 - Ice in water
 - Supersaturated solutions
-- Many technical alloys
+- many alloys
 
 </div>
 </div>
@@ -466,6 +468,7 @@ $$D = D_0 \exp\left(-\frac{Q_A}{RT}\right)$$
 - Wear-resistant coatings
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/02/de-legierungstypen-einteilung-loeslich-unloeslich.jpg)
 

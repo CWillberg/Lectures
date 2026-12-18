@@ -284,10 +284,12 @@ $$m_{Ni} = 0.25\,n \cdot A_{Ni} \cdot u \approx 0.235\text{ kg} \qquad m_{Cu} = 
 
 # Phasenbeispiele
 
+<style scoped>.container{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;width:530px;font-size:0.9em;} .container .col{padding:8px 12px;} .container h3{margin:0 0 4px;} .container li{margin:2px 0;}</style>
+
 <div class="container">
 <div class="col box-a">
 
-## Einphasig
+### Einphasig
 - Reines Aluminium
 - Reines Eisen
 - Flüssiges Wasser
@@ -296,11 +298,11 @@ $$m_{Ni} = 0.25\,n \cdot A_{Ni} \cdot u \approx 0.235\text{ kg} \qquad m_{Cu} = 
 </div>
 <div class="col box-b">
 
-## Zweiphasig
+### Zweiphasig
 - Nebel (Wasser + Luft)
 - Eis in Wasser
 - Übersättigte Lösungen
-- Viele technische Legierungen
+- viele Legierungen
 
 </div>
 </div>
@@ -476,6 +478,7 @@ $$D = D_0 \exp\left(-\frac{Q_A}{RT}\right)$$
 - Verschleißfeste Beschichtungen
 
 ---
+<!-- _header: "" -->
 
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/02/de-legierungstypen-einteilung-loeslich-unloeslich.jpg)

@@ -59,7 +59,7 @@ Prof. Dr.-Ing.  Christian Willberg [![ORCID](../../assets/styles/ORCIDiD_iconvec
 
 ![bg right](../../assets/Figures/Flamm-1.png)
 
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
+<div class="quelle"> 
     <a href="https://wiki.arnold-horsch.de/images/3/36/Flamm-1.png" style="color: blue;">Bildreferenz</a>
 </div>
 

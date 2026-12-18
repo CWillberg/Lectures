@@ -112,10 +112,12 @@ Kontakt: christian.willberg@h2.de
 - Entnahme des geformten Ergebnisses
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://upload.wikimedia.org/wikipedia/commons/5/5f/Black-band_ironstone_%28aka%29.jpg)
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://upload.wikimedia.org/wikipedia/commons/b/b0/Casting.jpg)
 
@@ -392,6 +394,7 @@ Die Prozesskette beim Gießen besteht aus
 - Viele Sorten enthalten zusätzlich noch Silicium, das die Gießbarkeit verbessert, sowie weitere Legierungsanteile wie Mangan, Chrom oder Nickel
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://wiki.arnold-horsch.de/images/6/6e/EKD-1.jpg)
 
@@ -455,6 +458,7 @@ Es wird unterschieden zwischen:
 - Nur für Druckbeanspruchung geeignet
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/03/de-druckversuch-druckspannung-stauchungs-diagramm.jpg)
 

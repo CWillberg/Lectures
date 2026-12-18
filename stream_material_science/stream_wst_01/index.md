@@ -59,7 +59,7 @@ Hochschule Magdeburg-Stendal
 Contact: christian.willberg@h2.de
 Parts of the script are adopted from \
 Prof. Dr.-Ing. Jürgen Häberle
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
+<div class="quelle"> 
     <a href="https://doi.org/10.1007/s42102-021-00079-6" style="color: blue;">Image reference</a>
 </div>
 
@@ -423,7 +423,7 @@ What are materials?
 
 ## Overview
 
-![bg fit](../../assets/Figures/material_properties.png)
+![center h:560](../../assets/Figures/material_properties.png)
 
 ---
 
@@ -722,7 +722,7 @@ $\varepsilon_v = \frac{\Delta V}{V_0} = \varepsilon_1 + \varepsilon_2 + \varepsi
 </details>
 
 ![bg fit right:50%](../../assets/Figures/IWES_test.jpg)
-<div style="position: absolute; bottom: 10px; left: 520px; color: blue; font-size: 20px;"> 
+<div class="quelle"> 
     <a href="https://doi.org/10.3390/en14092451" style="color: blue;">Image reference</a>
 </div>
 

@@ -65,7 +65,9 @@ try {
           return !ab || ab === "content";
         });
         if (!sec) return;
-        const sr = sec.getBoundingClientRect();
+        // Maßstab und Ursprung vom <svg> (1280 × 720): bei geteiltem Hintergrund
+        // (![bg right]) ist die Inhalts-<section> nur halb so breit
+        const sr = svg.getBoundingClientRect();
         if (!sr.width) return;
         const s = sr.width / 1280;
         const rel = (b) => ({ left: (b.left - sr.left) / s, right: (b.right - sr.left) / s,
@@ -74,6 +76,9 @@ try {
           for (let e = el; e && e !== sec; e = e.parentElement) {
             const cs = getComputedStyle(e);
             if (cs.display === "none" || cs.visibility === "hidden") return false;
+            // Inhalt eines geschlossenen <details> ist unsichtbar (nur <summary> zählt)
+            const pe = e.parentElement;
+            if (pe && pe.tagName === "DETAILS" && !pe.open && e.tagName !== "SUMMARY") return false;
           }
           return true;
         };

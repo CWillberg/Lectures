@@ -100,6 +100,8 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 
 <!--paginate: true-->
 
+<style scoped>h1,h2,p,ul,ol{max-width:740px;}</style>
+
 # Inhalte
 - Einordnung und Verbindungsarten
 - Kraft- und Formschluss
@@ -842,6 +844,7 @@ Die meisten Klebungen versagen nicht im Klebstoff, sondern an der **Grenzfläche
 </div>
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://upload.wikimedia.org/wikipedia/commons/a/a7/Wichtige%2C_bei_der_Klebstoffauswahl_zu_ber%C3%BCcksichtigende_Kriterien.jpg)
 
@@ -952,6 +955,7 @@ Automatisierung über Roboter möglich
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/Popnagel.gif)
 
 ---
+<!-- _header: "" -->
 
 ![bg 95%](https://p0.pikist.com/photos/541/785/industry-technology-airplane-transportation-system-vehicle-rivets.jpg)
 

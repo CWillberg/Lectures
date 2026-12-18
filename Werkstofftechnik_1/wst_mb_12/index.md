@@ -63,6 +63,7 @@ Kontakt: christian.willberg@h2.de
 
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/FKV_Beispiele.png)
 
@@ -224,6 +225,7 @@ Elastizitätsmoduln in Faserlängs- und Querrichtung unterscheiden sich um eine 
 ![bg right fit](https://airbus-h.assetsadobe2.com/is/image/content/dam/products-and-solutions/structure/A350_forward_fuselage.jpg?wid=1920&fit=fit,1&qlt=85,0)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://cdn1.vogel.de/unsafe/fit-in/1000x0/images.vogel.de/vogelonline/bdb/320000/320032/original.jpg)
 
@@ -263,6 +265,7 @@ Steifigkeiten und Festigkeiten
 ![bg right fit](../../assets/Figures/FKV_eigenschaften.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
 
@@ -308,10 +311,9 @@ Wahl des Verfahrens hängt ab von
 - Beispiele:
   - Gewebe
   - Gelege
-  - Fliese, Matten
+  - Vliese, Matten
   - Kernmaterialien
   - Flechtschläuche
-  - …
 
 ![bg right 90%](../../assets/Figures/gewebearten.png)
 ![bg  80%](../../assets/Figures/honeycomb.png)

@@ -632,6 +632,7 @@ Zustandsdiagramme sind Gleichgewichtsdiagramme. Sie haben nur Gültigkeit bei ei
 </div>
 
 ---
+<!-- _header: "" -->
 
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/02/de-legierungstypen-einteilung-loeslich-unloeslich.jpg)
@@ -961,6 +962,7 @@ $S + \alpha \rightarrow \beta$
 **Problem:** Reaktion oft unvollständig bei schneller Abkühlung → Seigerungen
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://upload.wikimedia.org/wikipedia/commons/b/b9/Peritektikum.svg)
 
@@ -988,6 +990,7 @@ $S + \alpha \rightarrow \beta$
 | Gießbarkeit | Sehr gut | Problematisch |
 
 ---
+<!-- _header: "" -->
 
 ![bg](https://www.tec-science.com/wp-content/uploads/2021/02/de-legierungstypen-einteilung-loeslich-unloeslich.jpg)
 
@@ -1416,6 +1419,7 @@ Beseitigung örtlicher Konzentrationsunterschiede (Seigerungen) durch Diffusion.
 # Härten
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
 

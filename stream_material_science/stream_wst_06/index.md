@@ -395,6 +395,7 @@ precipitation from ferrite (line PQ)
 ![bg right 80%](../../assets/Figures/Zementit.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg 60%](https://upload.wikimedia.org/wikipedia/commons/a/ac/Primaerzementit.jpg)
 
@@ -413,6 +414,7 @@ precipitation from ferrite (line PQ)
 ![bg right fit](https://upload.wikimedia.org/wikipedia/de/c/c8/Perlit.png)
 
 ---
+<!-- _header: "" -->
 ![bg  100%](https://www.tec-science.com/wp-content/uploads/2021/02/de-eisen-kohlenstoff-diagramm-anteile-vollstaendig.jpg)
 
 ---
@@ -479,6 +481,7 @@ $$\gamma_{0.8\%C} \rightarrow \alpha_{0.02\%C} + Fe_3C_{6.67\%C}$$
 ![bg right](../../assets/Figures/ledeburit_gefuege.png)
 
 ---
+<!-- _header: "" -->
 
 ![bg 100%](https://www.tec-science.com/wp-content/uploads/2021/02/de-eisen-kohlenstoff-diagramm-anteile-vollstaendig.jpg)
 
@@ -660,6 +663,7 @@ $$Melt_{4.3\%C} \rightarrow \gamma_{2.06\%C} + Fe_3C_{6.67\%C}$$
 **Note**: Faster cooling → harder, more brittle microstructure
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](../../assets/Figures/Eisen_Kohlenstoff_Diagramm_Deutsch.svg)
 
@@ -915,6 +919,7 @@ $$Fe_3C \rightarrow 3Fe + C_{Graphite}$$
 - good damping
 
 ---
+<!-- _header: "" -->
 
 ![bg ](https://www.tec-science.com/wp-content/uploads/2021/03/de-druckversuch-druckspannung-stauchungs-diagramm.jpg)
 

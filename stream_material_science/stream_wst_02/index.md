@@ -58,6 +58,7 @@ Contact: christian.willberg@h2.de
 ![bg right fit](https://wiki.arnold-horsch.de/images/6/6e/Strukturebene_Metall-2.jpg)
 
 ---
+<!-- _header: "" -->
 
 ![bg fit](https://upload.wikimedia.org/wikipedia/commons/0/00/Periodensystem_Einfach.svg)
 
@@ -119,6 +120,7 @@ Consists of
 - Why can we bend copper but not glass?
 
 ---
+<!-- _header: "" -->
 
 ![bg 80%](../../assets/Figures/Bindungskraefte_zwischen_Atome_en.svg)
 

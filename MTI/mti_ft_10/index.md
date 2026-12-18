@@ -104,6 +104,8 @@ Prof. Dr.-Ing. Jürgen Häberle übernommen
 
 <!--paginate: true-->
 
+<style scoped>h1,h2,p,ul,ol{max-width:740px;}</style>
+
 # Inhalte
 - Ermüdung: Ablauf, Bruchfläche, Beanspruchungsgrößen
 - Wöhlerlinie und Lebensdauer
@@ -190,20 +192,20 @@ Zeitplan (130 min):
 
 ## Schadensfall: de Havilland Comet (1954)
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - erstes Strahlverkehrsflugzeug; 1954 brechen zwei Maschinen im Reiseflug auseinander: **56 Tote**
 - jeder Flug = **ein Lastwechsel** (Kabine aufpumpen und entlasten)
-- Ursache: **Ermüdungsrisse** an den Ecken von Rumpfausschnitten (Kerbwirkung)
-- Nachweis: ganzer Rumpf im Wassertank zyklisch belastet
+- Ursache: **Ermüdungsrisse** an Ecken von Rumpfausschnitten (Kerbwirkung)
+- Nachweis: Rumpf im Wassertank zyklisch belastet
 
 </div>
 <div>
 
 ![w:560](https://upload.wikimedia.org/wikipedia/commons/b/b2/Fatigue_Test_on_Fuselage_of_Comet_1_G-ALYU_%2827698073420%29.jpg)
 
-Rumpfteil aus dem Ermüdungsversuch (G&#8209;ALYU). Folge: runde Fenster, Bauteilversuche
+Rumpfteil aus dem Versuch (G&#8209;ALYU). Folge: runde Fenster
 
 </div>
 </div>
@@ -214,7 +216,7 @@ Rumpfteil aus dem Ermüdungsversuch (G&#8209;ALYU). Folge: runde Fenster, Bautei
 
 ## Schadensfall: Aloha Airlines 243 (1988)
 
-<div class="columns">
+<div class="columns wide-left">
 <div>
 
 - Boeing 737, 19 Jahre alt, rund **90 000 Flüge** (kurze Inselflüge)
