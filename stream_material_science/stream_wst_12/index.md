@@ -2,10 +2,10 @@
 marp: true
 
 theme: h2
-header: 'Sustainability'
+header: 'Fibre Composites I'
 footer: ''
 
-title: Materials-and-Production-Engineering-Lecture  Sustainability
+title: Materials-and-Production-Engineering-Lecture  Fibre Composites I
 author: Christian Willberg
 ---
 
@@ -14,7 +14,7 @@ footer { font-size: 14px; color: #888; text-align: right; }
 img[alt="ORCID"] { height: 15px !important; width: auto !important; vertical-align: top !important; display: inline !important; margin: 0 !important; }
 </style>
 
-## Materials and Production Engineering - Sustainability
+## Materials and Production Engineering - Fibre Composites I: Fibres and Matrix
 
 <!-- _class: cols-2 -->
 
@@ -35,271 +35,240 @@ Contact: christian.willberg@h2.de
 ---
 
 <!--paginate: true-->
+<!-- _header: "" -->
 
-# Learning Objectives
+![bg fit](../../assets/Figures/FKV_Beispiele.png)
 
-<div class="kasten">
+---
 
-- describe the life cycle of a component and name the phases of a life cycle assessment
-- classify the carbon footprint and recyclability of important materials
-- compare materials by CO₂ **per function** instead of per kilogram
-- estimate when lightweight design pays off over the use phase
-- apply rules of design for recycling
+## What is a Fibre-Reinforced Plastic (FRP)?
 
+- multiphase or mixed material, generally made of two main components: **fibre** and **matrix**
+- the composite has better properties than either component alone
+- the material and its properties are created **during manufacturing**
+
+![bg right 75%](../../assets/Figures/FKV_struktur.png)
+
+---
+
+## Industries and Their Focus
+
+<div class="columns">
+<div>
+
+**Aerospace**
+- high strength/stiffness-to-weight ratio
+- damage and corrosion tolerance
+- maintainability, reparability
+
+**Civil engineering**
+- resistance to environment and corrosion
+- durability
+
+</div>
+<div>
+
+**Shipbuilding**
+- salt water, impact damage
+- long service life
+
+**Land transport**
+- cost
+- simple manufacturing
+
+**Further applications**
+- tightness (tanks, pipes)
+
+</div>
 </div>
 
 ---
 
-## Why Sustainability Is a Materials Topic
+## Components of FRP: the Matrix
 
-- Producing materials causes a large share of global greenhouse gas emissions:
-  - **steel** about 7 … 9 %
-  - **cement** about 7 … 8 %
-  - **aluminium** about 2 %
-- Raw materials are limited, some are **critical** (supply risk)
-- Legislation and customers ask for evidence: LCA, carbon footprint, recycling rate
+**Matrix – the binding component**
 
-<div class="merke">
+- gives the shape
+- protects and stabilises the fibres
+- transfers loads into the fibres
 
-Material selection during design fixes a large part of a product's environmental impact - later it can hardly be changed.
+![bg right 75%](../../assets/Figures/FKV_struktur.png)
+
+---
+
+## Components of FRP: the Fibre
+
+**Fibre – the reinforcing component**
+
+- carries the load: high stiffness and/or strength at low weight
+- limited thermal expansion
+
+optional: fibre coatings (sizing), fillers, other fibre types (hybrids)
+
+![bg right 75%](../../assets/Figures/FKV_struktur.png)
+
+---
+
+## Fibres by Length
+
+- **short fibres**
+  - random orientation (low anisotropy)
+  - often recycled fibres
+- **long fibres**
+  - several millimetres to a few centimetres
+  - easier processing and storage
+
+![bg right 35%](https://balticcarbon.de/wp-content/uploads/1-4.jpg)
+![bg vertical 35%](https://shop.flachs.de/wp-content/uploads/sites/2/2013/05/LangflachsGebleichZopfShop.jpg)
+![bg vertical 35%](https://img.directindustry.de/images_di/photo-mg/193131-12102231.jpg)
+
+---
+
+## Fibres by Length: Continuous Fibres
+
+- **continuous fibres**
+  - highest strength and stiffness
+  - higher demands on processing and storage
+
+![bg right 35%](https://balticcarbon.de/wp-content/uploads/1-4.jpg)
+![bg vertical 35%](https://shop.flachs.de/wp-content/uploads/sites/2/2013/05/LangflachsGebleichZopfShop.jpg)
+![bg vertical 35%](https://img.directindustry.de/images_di/photo-mg/193131-12102231.jpg)
+
+---
+
+## Fibres by Material
+
+- **natural fibres:** wool, silk, cotton, flax, sisal, hemp, jute, ramie, …
+- **organic fibres:** polyethylene (PE), polypropylene (PP), polyamide (PA), polyester, polyacrylonitrile (PAN), aramid, carbon, …
+- **inorganic fibres:** glass, basalt, quartz, SiC, Al₂O₃, boron, …
+- **metal fibres:** steel, aluminium, copper, nickel, tungsten, …
+
+![center h:230](../../assets/Figures/faservergleich.png)
+
+---
+
+## Glass Fibre
+
+<div class="columns">
+<div>
+
+**Advantages**
+- high longitudinal tensile and compressive strength
+- high elongation at break
+- low stiffness → good drapability, also around tight radii
+- non-combustible
+- very low moisture uptake
+- good chemical and microbiological resistance
+- low cost
 
 </div>
+<div>
 
-<div class="quelle">Sources: worldsteel association; International Energy Agency (IEA); International Aluminium Institute (IAI) - shares rounded</div>
-
----
-
-## Life Cycle of a Component
-
-![bg right fit](../../assets/Figures/nachhaltigkeit/lebenszyklus_en.png)
-
-- **raw material → material → manufacturing → use → end of life**
-- every phase consumes energy and causes emissions
-- which phase dominates depends on the product:
-  - bridge, building: **production**
-  - car, aircraft: **use**
-- loops: reuse, remanufacture, recycle
-
----
-
-## Life Cycle Assessment (ISO 14040/14044)
-
-1. **Goal and scope** - functional unit, system boundaries (e.g. "cradle to gate" or "cradle to grave")
-2. **Inventory analysis** - record all material and energy flows
-3. **Impact assessment** - impact categories, e.g.
-   - global warming potential (GWP) in kg CO₂ equivalent
-   - primary energy, water use, acidification
-4. **Interpretation** - hot spots, comparison of variants
-
-<div class="hinweis">
-
-**Functional unit:** always compare the same **function** (e.g. "a tie that carries 10 kN"), not the same mass.
+**Disadvantages**
+- Young's modulus too low for many structural parts
+- does not rot (advantage and disadvantage)
 
 </div>
-
----
-
-## Carbon Footprint of Materials
-
-![bg right fit](../../assets/Figures/nachhaltigkeit/co2_werkstoffe_en.png)
-
-- values **cradle to gate** (production only, no use phase)
-- wide range: electricity mix, process, recycled content
-- **recycling** reduces it strongly: aluminium about 95 % less energy, steel from scrap about a quarter of the emissions
-
-<div class="quelle">Typical values after M. F. Ashby: Materials and the Environment, 3rd ed. 2021; worldsteel; IAI</div>
-
----
-
-## Recycling of the Material Groups
-
-| Material | Recycling | Limits |
-|---|---|---|
-| steel, aluminium, copper | almost any number of times, no loss of properties | tramp elements (e.g. Cu in steel scrap), many alloys |
-| thermoplastics | remelt and reshape | chain degradation, mixing → often **downcycling** |
-| thermosets, elastomers | cannot be melted | mostly shredding or energy recovery |
-| fibre composites (CFRP, GFRP) | recover fibres (pyrolysis, solvolysis) | shorter fibres, costly |
-| ceramics, glass | glass well, technical ceramics hardly | sorting purity |
-
----
-
-## Circular Economy
-
-**Waste hierarchy** (EU Waste Framework Directive) - in this order:
-
-1. **prevention**
-2. preparing for **re-use**
-3. **recycling**
-4. other recovery, e.g. energy recovery
-5. **disposal**
-
-<div class="merke">
-
-Recycling is not the best option, only level 3. A component that lasts longer or is reused saves more than any recycling.
-
-</div>
-
----
-
-## Material Selection: CO₂ per Function
-
-Example: tie with a required **stiffness** (force $F$, length $L$, allowed elongation $\Delta L$)
-
-$$A = \frac{F\,L}{E\,\Delta L} \qquad m = \rho\,A\,L \qquad m_{CO_2} = c\cdot m$$
-
-The carbon footprint of the tie is therefore
-
-$$m_{CO_2} = \frac{F\,L^2}{\Delta L}\cdot\frac{\rho\, c}{E}$$
-
-<div class="merke">
-
-The **material index** $\rho\,c/E$ decides - not $c$ alone. A material with a high CO₂ per kg can do well per function if it is very stiff and light.
-
 </div>
 
 ---
 
-## Exercise 1: Tie
+## Carbon Fibre
 
-<div class="aufgabe">
+<div class="columns">
+<div>
 
-A tie ($L = 2\ \text{m}$) carries $F = 10\ \text{kN}$ and may elongate by at most $\Delta L = 1\ \text{mm}$.
+**Advantages**
+- very light: $\rho_f \approx 1.8\ \text{g/cm}^3$ (glass: $\rho_f \approx 2.54\ \text{g/cm}^3$)
+- extremely high strength and Young's modulus, both adjustable in production
+- excellent fatigue strength
 
-| Material | $E$ in GPa | $\rho$ in kg/m³ | $c$ in kg CO₂/kg |
-|---|---|---|---|
-| steel (blast furnace) | 210 | 7850 | 2.0 |
-| aluminium primary / recycled | 70 | 2700 | 12 / 0.8 |
-| CFRP | 120 | 1550 | 25 |
-| timber (along the grain) | 11 | 500 | 0.4 |
+</div>
+<div>
 
-Calculate cross-section, mass and carbon footprint for each material. Which one is best?
+**Disadvantages**
+- lower compressive strength in fibre direction
+- poorer drapability
+- cost
+- moduli along and across the fibre differ by an order of magnitude (advantage and disadvantage)
 
+</div>
 </div>
 
 ---
 
-## Solution Exercise 1
+<!-- _header: "" -->
 
-<div class="loesung">
-
-$A = F L / (E\,\Delta L)$, $\ m = \rho A L$, $\ m_{CO_2} = c\,m$
-
-| Material | $A$ in mm² | $m$ in kg | $m_{CO_2}$ in kg |
-|---|---|---|---|
-| steel | 95 | 1.50 | 3.0 |
-| aluminium primary | 286 | 1.54 | 18.5 |
-| aluminium recycled | 286 | 1.54 | 1.2 |
-| CFRP | 167 | 0.52 | 12.9 |
-| timber | 1818 | 1.82 | 0.7 |
-
-</div>
-
-CFRP is the lightest, timber and recycled aluminium have the lowest footprint. Primary aluminium is **15 times** worse than recycled.
+![bg fit](https://cdn1.vogel.de/unsafe/fit-in/1000x0/images.vogel.de/vogelonline/bdb/320000/320032/original.jpg)
 
 ---
 
-## Lightweight Design and the Use Phase
+## Matrix Materials
 
-- In vehicles every kilogram less saves **fuel or electricity** - over the whole mileage
-- Rule of thumb, car with combustion engine: **about 0.3 … 0.5 l per 100 km per 100 kg** of mass
-- Burning 1 l of petrol emits about **2.4 kg CO₂**
-- Lightweight design with "CO₂-expensive" materials (primary aluminium, CFRP) pays off only after a **break-even distance**
+- the matrix of a fibre composite can also be a metal, concrete, ceramic, …
+- in this lecture: **polymer matrix**
 
-<div class="hinweis">
-
-For an electric car the saving depends strongly on the electricity mix - the production phase becomes **more important**.
-
-</div>
+![center h:380](https://www.bau-linke.de/wp-content/uploads/2019/02/AdobeStock_195047858-870x436.jpeg)
 
 ---
 
-## Exercise 2: Aluminium Bonnet?
+## Polymer Matrix: Thermosets and Thermoplastics
 
-<div class="aufgabe">
+<div class="columns">
+<div>
 
-A steel bonnet (15 kg) is to be replaced by an aluminium one (8 kg).
+**Thermosetting resins**
+- epoxy, phenolic, polyester, vinyl ester, …
+- mixed with a hardener to cure
+- pre-impregnated fibres → **prepregs**
+- curing is exothermic and changes the volume
 
-- CO₂ of the materials: steel 2.0 kg/kg, aluminium primary 12 kg/kg, recycled 0.8 kg/kg
-- fuel saving: 0.35 l per 100 km per 100 kg, 2.4 kg CO₂ per litre
-- vehicle mileage: 200,000 km
+</div>
+<div>
 
-a) additional or reduced emissions in production?
-b) after which distance does the (primary) aluminium bonnet break even?
-c) what about recycled aluminium?
+**Thermoplastics**
+- polypropylene, polyamide, polyarylene sulphides, …
+- melt at a certain temperature
+- recyclable, but expensive
+- more difficult to process
 
+</div>
 </div>
 
 ---
 
-## Solution Exercise 2
+## The Composite
 
-<div class="loesung">
+**Symmetries**
+- transverse isotropy (properties in directions 2 and 3 are equal)
+- orthotropy
+- anisotropy
 
-a) steel: $15 \cdot 2.0 = 30\ \text{kg}$ CO₂, aluminium primary: $8 \cdot 12 = 96\ \text{kg}$ → **66 kg more**
+**Fibre volume fraction $\varphi$** – rule of mixtures:
 
-b) saving: $7\ \text{kg} \to 0.35 \cdot \tfrac{7}{100} = 0.0245\ \text{l}/100\ \text{km}$, i.e. $0.059\ \text{kg CO}_2$ per 100 km
+$$\rho = \varphi\,\rho_f + (1-\varphi)\,\rho_m$$
 
-$$s = \frac{66\ \text{kg}}{0.059\ \text{kg}/100\ \text{km}} \approx 112{,}000\ \text{km}$$
+similarly for stiffness and strength in fibre direction
 
-over 200,000 km: advantage about 52 kg CO₂
-
-c) recycled: $8 \cdot 0.8 = 6.4\ \text{kg}$ - already **better** than steel in production
-
-</div>
-
----
-
-## Critical Raw Materials
-
-- The EU keeps a list of **critical raw materials**: high economic importance, high supply risk
-- Examples from materials engineering:
-  - **magnesium** (lightweight design, alloying element in aluminium)
-  - **cobalt, tungsten** (hard metals, superalloys)
-  - **rare earth elements** (permanent magnets)
-  - **lithium, natural graphite** (batteries)
-- Countermeasures: economical use, substitution, recycling, recovery from end-of-life products
-
-<div class="quelle">Source: European Commission, list of critical raw materials (Critical Raw Materials Act, 2024)</div>
+![bg right fit](../../assets/Figures/FKV_eigenschaften.png)
 
 ---
 
-## Design for Recycling
+<!-- _header: "" -->
 
-- **few, pure materials** - avoid material diversity
-- **detachable joints** (screws, clips) instead of bonding and hybrid construction where possible
-- **mark** plastics (e.g. `>PP<` according to ISO 11469)
-- avoid incompatible pairs, e.g. copper in steel parts, steel inserts in cast aluminium
-- plan for disassembly: accessibility, standard tools
-- extend the **service life**: corrosion protection, replaceable wear parts, repairable
-
----
-
-## Current Developments
-
-- **Green steel:** direct reduction with hydrogen instead of the blast furnace, then electric arc furnace
-- **Aluminium** with renewable electricity and a high recycled content
-- **Natural fibres and bio-based plastics** (e.g. flax, PLA) - not automatically better, an LCA is needed
-- **CFRP recycling** and re-use of fibres
-- **Regulation:** EU Ecodesign Regulation with digital product passport, Carbon Border Adjustment Mechanism (CBAM) for steel and aluminium
+![bg fit](../../assets/Figures/spezifische_Eigenschaften.png)
 
 ---
 
 ## Summary
 
-- Material production is a major source of emissions - steel, cement, aluminium
-- LCA according to ISO 14040/14044: always refer to a **functional unit**
-- Recycling saves a lot, but is only level 3 of the waste hierarchy
-- Compare materials by CO₂ **per function**, e.g. $\rho\,c/E$ for stiff ties
-- Lightweight design pays off over the use phase - after a break-even distance
-- Design decides on recyclability and service life
+<div class="merke">
 
----
+- fibre composite = **fibre** (carries load) + **matrix** (shape, protection, load transfer)
+- fibres: short, long, continuous; glass is cheap and tough, carbon is light and very stiff
+- matrix: thermosets (cured, not meltable) or thermoplastics (meltable, recyclable)
+- properties follow the **rule of mixtures** and depend on the fibre direction
 
-## Review Questions
+</div>
 
-1. Name the four phases of a life cycle assessment.
-2. Why are materials compared per function and not per kilogram?
-3. Why is recycled aluminium so much better than primary aluminium?
-4. Which levels does the waste hierarchy have?
-5. When does lightweight design with CFRP pay off in a vehicle?
-6. Name three rules of design for recycling.
+Next lecture: manufacturing and defects of fibre composites.

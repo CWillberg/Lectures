@@ -152,6 +152,8 @@ jobs:
           - stream_material_science/stream_wst_10
           - stream_material_science/stream_wst_11
           - stream_material_science/stream_wst_12
+          - stream_material_science/stream_wst_13
+          - stream_material_science/stream_wst_14
           - Faserverbundwerkstoffe/composites_v01_einfuehrung
           - Faserverbundwerkstoffe/composites_v02_fasern
           - Faserverbundwerkstoffe/composites_v03_matrix
